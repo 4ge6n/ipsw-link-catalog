@@ -18,7 +18,7 @@ final class DiagnosticJournal: @unchecked Sendable {
     }
 
     private let lock = NSLock()
-    private let fallback = Logger(subsystem: "com.github.4ge6n.ipsw-link-catalog.IPSWBrowser",
+    private let fallback = Logger(subsystem: "com.hotahota.IPSWBrowser",
                                   category: "diagnostics")
     private let maxBytes = 10 * 1024 * 1024
     private let keepBytes = 6 * 1024 * 1024

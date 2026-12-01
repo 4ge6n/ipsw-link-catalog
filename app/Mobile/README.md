@@ -36,6 +36,42 @@ The catalog is a split view: builds on the left, the devices of the one that is
 chosen on the right. A phone collapses that to the same list pushing a screen,
 which is what a split view does on its own at that width.
 
+## My Devices
+
+A collection, not a list of starred models: each entry is one device in the
+drawer, so three of the same iPhone are three entries, each with the build it
+runs, a nickname, group, serial, colour, notes and any custom fields. Anything
+starred before this was added becomes an entry the first time the app opens.
+
+- **Updates.** An entry with its installed build recorded shows the newest
+  release and beta Apple is signing for it, if either is newer.
+- **Wishlist.** The same entry with a switch on; it is left out of coverage.
+- **OS Coverage.** Every major version of iOS and iPadOS the catalog holds,
+  marked covered once some device in the collection has it installed. A
+  missing one says which of your devices Apple will still restore to it, or
+  which once ran it and no longer can.
+- **Export.** As plain text, or as a JSON backup that **Restore from Backup**
+  reads back. Restoring adds and replaces by entry; it removes nothing.
+
+The collection lives in Application Support (`collection.json`), not in
+Documents, so the Files app never lists it among the saved images.
+
+- **iCloud.** With **Settings → iCloud → Sync My Devices with iCloud** on (the
+  default), a compressed copy goes to the iCloud key-value store, and every
+  iPhone and iPad signed in to the same account merges it into its own: entry
+  by entry, the newer edit wins, and a deletion is remembered (for a year) so
+  another device does not hand the entry back. The file on the device stays
+  the collection — iCloud is only ever merged in — so turning sync off,
+  signing out, or never having an account loses nothing. The store holds a
+  megabyte, some thousands of entries; past that, Settings says so and the
+  collection stays whole on each device.
+
+  **Open the project in Xcode once** for this, as for push notifications: the
+  App ID needs the iCloud capability (key-value storage), which only Xcode can
+  register while provisioning. Until then a command-line build for a device is
+  refused. A build without it still runs, and keeps the collection on the
+  device as if sync were off.
+
 ## Where saved images go
 
 The app's own Documents folder, which the Files app shows under IPSW Browser.
@@ -49,6 +85,10 @@ A background URLSession, so a transfer carries on when the app is put away and
 finishes even if iOS closes the app in the meantime; the system then starts the
 app again to hand it over. What arrives is checked against Apple's SHA-1 before
 it is called saved.
+
+The app records catalog, transfer, verification, and notification diagnostics on
+the device. Export them from **Settings → Diagnostics**, or read them from a
+connected device with `scripts/iphone_diagnostics.py`. See [Diagnostics](DIAGNOSTICS.md).
 
 **This cannot be tested in the Simulator.** The background session's connection
 to `nsurlsessiond` is refused there — `failed to create a background

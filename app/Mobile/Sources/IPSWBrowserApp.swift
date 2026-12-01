@@ -57,6 +57,7 @@ private struct RootView: View {
     /// Observed rather than read: a plain UserDefaults write notifies nobody.
     @AppStorage("sawDisclosure") private var sawDisclosure = false
     @Environment(BrowserModel.self) private var model
+    @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
         @Bindable var model = model
@@ -103,6 +104,11 @@ private struct RootView: View {
             Button("OK", role: .cancel) {}
         } message: {
             Text(model.noRoom ?? "")
+        }
+        // The journal goes to the developer about once a day (DiagnosticsUpload), checked whenever
+        // the app comes back.
+        .onChange(of: scenePhase) { _, phase in
+            if phase == .active { Task { await DiagnosticsUpload.sendIfDue() } }
         }
     }
 }

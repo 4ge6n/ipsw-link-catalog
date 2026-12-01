@@ -73,8 +73,19 @@ private struct DeviceRow: View {
 
 /// One device: what Apple will restore it to now, and what it no longer will.
 struct DeviceDetailView: View {
+    private struct Editing: Identifiable { let id: OwnedDevice.ID }
+
     @Environment(ReleaseFeed.self) private var feed
+    @State private var collection = DeviceCollection.shared
+    @State private var editing: Editing?
     let identifier: String
+
+    private func add(wishlist: Bool) {
+        var device = identifier == ThisDevice.current.identifier && !wishlist
+            ? OwnedDevice.thisDevice() : OwnedDevice(identifier: identifier)
+        device.wishlist = wishlist
+        editing = Editing(id: collection.add(device))
+    }
 
     var body: some View {
         let history = feed.history(of: identifier)
@@ -110,11 +121,23 @@ struct DeviceDetailView: View {
         .navigationTitle(DeviceNames.name(identifier))
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
-                let starred = Favorites.shared.contains(identifier)
-                Button(starred ? "Remove from My Devices" : "Add to My Devices",
-                       systemImage: starred ? "star.fill" : "star") {
-                    Favorites.shared.toggle(identifier)
+                // A model can be kept more than once, so this always adds;
+                // the filled star only says that one already is.
+                Menu("Add to My Devices", systemImage: collection.contains(identifier) ? "star.fill" : "star") {
+                    Button("Add to Collection", systemImage: "plus.circle") { add(wishlist: false) }
+                    Button("Add to Wishlist", systemImage: "gift") { add(wishlist: true) }
                 }
+            }
+        }
+        .sheet(item: $editing) { editing in
+            NavigationStack {
+                OwnedDeviceView(id: editing.id)
+                    .navigationDestination(for: String.self) { DeviceDetailView(identifier: $0) }
+                    .toolbar {
+                        ToolbarItem(placement: .confirmationAction) {
+                            Button("Done") { self.editing = nil }
+                        }
+                    }
             }
         }
         .overlay {
@@ -172,53 +195,7 @@ private struct BuildRow: View {
     }
 }
 
-/// This device first, then the ones starred.
-struct MyDevicesView: View {
-    @Environment(ReleaseFeed.self) private var feed
-    @State private var favorites = Favorites.shared
-
-    var body: some View {
-        NavigationStack {
-            List {
-                Section(String(format: String(localized: "This %@"), ThisDevice.current.kindName)) {
-                    NavigationLink(value: ThisDevice.current.identifier) {
-                        ThisDeviceSummary()
-                    }
-                }
-                Section("Starred") {
-                    if favorites.identifiers.isEmpty {
-                        Text("Star a device from Devices to keep it here.")
-                            .font(.callout).foregroundStyle(.secondary)
-                    }
-                    ForEach(favorites.identifiers, id: \.self) { identifier in
-                        NavigationLink(value: identifier) {
-                            VStack(alignment: .leading, spacing: 2) {
-                                Text(DeviceNames.name(identifier))
-                                HStack(spacing: 6) {
-                                    Text(identifier)
-                                    if let newest = feed.newestSigned(identifier) {
-                                        Text("·")
-                                        Text(newest.entry.release.displayVersion).foregroundStyle(.green)
-                                    }
-                                }
-                                .font(.caption).foregroundStyle(.secondary)
-                            }
-                        }
-                    }
-                    .onDelete { offsets in
-                        for index in offsets { favorites.toggle(favorites.identifiers[index]) }
-                    }
-                }
-            }
-            .navigationTitle("My Devices")
-            .navigationDestination(for: String.self) { DeviceDetailView(identifier: $0) }
-            .refreshable { await feed.load() }
-            .task { if feed.entries.isEmpty { await feed.load() } }
-        }
-    }
-}
-
-private struct ThisDeviceSummary: View {
+struct ThisDeviceSummary: View {
     @Environment(ReleaseFeed.self) private var feed
     private let mine = ThisDevice.current
 

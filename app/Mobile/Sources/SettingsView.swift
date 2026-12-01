@@ -5,6 +5,7 @@ import SwiftUI
 struct SettingsView: View {
     @Environment(BrowserModel.self) private var model
     @Bindable private var notifications = Notifications.shared
+    @Bindable private var collection = DeviceCollection.shared
     @State private var showingTransparency = false
 
     var body: some View {
@@ -44,6 +45,18 @@ struct SettingsView: View {
                         Label(failure, systemImage: "exclamationmark.triangle")
                             .font(.callout).foregroundStyle(.orange)
                     }
+                }
+
+                Section {
+                    Toggle("Sync My Devices with iCloud", isOn: $collection.syncsWithiCloud)
+                    if collection.syncsWithiCloud, let failure = collection.syncFailure {
+                        Label(failure, systemImage: "exclamationmark.icloud")
+                            .font(.callout).foregroundStyle(.orange)
+                    }
+                } header: {
+                    Text("iCloud")
+                } footer: {
+                    Text("Your collection is kept the same on every iPhone and iPad signed in to your iCloud account. Turned off, or with no account, it stays on this device, and nothing in it is lost.")
                 }
 
                 Section {

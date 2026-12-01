@@ -40,7 +40,7 @@ final class BackgroundDownloads: NSObject, URLSessionDownloadDelegate {
     private override init() {
         super.init()
         let configuration = URLSessionConfiguration.background(
-            withIdentifier: "com.github.4ge6n.ipsw-link-catalog.IPSWBrowser.downloads")
+            withIdentifier: "com.hotahota.IPSWBrowser.downloads")
         // Asked for straight away rather than left to the system to schedule,
         // because it was asked for by someone looking at the screen.
         configuration.isDiscretionary = false
