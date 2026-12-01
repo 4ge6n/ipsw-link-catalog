@@ -22,24 +22,12 @@ struct IPSWSyncApp: App {
                 // has no way to ask for it back. Handing the action over while
                 // the window is up leaves one that still works once it is gone.
                 .onAppear { delegate.showMainWindow = { openWindow(id: "main") } }
-                .task {
-                    // Each of these can wait on something outside the app — the
-                    // notification service, the network — so none of them is
-                    // allowed to hold up the ones after it.
-                    Task.detached {
-                        _ = try? await UNUserNotificationCenter.current()
-                            .requestAuthorization(options: [.alert])
-                    }
-                    // Apple's page, watched from here on, so a build posted
-                    // this afternoon is announced this afternoon.
-                    controller.beginWatching()
-                    // Left running for weeks, the app would otherwise only look
-                    // for its own updates after a sync.
-                    if Settings.shared.shouldCheckForUpdateAtLaunch() {
-                        Task { await controller.updater.check(installAutomatically: true) }
-                    }
-                    Settings.shared.hasLaunchedBefore = true
-                }
+                // Everything the app does in the background was started here
+                // once, and a silent launch closes this window before it has
+                // done anything — so the watch on Apple never began, the
+                // update check never ran, and a "silent" app was one that had
+                // stopped. All of it starts with the app now; see
+                // SyncController.start.
         }
         // The content's ideal size is not the window's opening size, and
         // without this it opened too short for its own settings.
@@ -256,8 +244,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     var showMainWindow: (() -> Void)?
 
     func applicationDidFinishLaunching(_ notification: Notification) {
-        // Before anything else: the schedule lives here, window or no window.
-        _ = SyncController.shared
+        // Before anything else, and whatever is or is not on screen: the
+        // schedule, the watch on Apple and the update check are the app's,
+        // not the window's. Silent means not shown, and nothing else.
+        SyncController.shared.start()
         // SwiftUI puts its own object between the app and this one, and it keeps
         // the reopen event to itself — applicationShouldHandleReopen is never
         // called here, which is what left an invisible copy with no way back.

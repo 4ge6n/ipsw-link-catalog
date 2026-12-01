@@ -74,6 +74,27 @@ def row_date(page: str, at: int) -> str | None:
     local = datetime(year, month, day, 10, 0, tzinfo=ZoneInfo("America/Los_Angeles"))
     return local.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
+LABEL = re.compile(r'<(?:div|a|span)\b[^>]*class="font-bold\b[^"]*"[^>]*>\s*([^<]+)')
+
+def row_label(page: str, at: int) -> str | None:
+    """The name printed for the build whose download link sits at `at`.
+
+    It is read from that link's own table row. Taking the last bold text
+    before the link instead broke when the page moved the name from a
+    <div class="font-bold"> into an <a class="font-bold …">: every build fell
+    back to "<version> beta", RCs and finals included, and the forecast then
+    counted twelve betas of 27.2. A row with no name of its own gives None
+    rather than borrowing a neighbour's.
+    """
+    start = page.rfind("<tr", 0, at)
+    if start >= 0 and page.rfind("</tr>", start, at) < 0:
+        found = LABEL.search(page, start, at)
+        if found:
+            return html.unescape(found.group(1)).strip()
+    # Pages laid out without a table: the nearest name above the link.
+    found = LABEL.findall(page[:at])
+    return html.unescape(found[-1]).strip() if found else None
+
 def candidates_for_device(item: tuple[str, str, str], timeout: int) -> list[dict]:
     os_key, track, identifier = item
     try:
@@ -85,6 +106,8 @@ def candidates_for_device(item: tuple[str, str, str], timeout: int) -> list[dict
     # and those truncations were then learned as the devices' names.
     title = re.search(r"<title>\s*(.+?)\s+[–—-]\s+", page, re.S)
     name = html.unescape(title.group(1)).strip() if title else identifier
+    # The title became "iPhone Duo IPSW – …"; the word names the page, not the device.
+    name = re.sub(r"\s+IPSWs?$", "", name, flags=re.I) or identifier
     candidates=[]
     for match in APPLE_URL.finditer(page):
         url = html.unescape(match.group(1))
@@ -92,9 +115,7 @@ def candidates_for_device(item: tuple[str, str, str], timeout: int) -> list[dict
         if not parsed:
             continue
         version, build = parsed.groups()
-        preceding=page[:match.start()]
-        labels=re.findall(r'<div class="font-bold">\s*([^<]+)', preceding)
-        label=html.unescape(labels[-1]).strip() if labels else f"{version} beta"
+        label=row_label(page, match.start()) or f"{version} beta"
         released_at=row_date(page, match.start())
         # The source track is authoritative for historical iPad builds: iOS
         # existed before iPadOS, so identifier-based classification alone

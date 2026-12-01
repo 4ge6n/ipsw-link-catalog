@@ -259,16 +259,20 @@ extension SyncEngine {
     ) async throws {
         var lastFailure: Error?
         for attempt in 1...4 {
-            var held = transfer
+            // The progress callback may run on any thread, so it reports a
+            // copy of its own rather than writing to one shared with this loop;
+            // what arrived is read back from the file instead.
+            let held = transfer
             do {
                 try await download(firmware.url, to: destination, from: held.resumedFrom) { received in
-                    held.received = received
-                    Task { @MainActor in report(held) }
+                    var now = held
+                    now.received = received
+                    Task { @MainActor in report(now) }
                 }
-                transfer = held
+                transfer.received = fileSize(destination) ?? transfer.received
                 return
             } catch is CancellationError {
-                transfer = held
+                transfer.received = fileSize(destination) ?? transfer.received
                 throw CancellationError()
             } catch {
                 lastFailure = error
@@ -293,7 +297,7 @@ extension SyncEngine {
     nonisolated private func download(_ url: URL, to destination: URL, from offset: Int64,
                           progress: @escaping @Sendable (Int64) -> Void) async throws {
         let receiver = Receiver(to: destination, from: offset,
-                                progress: progress, shouldStop: await stopRequested)
+                                progress: progress, shouldStop: stopRequested)
         try await receiver.receive(url, using: Self.transferConfiguration)
     }
 
@@ -414,14 +418,18 @@ extension SyncEngine {
             + everyBuild(platform, channel: .beta)
         var sums: [String: String] = [:]
         var names: [String: String] = [:]
+        var covers: [String: [String]] = [:]
         for release in known {
             for firmware in release.firmwares {
                 if let sha1 = firmware.sha1 { sums[firmware.filename] = sha1 }
                 names[firmware.filename] = firmware.name
+                covers[firmware.filename] = firmware.devices
             }
         }
+        // Newest device first, and its newest build before its older ones.
         let files = ((try? FileManager.default.contentsOfDirectory(atPath: folder.path(percentEncoded: false))) ?? [])
-            .filter { $0.hasSuffix(".ipsw") }.sorted()
+            .filter { $0.hasSuffix(".ipsw") }
+            .sorted { Firmware.comesFirst($0, $1, devices: { covers[$0] ?? [] }) }
         guard !files.isEmpty else {
             await log(LogEntry(kind: .info, message: String(format: String(localized: "Nothing to check in %@"), folder.lastPathComponent)))
             return
@@ -445,7 +453,21 @@ extension SyncEngine {
         await hashing.setLimit(limit)
         struct Tally: Sendable { var good = 0, bad = 0, unknown = 0 }
         let tally = await withTaskGroup(of: Tally.self) { group in
+            var total = Tally()
+            func add(_ one: Tally) {
+                total.good += one.good; total.bad += one.bad; total.unknown += one.unknown
+            }
+            // Started in the order above and no faster than they can be
+            // hashed. Every file used to be started at once to wait at the
+            // gate, and which was let through next was whichever task the
+            // system happened to run first.
+            var running = 0
             for name in files {
+                if running >= max(1, limit), let one = await group.next() {
+                    add(one)
+                    running -= 1
+                }
+                running += 1
                 group.addTask { [self] in
                     var result = Tally()
                     if await isCancelled { return result }
@@ -488,10 +510,7 @@ extension SyncEngine {
                     return result
                 }
             }
-            var total = Tally()
-            for await one in group {
-                total.good += one.good; total.bad += one.bad; total.unknown += one.unknown
-            }
+            for await one in group { add(one) }
             return total
         }
         let (good, bad, unknown) = (tally.good, tally.bad, tally.unknown)

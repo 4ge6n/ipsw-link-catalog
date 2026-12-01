@@ -83,9 +83,42 @@ final class SyncController {
         }
     }
 
-    /// Begin watching Apple's page. Kept apart from init so the watch starts
-    /// when the interface is up and a notification has somewhere to land.
-    func beginWatching() { watch.begin(with: self) }
+    /// Held from launch to quit. An app with no Dock icon and no window is
+    /// what macOS naps hardest: its timers are stretched from minutes to
+    /// hours, its network is throttled, and it may be quit outright to save
+    /// memory — the silent app was asleep far more than it was running. This
+    /// says it is doing work the person asked for, so it runs like any app
+    /// with a window open. The Mac may still sleep; a run in progress holds
+    /// that off on its own.
+    @ObservationIgnored private var lifetime: NSObjectProtocol?
+
+    /// Everything the app does in the background, begun once at launch by the
+    /// app delegate — never by a window, which a silent launch never shows.
+    func start() {
+        guard lifetime == nil else { return }
+        lifetime = ProcessInfo.processInfo.beginActivity(
+            options: [.userInitiatedAllowingIdleSystemSleep, .suddenTerminationDisabled, .automaticTerminationDisabled],
+            reason: "Keeping restore images up to date on a schedule")
+        ProcessInfo.processInfo.disableAutomaticTermination("Keeping restore images up to date on a schedule")
+        // Each of these can wait on something outside the app — the
+        // notification service, the network — so none of them is allowed to
+        // hold up the ones after it.
+        Task.detached {
+            _ = try? await UNUserNotificationCenter.current().requestAuthorization(options: [.alert])
+        }
+        // Apple's page, watched from here on, so a build posted this afternoon
+        // is announced, and fetched, this afternoon.
+        watch.begin(with: self)
+        // Left running for weeks, the app would otherwise only look for its
+        // own updates after a sync.
+        if settings.shouldCheckForUpdateAtLaunch() {
+            Task { await updater.check(installAutomatically: true) }
+        }
+        settings.hasLaunchedBefore = true
+        note(.detail, settings.isHidden
+             ? String(localized: "Started silently; running in the background.")
+             : String(localized: "Started."))
+    }
 
     /// Load the device list so the interface can offer it.
     func loadDevices() async {
@@ -336,23 +369,23 @@ final class SyncController {
         for platform in Platform.allCases {
             if let folder = settings.folder(for: platform) { folders.append((platform, folder)) }
         }
-        // Every platform at once, sharing one limit on how many are hashed.
-        await withTaskGroup(of: Void.self) { group in
-            for (platform, folder) in folders {
-                group.addTask { [engine, settings] in
-                    let scoped = folder.startAccessingSecurityScopedResource()
-                    defer { if scoped { folder.stopAccessingSecurityScopedResource() } }
-                    do {
-                        try await engine.verify(
-                            platform, in: folder,
-                            concurrently: min(max(settings.maxConcurrent, 1), 4),
-                            report: { [weak self] transfer in self?.update(transfer) },
-                            log: { [weak self] entry in self?.record(entry, platform: platform) })
-                    } catch {
-                        await self.note(.bad, error.localizedDescription)
-                    }
-                }
+        // One platform after another, iPhone first, each newest device first.
+        // They used to go all at once, sharing one limit on how many were
+        // hashed — so the same few checks ran either way, but which ones was
+        // a scramble of every folder, and the list read in no order at all.
+        for (platform, folder) in folders {
+            let scoped = folder.startAccessingSecurityScopedResource()
+            defer { if scoped { folder.stopAccessingSecurityScopedResource() } }
+            do {
+                try await engine.verify(
+                    platform, in: folder,
+                    concurrently: min(max(settings.maxConcurrent, 1), 4),
+                    report: { [weak self] transfer in self?.update(transfer) },
+                    log: { [weak self] entry in self?.record(entry, platform: platform) })
+            } catch {
+                note(.bad, error.localizedDescription)
             }
+            if await engine.isCancelled { break }
         }
         running = false
     }

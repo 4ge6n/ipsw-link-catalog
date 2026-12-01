@@ -70,6 +70,39 @@ struct Firmware: Codable, Identifiable, Hashable {
         return highest ?? Firmware.parts(of: name)
     }
 
+    /// Which of two restore images to deal with first: the newest device,
+    /// then the newest build of it, and anything that names no device last.
+    ///
+    /// A check of a whole drive used to go in the folder's alphabetical order
+    /// — iPad13 before iPad8, a 16.7 before a 27.2 — and then in whatever
+    /// order the waiting checks happened to be let through, so the phone in
+    /// your pocket could be the last one looked at. `devices` says what each
+    /// file is for where its name does not (iPhone_4.7_P3_16.7.16).
+    static func comesFirst(_ one: String, _ other: String, devices: (String) -> [String]) -> Bool {
+        func model(_ name: String) -> (kind: String, major: Int, minor: Int) {
+            let found = devices(name).isEmpty ? Firmware.devices(in: name) : devices(name)
+            return found.map(parts(of:)).max { ($0.major, $0.minor) < ($1.major, $1.minor) } ?? ("~", 0, 0)
+        }
+        let left = model(one), right = model(other)
+        if left.kind != right.kind { return left.kind < right.kind }
+        if left.major != right.major { return left.major > right.major }
+        if left.minor != right.minor { return left.minor > right.minor }
+        let a = versionAndBuild(of: one), b = versionAndBuild(of: other)
+        let byVersion = a.version.compare(b.version, options: .numeric)
+        if byVersion != .orderedSame { return byVersion == .orderedDescending }
+        let byBuild = a.build.compare(b.build, options: .numeric)
+        if byBuild != .orderedSame { return byBuild == .orderedDescending }
+        return one < other
+    }
+
+    /// iPhone19,4_27.2_24B91020_Restore.ipsw → ("27.2", "24B91020").
+    static func versionAndBuild(of filename: String) -> (version: String, build: String) {
+        guard let match = filename.firstMatch(of: #/_([0-9][0-9.]*)_([0-9]+[A-Za-z][A-Za-z0-9]*)_Restore\.ipsw$/#) else {
+            return ("", "")
+        }
+        return (String(match.1), String(match.2))
+    }
+
     /// iPhone18,5 → ("iPhone", 18, 5).
     private static func parts(of identifier: String) -> (kind: String, major: Int, minor: Int) {
         let kind = identifier.prefix { !$0.isNumber }
@@ -285,8 +318,53 @@ struct CatalogClient {
         }
         let decoder = JSONDecoder()
         decoder.dateDecodingStrategy = .iso8601
-        return try decoder.decode(Catalog.self, from: data).covering(platform)
+        let catalog = try decoder.decode(Catalog.self, from: data)
+        DeviceNames.learn(from: catalog.releases)
+        return catalog.covering(platform)
     }
+}
+
+/// What Apple calls each device.
+///
+/// The catalog says it first: an image made for one device carries that
+/// device's name, and every document read is learned from. The table the
+/// pipeline keeps (config/device-names.json, carried in both apps) answers
+/// for the rest — a device that has only ever shared an image with others,
+/// or one asked about before anything has been read. The table alone was the
+/// answer before, and an app built before a device came out called it
+/// "iPhone19,4" for as long as it stayed installed, while the catalog it was
+/// reading said "iPhone Duo" all along.
+enum DeviceNames {
+    private static let table: [String: String] = {
+        guard let url = Bundle.main.url(forResource: "device-names", withExtension: "json"),
+              let data = try? Data(contentsOf: url),
+              let names = try? JSONDecoder().decode([String: String].self, from: data) else { return [:] }
+        return names
+    }()
+
+    private static let lock = NSLock()
+    nonisolated(unsafe) private static var learned: [String: String] = [:]
+
+    static func learn(from releases: [Release]) {
+        var found: [String: String] = [:]
+        for release in releases {
+            for firmware in release.firmwares where firmware.devices.count == 1 {
+                let device = firmware.devices[0]
+                // A name that is only the identifier again says nothing.
+                guard firmware.name != device, !firmware.name.isEmpty else { continue }
+                found[device] = firmware.name
+            }
+        }
+        guard !found.isEmpty else { return }
+        lock.lock(); learned.merge(found) { _, new in new }; lock.unlock()
+    }
+
+    static func known(_ identifier: String) -> String? {
+        lock.lock(); let heard = learned[identifier]; lock.unlock()
+        return heard ?? table[identifier]
+    }
+
+    static func name(_ identifier: String) -> String { known(identifier) ?? identifier }
 }
 
 enum SyncError: LocalizedError {

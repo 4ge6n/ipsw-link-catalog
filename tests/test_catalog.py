@@ -65,6 +65,22 @@ class CatalogTests(unittest.TestCase):
         with patch("scripts.sources.ipswbeta.get_text", return_value='<div class="font-bold">10.1 beta</div> data-url="https://updates.cdn-apple.com/iPad3,4_10.1_14B1_Restore.ipsw"'):
             row=ipswbeta.candidates_for_device(("ios", "10.x", "iPad3,4"), 1)[0]
         self.assertEqual(row["os_key"], "ios")
+    def test_ipswbeta_label_is_read_from_the_links_own_row(self):
+        # The page as of November 2026: the name is an <a class="font-bold …">,
+        # a section heading is bold too, and the title ends in "IPSW".
+        page=('<title>iPhone Duo IPSW – iOS 27.2 &amp; All 27.x Builds (iPhone19,4)</title>'
+              '<summary><span class="font-bold">iOS 27.2</span></summary><table><tbody>'
+              '<tr><td><a href="/ios/27.x/27.2" class="font-bold hover:x">27.2</a></td><td>November 3, 2026</td>'
+              '<td><button data-url="https://updates.cdn-apple.com/a/iPhone19,4_27.2_24B119_Restore.ipsw"></button></td></tr>'
+              '<tr><td><a href="/ios/27.x/27.2-rc" class="font-bold">27.2 RC</a></td><td>October 19, 2026</td>'
+              '<td><button data-url="https://updates.cdn-apple.com/a/iPhone19,4_27.2_24B115_Restore.ipsw"></button></td></tr>'
+              '<tr><td><a href="/ios/27.x/27.2-beta-4" class="font-bold">27.2 beta 4</a></td><td>October 13, 2026</td>'
+              '<td><button data-url="https://updates.cdn-apple.com/a/iPhone19,4_27.2_24B5110a_Restore.ipsw"></button></td></tr>'
+              '</tbody></table>')
+        with patch("scripts.sources.ipswbeta.get_text", return_value=page):
+            rows=ipswbeta.candidates_for_device(("ios", "27.x", "iPhone19,4"), 1)
+        self.assertEqual([r["label"] for r in rows], ["27.2", "27.2 RC", "27.2 beta 4"])
+        self.assertEqual({r["name"] for r in rows}, {"iPhone Duo"})
     def test_beta_labels_are_human_readable_on_pages(self):
         self.assertEqual(display_version({"version":"27.0", "data":"27.0-beta-2/24A.json"}), "27.0 Beta 2")
         self.assertEqual(display_version({"version":"27.0", "data":"27.0-rc/24A.json"}), "27.0 RC")

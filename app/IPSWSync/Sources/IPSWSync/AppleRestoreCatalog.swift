@@ -32,7 +32,7 @@ actor AppleRestoreCatalog {
     /// Read it — unless it was read within `keepingFor`, in which case what was
     /// read then is what comes back. `.zero` always asks.
     func read(naming names: [String: String] = [:], keepingFor: TimeInterval = 0) async throws -> [Release] {
-        if !held.isEmpty, let lastRead, Date.now.timeIntervalSince(lastRead) < keepingFor { return held }
+        if !held.isEmpty, let lastRead, Date.now.timeIntervalSince(lastRead) < keepingFor { return named(held, names) }
         var request = URLRequest(url: source)
         request.cachePolicy = .reloadIgnoringLocalCacheData
         request.timeoutInterval = 60
@@ -43,16 +43,33 @@ actor AppleRestoreCatalog {
         lastRead = .now
         // Unchanged. Apple sends no body at all, which is the point of asking
         // this way.
-        if http.statusCode == 304 { return held }
+        if http.statusCode == 304 { return named(held, names) }
         guard http.statusCode == 200 else { throw SyncError.appleCatalogUnavailable }
         let tree = try PropertyListSerialization.propertyList(from: data, format: nil)
-        held = group(entries(in: tree).compactMap { firmware(from: $0, names: names) })
+        held = group(entries(in: tree).compactMap { firmware(from: $0) })
         lastModified = http.value(forHTTPHeaderField: "Last-Modified")
-        return held
+        return named(held, names)
+    }
+
+    /// Names put on as each answer goes out, not once as the catalog is read.
+    /// What is held is kept for as long as Apple answers "not modified" — days
+    /// — and a name settled at the first read stayed whatever it was then:
+    /// the identifier, for a device the catalog had not named yet.
+    private func named(_ releases: [Release], _ names: [String: String]) -> [Release] {
+        releases.map { release in
+            Release(id: release.id, version: release.version, versionLabel: release.versionLabel,
+                    build: release.build, releasedAt: release.releasedAt,
+                    firmwares: release.firmwares.map { firmware in
+                        let device = firmware.devices.first ?? ""
+                        return Firmware(id: firmware.id, name: names[device] ?? DeviceNames.name(device),
+                                        devices: firmware.devices, filename: firmware.filename,
+                                        url: firmware.url, sha1: firmware.sha1, signed: firmware.signed)
+                    })
+        }
     }
 
     /// What was read last, without asking again.
-    var current: [Release] { held }
+    var current: [Release] { named(held, [:]) }
 
     /// One line of Apple's catalog, flattened out of the tree it arrives in.
     private struct Entry {
@@ -63,10 +80,10 @@ actor AppleRestoreCatalog {
         let sha1: String?
     }
 
-    private func firmware(from entry: Entry, names: [String: String]) -> (Firmware, String)? {
+    private func firmware(from entry: Entry) -> (Firmware, String)? {
         guard let link = URL(string: entry.url), AppleHosts.allowed.contains(link.host() ?? "") else { return nil }
         let firmware = Firmware(id: "\(entry.device)-\(entry.build)",
-                                name: names[entry.device] ?? entry.device,
+                                name: entry.device,
                                 devices: [entry.device], filename: link.lastPathComponent, url: link,
                                 sha1: (entry.sha1?.isEmpty ?? true) ? nil : entry.sha1?.lowercased(),
                                 // Being in this catalog at all is what signed means.

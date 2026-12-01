@@ -349,7 +349,11 @@ extension ReleaseFeed {
     /// Betas grouped by the version they lead up to, oldest track first.
     func betaTracks(for platform: Platform) -> [(version: String, builds: [Entry])] {
         var byVersion: [String: [Entry]] = [:]
-        var seen = Set<String>()
+        // A build that shipped is not a beta, whatever the beta track calls
+        // it. For a week in November 2026 the catalog labelled every 27.x
+        // build "beta" — 27.2's RC and the 27.2 that shipped among them — and
+        // 27.2 was read as a version with eight beta 1s.
+        var seen = Set(dated(platform).filter { $0.channel == .release }.map(\.release.build))
         for entry in dated(platform) where entry.release.prerelease != nil {
             guard seen.insert(entry.release.build).inserted else { continue }
             byVersion[entry.release.version, default: []].append(entry)
@@ -544,8 +548,18 @@ extension ReleaseFeed {
         }
 
         // MARK: A new version's first beta
-        let cycles = tracks.filter { $0.builds.count >= 2 && VersionSlot($0.version)?.patch == nil }
-        if let newest = cycles.last, let slot = VersionSlot(newest.version), let firstAt = atDate(newest.builds.first) {
+        // Every version that has begun counts, however few builds it has: the
+        // newest is the one the next version follows. Counting only those with
+        // two builds or more left out the one just begun — with 27.3 beta 1
+        // out, the forecast was still for "27.3 beta 1", a version behind.
+        // Newest by number, not by date: an x.0 begun in June is followed by
+        // x.1, whatever older track posted a build after it.
+        let cycles = tracks.filter { VersionSlot($0.version)?.patch == nil }
+        let newestCycle = cycles.max { one, other in
+            let a = VersionSlot(one.version)!, b = VersionSlot(other.version)!
+            return (a.major, a.minor) < (b.major, b.minor)
+        }
+        if let newest = newestCycle, let slot = VersionSlot(newest.version), let firstAt = atDate(newest.builds.first) {
             var signals: [Signal] = []
             var spacing: [(String, Int)] = []
             var seasonal: [(String, Date)] = []
@@ -589,18 +603,4 @@ extension Release {
     var displayVersion: String {
         prerelease.map { "\(version) \($0)" } ?? version
     }
-}
-
-/// What Apple calls each device. The same table the pipeline publishes from,
-/// carried with the app so an iPad that only ever shares an image with three
-/// others still has a name of its own.
-enum DeviceNames {
-    private static let table: [String: String] = {
-        guard let url = Bundle.main.url(forResource: "device-names", withExtension: "json"),
-              let data = try? Data(contentsOf: url),
-              let names = try? JSONDecoder().decode([String: String].self, from: data) else { return [:] }
-        return names
-    }()
-
-    static func name(_ identifier: String) -> String { table[identifier] ?? identifier }
 }

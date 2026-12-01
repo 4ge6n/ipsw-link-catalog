@@ -12,16 +12,18 @@ enum StandardLocation {
     }
 
     /// Finder's name for each platform's folder, which is the whole point of
-    /// linking: it looks here and nowhere else. Nothing for the platforms
-    /// Finder does not restore — a Mac, a HomePod and a Vision Pro are
-    /// restored from somewhere else entirely, so there is no folder to point.
+    /// linking: it looks here and nowhere else. A Mac restored from another
+    /// Mac looks in "Mac Software Updates" — not "macOS Software Updates",
+    /// which nothing reads. Nothing for a HomePod or a Vision Pro, which are
+    /// restored from somewhere else entirely.
     static func folderName(for platform: Platform) -> String? {
         switch platform {
         case .ios: "iPhone Software Updates"
         case .ipados: "iPad Software Updates"
         case .ipod: "iPod Software Updates"
+        case .macos: "Mac Software Updates"
         case .tvos: "Apple TV Software Updates"
-        case .audioos, .visionos, .macos: nil
+        case .audioos, .visionos: nil
         }
     }
 

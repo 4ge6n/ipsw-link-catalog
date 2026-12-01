@@ -31,6 +31,9 @@ targets:
         buildPhase: resources
       - path: IPSWSync/Localizations/ja.lproj
         buildPhase: resources
+      # The names the pipeline keeps, for devices the catalog has not named yet.
+      - path: ../config/device-names.json
+        buildPhase: resources
     info:
       path: IPSWSync/Info.plist
       properties:
@@ -85,7 +88,8 @@ targets:
       - path: IPSWSync/Sources/IPSWSync/VerifiedStore.swift
       - path: IPSWSync/Sources/IPSWSync/Transparency.swift
       - path: Mobile/Sources
-      - path: Mobile/device-names.json
+      # The pipeline's own table, not a copy of it that can fall behind.
+      - path: ../config/device-names.json
         buildPhase: resources
       - path: Mobile/Assets.xcassets
       # The same wording the Mac app is read in.

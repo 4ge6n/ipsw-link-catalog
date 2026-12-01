@@ -174,6 +174,13 @@ actor SyncEngine {
             !known.contains(firmware.filename)
             && (devices.map { !$0.isDisjoint(with: firmware.devices) } ?? true)
         }
+        // Newest device first, so what is most likely to be needed is what
+        // arrives first; the catalog lists them in its own order.
+        wanted.sort { one, other in
+            Firmware.comesFirst(one.filename, other.filename, devices: { name in
+                name == one.filename ? one.devices : other.devices
+            })
+        }
         guard !wanted.isEmpty else {
             // Not a warning: a platform with none of the chosen devices on
             // it has nothing to do, and four of these per run read as four

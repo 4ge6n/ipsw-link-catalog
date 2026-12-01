@@ -31,6 +31,9 @@ cp "$binary" "$APP/Contents/MacOS/IPSWSync"
 # because Text("…") looks them up in Bundle.main and nowhere else.
 cp -R Localizations/*.lproj "$APP/Contents/Resources/"
 
+# What each device is called, for the ones the catalog has not named yet.
+cp ../../config/device-names.json "$APP/Contents/Resources/"
+
 # The icon is drawn rather than checked in, so it stays editable as code.
 icons="$(mktemp -d)/IPSWSync.iconset"
 mkdir -p "$icons"
