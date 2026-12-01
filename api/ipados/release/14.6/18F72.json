@@ -4,29 +4,16 @@
   "version": "14.6",
   "version_label": "14.6",
   "build": "18F72",
-  "released_at": "2021-05-24T16:48:01Z",
+  "released_at": "2021-05-24T20:58:11Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-01T11:10:31Z"
+      "checked_at": "2026-12-01T11:50:34Z"
     }
   ],
   "firmwares": [
-    {
-      "name": "iPad Air 4 (WiFi)",
-      "devices": [
-        "iPad13,1"
-      ],
-      "url": "https://updates.cdn-apple.com/2021SpringFCS/fullrestores/071-45334/20FC9D85-2A43-4FC8-B6E2-CD2CEEAC98FC/iPad_Fall_2020_14.6_18F72_Restore.ipsw",
-      "filename": "iPad_Fall_2020_14.6_18F72_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-01T11:10:31Z",
-        "unsigned_since": "2026-12-01T11:10:31Z"
-      }
-    },
     {
       "name": "iPad Pro (11-inch, WiFi) (3rd generation)",
       "devices": [
@@ -43,8 +30,8 @@
       "filename": "iPad_Pro_Spring_2021_14.6_18F72_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     },
     {
@@ -57,8 +44,22 @@
       "filename": "iPad_Educational_2020_14.6_18F72_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
+      }
+    },
+    {
+      "name": "iPad Air 4 (WiFi)",
+      "devices": [
+        "iPad13,1",
+        "iPad13,2"
+      ],
+      "url": "https://updates.cdn-apple.com/2021SpringFCS/fullrestores/071-45334/20FC9D85-2A43-4FC8-B6E2-CD2CEEAC98FC/iPad_Fall_2020_14.6_18F72_Restore.ipsw",
+      "filename": "iPad_Fall_2020_14.6_18F72_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     },
     {
@@ -71,8 +72,8 @@
       "filename": "iPad_Educational_14.6_18F72_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     },
     {
@@ -87,8 +88,8 @@
       "filename": "iPad_Spring_2019_14.6_18F72_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     },
     {
@@ -111,8 +112,8 @@
       "filename": "iPad_Pro_A12X_A12Z_14.6_18F72_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     },
     {
@@ -127,8 +128,8 @@
       "filename": "iPad_Pro_HFR_14.6_18F72_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     },
     {
@@ -143,8 +144,8 @@
       "filename": "iPad_64bit_TouchID_ASTC_14.6_18F72_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     },
     {
@@ -157,8 +158,8 @@
       "filename": "iPadPro_9.7_14.6_18F72_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     },
     {
@@ -171,8 +172,8 @@
       "filename": "iPadPro_12.9_14.6_18F72_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     },
     {
@@ -187,11 +188,11 @@
       "filename": "iPad_64bit_TouchID_14.6_18F72_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-01T11:10:31Z"
+  "last_seen_at": "2026-12-01T11:50:34Z"
 }

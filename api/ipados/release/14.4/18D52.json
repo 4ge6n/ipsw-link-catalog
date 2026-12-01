@@ -4,29 +4,16 @@
   "version": "14.4",
   "version_label": "14.4",
   "build": "18D52",
-  "released_at": "2021-01-26T18:06:10Z",
+  "released_at": "2021-01-26T18:06:11Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-01T11:10:31Z"
+      "checked_at": "2026-12-01T11:50:34Z"
     }
   ],
   "firmwares": [
-    {
-      "name": "iPad Air 4 (WiFi)",
-      "devices": [
-        "iPad13,1"
-      ],
-      "url": "https://updates.cdn-apple.com/2021WinterFCS/fullrestores/001-98245/02FE8E4B-8A6D-4EA0-9C1D-F19A62F9D9CE/iPad_Fall_2020_14.4_18D52_Restore.ipsw",
-      "filename": "iPad_Fall_2020_14.4_18D52_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-01T11:10:31Z",
-        "unsigned_since": "2026-12-01T11:10:31Z"
-      }
-    },
     {
       "name": "iPad 8 (WiFi)",
       "devices": [
@@ -37,8 +24,22 @@
       "filename": "iPad_Educational_2020_14.4_18D52_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
+      }
+    },
+    {
+      "name": "iPad Air 4 (WiFi)",
+      "devices": [
+        "iPad13,1",
+        "iPad13,2"
+      ],
+      "url": "https://updates.cdn-apple.com/2021WinterFCS/fullrestores/001-98245/02FE8E4B-8A6D-4EA0-9C1D-F19A62F9D9CE/iPad_Fall_2020_14.4_18D52_Restore.ipsw",
+      "filename": "iPad_Fall_2020_14.4_18D52_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     },
     {
@@ -51,8 +52,8 @@
       "filename": "iPad_Educational_14.4_18D52_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     },
     {
@@ -67,8 +68,8 @@
       "filename": "iPad_Spring_2019_14.4_18D52_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     },
     {
@@ -91,8 +92,8 @@
       "filename": "iPad_Pro_A12X_A12Z_14.4_18D52_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     },
     {
@@ -107,8 +108,8 @@
       "filename": "iPad_Pro_HFR_14.4_18D52_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     },
     {
@@ -123,8 +124,8 @@
       "filename": "iPad_64bit_TouchID_ASTC_14.4_18D52_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     },
     {
@@ -137,8 +138,8 @@
       "filename": "iPadPro_9.7_14.4_18D52_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     },
     {
@@ -151,8 +152,8 @@
       "filename": "iPadPro_12.9_14.4_18D52_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     },
     {
@@ -167,11 +168,11 @@
       "filename": "iPad_64bit_TouchID_14.4_18D52_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:50:34Z",
+        "unsigned_since": "2026-12-01T11:50:34Z"
       }
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-01T11:10:31Z"
+  "last_seen_at": "2026-12-01T11:50:34Z"
 }

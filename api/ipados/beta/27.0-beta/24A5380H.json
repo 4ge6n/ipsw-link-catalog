@@ -10,7 +10,7 @@
   "sources": [
     {
       "name": "ipswbeta.dev",
-      "checked_at": "2026-12-01T11:25:48Z"
+      "checked_at": "2026-12-01T11:50:34Z"
     }
   ],
   "firmwares": [
@@ -35,8 +35,7 @@
       "devices": [
         "iPad17,1",
         "iPad17,2",
-        "iPad17,3",
-        "iPad17,4"
+        "iPad17,3"
       ],
       "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-36356/BCAB2CB2-1693-42B7-AD25-9AECA4664F80/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5380h_Restore.ipsw",
       "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5380h_Restore.ipsw",
@@ -93,19 +92,6 @@
       }
     },
     {
-      "name": "iPad (A16) Wi-Fi + Cellular",
-      "devices": [
-        "iPad15,8"
-      ],
-      "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-36163/22BA88C3-27C2-43A4-B444-E7D6B2EB94F8/iPad15,8_27.0_24A5380h_Restore.ipsw",
-      "filename": "iPad15,8_27.0_24A5380h_Restore.ipsw",
-      "signing": {
-        "status": "unknown",
-        "checked_at": "2026-09-12T10:48:41Z",
-        "unsigned_since": null
-      }
-    },
-    {
       "name": "iPad (A16) Wi-Fi",
       "devices": [
         "iPad15,7"
@@ -123,7 +109,6 @@
       "devices": [
         "iPad15,3",
         "iPad15,4",
-        "iPad15,5",
         "iPad15,6"
       ],
       "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-36187/18F3FF99-78AF-4B3F-8E79-60DAF949DBAE/iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.0_24A5380h_Restore.ipsw",
@@ -138,7 +123,6 @@
       "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
       "devices": [
         "iPad14,3",
-        "iPad14,4",
         "iPad14,5",
         "iPad14,6"
       ],
@@ -154,7 +138,6 @@
       "name": "iPad Air 13-inch (M2) Wi-Fi IPSW",
       "devices": [
         "iPad14,10",
-        "iPad14,11",
         "iPad14,8",
         "iPad14,9"
       ],
@@ -167,10 +150,9 @@
       }
     },
     {
-      "name": "iPad mini (6th generation) Wi-Fi IPSW",
+      "name": "iPad mini 6 (WiFi)",
       "devices": [
-        "iPad14,1",
-        "iPad14,2"
+        "iPad14,1"
       ],
       "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-36210/CD017AFD-E366-45FE-8B40-05AFCEE9CB89/iPad_Fall_2021_27.0_24A5380h_Restore.ipsw",
       "filename": "iPad_Fall_2021_27.0_24A5380h_Restore.ipsw",
@@ -181,9 +163,8 @@
       }
     },
     {
-      "name": "iPad (10th generation) Wi-Fi IPSW",
+      "name": "iPad (Cellular, 10th generation)",
       "devices": [
-        "iPad13,18",
         "iPad13,19"
       ],
       "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-36177/0EC6D460-BC89-453B-8203-9D37AA47CB49/iPad_Fall_2022_27.0_24A5380h_Restore.ipsw",
@@ -213,11 +194,9 @@
       "devices": [
         "iPad13,10",
         "iPad13,11",
-        "iPad13,4",
         "iPad13,5",
         "iPad13,6",
         "iPad13,7",
-        "iPad13,8",
         "iPad13,9"
       ],
       "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-36176/B5717298-F8F4-484E-A422-48F8852D7408/iPad_Pro_Spring_2021_27.0_24A5380h_Restore.ipsw",
@@ -243,9 +222,8 @@
       }
     },
     {
-      "name": "iPad (9th generation) Wi-Fi IPSW",
+      "name": "iPad (Cellular, 9th generation)",
       "devices": [
-        "iPad12,1",
         "iPad12,2"
       ],
       "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-36171/129F16BE-330F-4058-83B7-8ADE9E55E835/iPad_10.2_2021_27.0_24A5380h_Restore.ipsw",
@@ -255,8 +233,21 @@
         "checked_at": "2026-09-12T10:48:41Z",
         "unsigned_since": null
       }
+    },
+    {
+      "name": "iPad (A16) Wi-Fi + Cellular",
+      "devices": [
+        "iPad15,8"
+      ],
+      "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-36163/22BA88C3-27C2-43A4-B444-E7D6B2EB94F8/iPad15,8_27.0_24A5380h_Restore.ipsw",
+      "filename": "iPad15,8_27.0_24A5380h_Restore.ipsw",
+      "signing": {
+        "status": "unknown",
+        "checked_at": "2026-09-12T10:48:41Z",
+        "unsigned_since": null
+      }
     }
   ],
   "first_seen_at": "2026-09-12T10:48:41Z",
-  "last_seen_at": "2026-12-01T11:25:48Z"
+  "last_seen_at": "2026-12-01T11:50:34Z"
 }
