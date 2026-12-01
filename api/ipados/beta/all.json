@@ -4,7 +4,7 @@
   "os_key": "ipados",
   "channel": "beta",
   "definition": "current latest beta or release candidate IPSWs",
-  "generated_at": "2026-12-01T11:50:34Z",
+  "generated_at": "2026-12-01T12:05:37Z",
   "release_count": 445,
   "firmware_count": 5074,
   "releases": [
@@ -50,7 +50,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.3_24C5058a_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/4dbabc71-33f5-41d1-9b5d-eb25cfd29e49/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.3_24C5058a_Restore.ipsw",
@@ -98,6 +99,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.3-beta-24C5058A-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.3_24C5058a_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallSeed/9a1755c1-cea3-465f-b818-4ae70c2f5962/iPad15,8_27.3_24C5058a_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.3-beta-24C5058A-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -114,6 +126,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.3_24C5058a_Restore.ipsw",
@@ -126,6 +139,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -150,9 +164,10 @@
         },
         {
           "id": "ipados-beta-27.3-beta-24C5058A-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.3_24C5058a_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/e6cbe758-6369-40e1-a401-38bedc11c96e/iPad_Fall_2021_27.3_24C5058a_Restore.ipsw",
@@ -160,9 +175,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.3-beta-24C5058A-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.3-beta-24C5058A-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.3_24C5058a_Restore.ipsw",
@@ -188,9 +204,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.3_24C5058a_Restore.ipsw",
@@ -211,24 +229,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.3-beta-24C5058A-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.3-beta-24C5058A-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.3_24C5058a_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/2aae26ee-ab67-4aeb-a932-6a0e3e2d37dd/iPad_10.2_2021_27.3_24C5058a_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.3-beta-24C5058A-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.3_24C5058a_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallSeed/9a1755c1-cea3-465f-b818-4ae70c2f5962/iPad15,8_27.3_24C5058a_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -276,7 +284,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.3_24C5049f_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/fbc925d5-cee7-4af6-a265-4b75b9b76c65/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.3_24C5049f_Restore.ipsw",
@@ -324,6 +333,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.3-beta-24C5049F-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.3_24C5049f_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallSeed/f3e04e37-c8c3-48e5-a091-76d6bfea9f05/iPad15,8_27.3_24C5049f_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.3-beta-24C5049F-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -340,6 +360,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.3_24C5049f_Restore.ipsw",
@@ -352,6 +373,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -376,9 +398,10 @@
         },
         {
           "id": "ipados-beta-27.3-beta-24C5049F-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.3_24C5049f_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/191ff864-9eab-4e77-b806-1f7d5c352954/iPad_Fall_2021_27.3_24C5049f_Restore.ipsw",
@@ -386,9 +409,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.3-beta-24C5049F-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.3-beta-24C5049F-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.3_24C5049f_Restore.ipsw",
@@ -414,9 +438,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.3_24C5049f_Restore.ipsw",
@@ -437,24 +463,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.3-beta-24C5049F-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.3-beta-24C5049F-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.3_24C5049f_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/41319d82-6e33-42eb-8aaf-e271a22a0e56/iPad_10.2_2021_27.3_24C5049f_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.3-beta-24C5049F-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.3_24C5049f_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallSeed/f3e04e37-c8c3-48e5-a091-76d6bfea9f05/iPad15,8_27.3_24C5049f_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -502,7 +518,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.3_24C5049d_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/2cb0d8d0-106a-401b-b2ae-f5be1a71e2aa/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.3_24C5049d_Restore.ipsw",
@@ -550,6 +567,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.3-beta-24C5049D-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.3_24C5049d_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallSeed/825d54b3-912d-48a9-bfca-2dde1750f9f4/iPad15,8_27.3_24C5049d_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.3-beta-24C5049D-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -566,6 +594,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.3_24C5049d_Restore.ipsw",
@@ -578,6 +607,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -602,9 +632,10 @@
         },
         {
           "id": "ipados-beta-27.3-beta-24C5049D-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.3_24C5049d_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/a0894e44-e89f-422f-a6ff-c31cdd4e85b0/iPad_Fall_2021_27.3_24C5049d_Restore.ipsw",
@@ -612,9 +643,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.3-beta-24C5049D-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.3-beta-24C5049D-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.3_24C5049d_Restore.ipsw",
@@ -640,9 +672,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.3_24C5049d_Restore.ipsw",
@@ -663,24 +697,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.3-beta-24C5049D-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.3-beta-24C5049D-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.3_24C5049d_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/db8500d0-01aa-4d3f-afd7-2e6277cc823b/iPad_10.2_2021_27.3_24C5049d_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.3-beta-24C5049D-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.3_24C5049d_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallSeed/825d54b3-912d-48a9-bfca-2dde1750f9f4/iPad15,8_27.3_24C5049d_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -728,7 +752,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.3_24C5037i_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/40f1fdf2-8f6a-4c62-9368-c48b082b4c4a/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.3_24C5037i_Restore.ipsw",
@@ -776,6 +801,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.3-beta-24C5037I-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.3_24C5037i_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallSeed/c94bc82f-e090-4194-bc2b-25e7dd8857f6/iPad15,8_27.3_24C5037i_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.3-beta-24C5037I-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -792,6 +828,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.3_24C5037i_Restore.ipsw",
@@ -804,6 +841,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -828,9 +866,10 @@
         },
         {
           "id": "ipados-beta-27.3-beta-24C5037I-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.3_24C5037i_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/9dc790f9-75b9-4634-af7f-0155929071e5/iPad_Fall_2021_27.3_24C5037i_Restore.ipsw",
@@ -838,9 +877,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.3-beta-24C5037I-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.3-beta-24C5037I-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.3_24C5037i_Restore.ipsw",
@@ -866,9 +906,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.3_24C5037i_Restore.ipsw",
@@ -889,24 +931,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.3-beta-24C5037I-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.3-beta-24C5037I-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.3_24C5037i_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/c6f39328-a034-4e5e-a2d2-850b0aca9250/iPad_10.2_2021_27.3_24C5037i_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.3-beta-24C5037I-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.3_24C5037i_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallSeed/c94bc82f-e090-4194-bc2b-25e7dd8857f6/iPad15,8_27.3_24C5037i_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -966,7 +998,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.2.1_24B156_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/02c18e38-cadb-4d4e-a754-96c00d73e8eb/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.2.1_24B156_Restore.ipsw",
@@ -1014,6 +1047,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.2.1-beta-24B156-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.2.1_24B156_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallFCS/226875e5-59bd-49ac-bd87-55a52a78808d/iPad15,8_27.2.1_24B156_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.2.1-beta-24B156-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -1030,6 +1074,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.2.1_24B156_Restore.ipsw",
@@ -1042,6 +1087,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -1066,9 +1112,10 @@
         },
         {
           "id": "ipados-beta-27.2.1-beta-24B156-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.2.1_24B156_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/3817acb0-03ca-45b0-9e74-e37622c5d7a6/iPad_Fall_2021_27.2.1_24B156_Restore.ipsw",
@@ -1076,9 +1123,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.2.1-beta-24B156-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.2.1-beta-24B156-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.2.1_24B156_Restore.ipsw",
@@ -1104,9 +1152,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.2.1_24B156_Restore.ipsw",
@@ -1127,24 +1177,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.2.1-beta-24B156-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.2.1-beta-24B156-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.2.1_24B156_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/6eeacb3e-d8d3-4618-a407-33baab59d8a0/iPad_10.2_2021_27.2.1_24B156_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.2.1-beta-24B156-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.2.1_24B156_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallFCS/226875e5-59bd-49ac-bd87-55a52a78808d/iPad15,8_27.2.1_24B156_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -1204,7 +1244,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.2_24B119_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/b79b2e3c-6409-4d03-a01c-01b2a07cbabb/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.2_24B119_Restore.ipsw",
@@ -1252,6 +1293,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.2-beta-24B119-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.2_24B119_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallFCS/9d05d84a-50ed-46d2-bfaa-2347523753af/iPad15,8_27.2_24B119_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.2-beta-24B119-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -1268,6 +1320,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.2_24B119_Restore.ipsw",
@@ -1280,6 +1333,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -1304,9 +1358,10 @@
         },
         {
           "id": "ipados-beta-27.2-beta-24B119-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.2_24B119_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/e15bb4ab-bbba-4e3f-a400-0036b9f75bf8/iPad_Fall_2021_27.2_24B119_Restore.ipsw",
@@ -1314,9 +1369,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.2-beta-24B119-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.2-beta-24B119-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.2_24B119_Restore.ipsw",
@@ -1342,9 +1398,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.2_24B119_Restore.ipsw",
@@ -1365,24 +1423,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.2-beta-24B119-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.2-beta-24B119-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.2_24B119_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/4ed6b0d9-7721-4690-b843-664305638776/iPad_10.2_2021_27.2_24B119_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.2-beta-24B119-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.2_24B119_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallFCS/9d05d84a-50ed-46d2-bfaa-2347523753af/iPad15,8_27.2_24B119_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -1418,7 +1466,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.2_24B115_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/0fddbf47-284c-41de-8b95-6b38e982faef/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.2_24B115_Restore.ipsw",
@@ -1466,6 +1515,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.2-beta-24B115-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.2_24B115_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallFCS/c97a9ea2-7f00-47f4-908f-df387e0a3b70/iPad15,8_27.2_24B115_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.2-beta-24B115-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -1482,6 +1542,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.2_24B115_Restore.ipsw",
@@ -1494,6 +1555,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -1518,9 +1580,10 @@
         },
         {
           "id": "ipados-beta-27.2-beta-24B115-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.2_24B115_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/903db3d2-86fe-474b-b4d4-99a1f9dd333d/iPad_Fall_2021_27.2_24B115_Restore.ipsw",
@@ -1528,9 +1591,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.2-beta-24B115-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.2-beta-24B115-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.2_24B115_Restore.ipsw",
@@ -1556,9 +1620,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.2_24B115_Restore.ipsw",
@@ -1579,24 +1645,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.2-beta-24B115-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.2-beta-24B115-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.2_24B115_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/0e0176b6-47a0-4d6c-92b5-d9f1ec2fcd29/iPad_10.2_2021_27.2_24B115_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.2-beta-24B115-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.2_24B115_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallFCS/c97a9ea2-7f00-47f4-908f-df387e0a3b70/iPad15,8_27.2_24B115_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -1632,7 +1688,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.2_24B5110a_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/f7fc8a59-764f-4df6-b63f-357776b24beb/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.2_24B5110a_Restore.ipsw",
@@ -1680,6 +1737,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.2-beta-24B5110A-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.2_24B5110a_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallSeed/d2aa33c7-b29e-498f-83e5-d651d4b1c7c9/iPad15,8_27.2_24B5110a_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.2-beta-24B5110A-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -1696,6 +1764,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.2_24B5110a_Restore.ipsw",
@@ -1708,6 +1777,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -1732,9 +1802,10 @@
         },
         {
           "id": "ipados-beta-27.2-beta-24B5110A-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.2_24B5110a_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/a7c3e868-b53e-4327-aa9b-cf063dd4572c/iPad_Fall_2021_27.2_24B5110a_Restore.ipsw",
@@ -1742,9 +1813,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.2-beta-24B5110A-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.2-beta-24B5110A-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.2_24B5110a_Restore.ipsw",
@@ -1770,9 +1842,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.2_24B5110a_Restore.ipsw",
@@ -1793,24 +1867,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.2-beta-24B5110A-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.2-beta-24B5110A-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.2_24B5110a_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/3b84b767-7beb-4dbf-a9b5-39447060bbd8/iPad_10.2_2021_27.2_24B5110a_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.2-beta-24B5110A-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.2_24B5110a_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallSeed/d2aa33c7-b29e-498f-83e5-d651d4b1c7c9/iPad15,8_27.2_24B5110a_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -1846,7 +1910,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.2_24B5099f_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/eee1933f-6955-4c9d-b04d-f9411393d5c7/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.2_24B5099f_Restore.ipsw",
@@ -1894,6 +1959,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.2-beta-24B5099F-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.2_24B5099f_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallSeed/c54fc902-0eaf-4d0b-9ba6-558ec9deaf56/iPad15,8_27.2_24B5099f_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.2-beta-24B5099F-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -1910,6 +1986,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.2_24B5099f_Restore.ipsw",
@@ -1922,6 +1999,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -1946,9 +2024,10 @@
         },
         {
           "id": "ipados-beta-27.2-beta-24B5099F-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.2_24B5099f_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/96bd8510-d511-46d1-a952-1a8417fcaca2/iPad_Fall_2021_27.2_24B5099f_Restore.ipsw",
@@ -1956,9 +2035,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.2-beta-24B5099F-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.2-beta-24B5099F-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.2_24B5099f_Restore.ipsw",
@@ -1984,9 +2064,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.2_24B5099f_Restore.ipsw",
@@ -2007,24 +2089,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.2-beta-24B5099F-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.2-beta-24B5099F-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.2_24B5099f_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/71237aa3-d6ca-4d1f-82d9-ab6a66d8621d/iPad_10.2_2021_27.2_24B5099f_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.2-beta-24B5099F-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.2_24B5099f_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallSeed/c54fc902-0eaf-4d0b-9ba6-558ec9deaf56/iPad15,8_27.2_24B5099f_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -2060,7 +2132,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.2_24B5089g_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/55e8d3d5-44d1-4396-8c07-c931e4577dbb/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.2_24B5089g_Restore.ipsw",
@@ -2108,6 +2181,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.2-beta-24B5089G-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.2_24B5089g_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallSeed/55aebf67-9925-4ad3-8f9a-d280cd08bc73/iPad15,8_27.2_24B5089g_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.2-beta-24B5089G-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -2124,6 +2208,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.2_24B5089g_Restore.ipsw",
@@ -2136,6 +2221,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -2160,9 +2246,10 @@
         },
         {
           "id": "ipados-beta-27.2-beta-24B5089G-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.2_24B5089g_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/d36da674-c1d0-4a9a-8c62-df55ad8f9c4b/iPad_Fall_2021_27.2_24B5089g_Restore.ipsw",
@@ -2170,9 +2257,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.2-beta-24B5089G-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.2-beta-24B5089G-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.2_24B5089g_Restore.ipsw",
@@ -2198,9 +2286,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.2_24B5089g_Restore.ipsw",
@@ -2221,24 +2311,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.2-beta-24B5089G-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.2-beta-24B5089G-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.2_24B5089g_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/174c721c-b467-49b9-a234-a37d11f11077/iPad_10.2_2021_27.2_24B5089g_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.2-beta-24B5089G-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.2_24B5089g_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallSeed/55aebf67-9925-4ad3-8f9a-d280cd08bc73/iPad15,8_27.2_24B5089g_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -2274,7 +2354,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.2_24B5084k_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/aeda8fab-9e70-4d80-a36a-cc151fad9c8b/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.2_24B5084k_Restore.ipsw",
@@ -2322,6 +2403,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.2-beta-24B5084K-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.2_24B5084k_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallSeed/a0b640d7-d6b0-44e7-9663-0b52e2e298de/iPad15,8_27.2_24B5084k_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.2-beta-24B5084K-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -2338,6 +2430,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.2_24B5084k_Restore.ipsw",
@@ -2350,6 +2443,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -2374,9 +2468,10 @@
         },
         {
           "id": "ipados-beta-27.2-beta-24B5084K-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.2_24B5084k_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/2cbc62cb-e897-4359-8e6a-8081036a4583/iPad_Fall_2021_27.2_24B5084k_Restore.ipsw",
@@ -2384,9 +2479,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.2-beta-24B5084K-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.2-beta-24B5084K-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.2_24B5084k_Restore.ipsw",
@@ -2412,9 +2508,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.2_24B5084k_Restore.ipsw",
@@ -2435,24 +2533,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.2-beta-24B5084K-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.2-beta-24B5084K-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.2_24B5084k_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallSeed/c2459cb3-626d-411a-8634-73a16e2c8770/iPad_10.2_2021_27.2_24B5084k_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.2-beta-24B5084K-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.2_24B5084k_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallSeed/a0b640d7-d6b0-44e7-9663-0b52e2e298de/iPad15,8_27.2_24B5084k_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -2488,7 +2576,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0.1_24A446_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/6074e110-d48d-40c2-b0e8-b611520941a3/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0.1_24A446_Restore.ipsw",
@@ -2536,6 +2625,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.0.1-beta-24A446-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.0.1_24A446_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallFCS/a7f92b43-b83e-43d9-9b50-1182f43f145b/iPad15,8_27.0.1_24A446_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.0.1-beta-24A446-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -2552,6 +2652,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.0.1_24A446_Restore.ipsw",
@@ -2564,6 +2665,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -2588,9 +2690,10 @@
         },
         {
           "id": "ipados-beta-27.0.1-beta-24A446-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.0.1_24A446_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/eb7944a5-fcdf-4e99-8954-4f7fb4ecf05e/iPad_Fall_2021_27.0.1_24A446_Restore.ipsw",
@@ -2598,9 +2701,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0.1-beta-24A446-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.0.1-beta-24A446-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.0.1_24A446_Restore.ipsw",
@@ -2626,9 +2730,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.0.1_24A446_Restore.ipsw",
@@ -2649,24 +2755,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0.1-beta-24A446-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.0.1-beta-24A446-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.0.1_24A446_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/699adf95-3b18-4724-bc55-926f30fa5c65/iPad_10.2_2021_27.0.1_24A446_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.0.1-beta-24A446-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.0.1_24A446_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallFCS/a7f92b43-b83e-43d9-9b50-1182f43f145b/iPad15,8_27.0.1_24A446_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -2702,7 +2798,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A437_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/3d6d90ea-e942-4a86-834f-939769d6e3f4/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A437_Restore.ipsw",
@@ -2750,6 +2847,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.0-beta-24A437-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.0_24A437_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallFCS/a19dfefc-4acb-472a-b250-9b31a5837a83/iPad15,8_27.0_24A437_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.0-beta-24A437-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -2766,6 +2874,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.0_24A437_Restore.ipsw",
@@ -2778,6 +2887,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -2802,9 +2912,10 @@
         },
         {
           "id": "ipados-beta-27.0-beta-24A437-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.0_24A437_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/bcd73291-ec0a-4edd-bb98-5a2e35e5cbd1/iPad_Fall_2021_27.0_24A437_Restore.ipsw",
@@ -2812,9 +2923,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A437-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.0-beta-24A437-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.0_24A437_Restore.ipsw",
@@ -2840,9 +2952,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.0_24A437_Restore.ipsw",
@@ -2863,24 +2977,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A437-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.0-beta-24A437-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.0_24A437_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/321c533c-197f-4753-8ea6-b35bdbcc4985/iPad_10.2_2021_27.0_24A437_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.0-beta-24A437-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.0_24A437_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallFCS/a19dfefc-4acb-472a-b250-9b31a5837a83/iPad15,8_27.0_24A437_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -2916,7 +3020,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A435_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/5edfcbfa-6480-4408-9ce8-7a8c45baecda/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A435_Restore.ipsw",
@@ -2964,6 +3069,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.0-beta-24A435-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.0_24A435_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallFCS/0ec00d29-f8ad-4291-86cd-6ef3ce61c6bc/iPad15,8_27.0_24A435_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.0-beta-24A435-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -2980,6 +3096,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.0_24A435_Restore.ipsw",
@@ -2992,6 +3109,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -3005,6 +3123,7 @@
           "name": "iPad Air 13-inch (M2) Wi-Fi IPSW",
           "devices": [
             "iPad14,10",
+            "iPad14,11",
             "iPad14,8",
             "iPad14,9"
           ],
@@ -3015,9 +3134,10 @@
         },
         {
           "id": "ipados-beta-27.0-beta-24A435-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.0_24A435_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/9156abe3-f005-4e23-81e9-945acb7666f2/iPad_Fall_2021_27.0_24A435_Restore.ipsw",
@@ -3025,9 +3145,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A435-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.0-beta-24A435-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.0_24A435_Restore.ipsw",
@@ -3053,9 +3174,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.0_24A435_Restore.ipsw",
@@ -3076,24 +3199,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A435-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.0-beta-24A435-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.0_24A435_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/714be7bd-22bf-421e-992a-1af52df9d266/iPad_10.2_2021_27.0_24A435_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.0-beta-24A435-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.0_24A435_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallFCS/0ec00d29-f8ad-4291-86cd-6ef3ce61c6bc/iPad15,8_27.0_24A435_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -3129,7 +3242,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5430a_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/1966dbf8-1237-4690-b641-77a77203c2cf/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5430a_Restore.ipsw",
@@ -3177,6 +3291,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.0-beta-24A5430A-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.0_24A5430a_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026SpringSeed/372afb33-574d-41cb-af97-5c3465418fb3/iPad15,8_27.0_24A5430a_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.0-beta-24A5430A-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -3193,6 +3318,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.0_24A5430a_Restore.ipsw",
@@ -3205,6 +3331,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -3218,6 +3345,7 @@
           "name": "iPad Air 13-inch (M2) Wi-Fi IPSW",
           "devices": [
             "iPad14,10",
+            "iPad14,11",
             "iPad14,8",
             "iPad14,9"
           ],
@@ -3228,9 +3356,10 @@
         },
         {
           "id": "ipados-beta-27.0-beta-24A5430A-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.0_24A5430a_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/61e0c4b0-3f55-4c68-b216-507a92ee298d/iPad_Fall_2021_27.0_24A5430a_Restore.ipsw",
@@ -3238,9 +3367,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A5430A-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.0-beta-24A5430A-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.0_24A5430a_Restore.ipsw",
@@ -3266,9 +3396,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.0_24A5430a_Restore.ipsw",
@@ -3289,24 +3421,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A5430A-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.0-beta-24A5430A-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.0_24A5430a_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/0a623517-7a16-4e2f-83a2-0f9f5f6ce4dd/iPad_10.2_2021_27.0_24A5430a_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.0-beta-24A5430A-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.0_24A5430a_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026SpringSeed/372afb33-574d-41cb-af97-5c3465418fb3/iPad15,8_27.0_24A5430a_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -3342,7 +3464,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5424a_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/4cbedef1-9883-453b-af37-86df6e825a1d/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5424a_Restore.ipsw",
@@ -3390,6 +3513,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.0-beta-24A5424A-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.0_24A5424a_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026SpringSeed/08a525dc-0e5a-4138-8bf0-1bddc2454222/iPad15,8_27.0_24A5424a_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.0-beta-24A5424A-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -3406,6 +3540,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.0_24A5424a_Restore.ipsw",
@@ -3418,6 +3553,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -3431,6 +3567,7 @@
           "name": "iPad Air 13-inch (M2) Wi-Fi IPSW",
           "devices": [
             "iPad14,10",
+            "iPad14,11",
             "iPad14,8",
             "iPad14,9"
           ],
@@ -3441,9 +3578,10 @@
         },
         {
           "id": "ipados-beta-27.0-beta-24A5424A-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.0_24A5424a_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/117dcd40-0b24-477e-a6dc-a26a4cc47fb2/iPad_Fall_2021_27.0_24A5424a_Restore.ipsw",
@@ -3451,9 +3589,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A5424A-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.0-beta-24A5424A-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.0_24A5424a_Restore.ipsw",
@@ -3479,9 +3618,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.0_24A5424a_Restore.ipsw",
@@ -3502,24 +3643,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A5424A-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.0-beta-24A5424A-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.0_24A5424a_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/07195e24-3851-46d3-8e0e-2038ecd2a208/iPad_10.2_2021_27.0_24A5424a_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.0-beta-24A5424A-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.0_24A5424a_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026SpringSeed/08a525dc-0e5a-4138-8bf0-1bddc2454222/iPad15,8_27.0_24A5424a_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -3555,7 +3686,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5418b_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/0b1567c3-c2aa-4c99-a70c-03e23d8272a1/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5418b_Restore.ipsw",
@@ -3603,6 +3735,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.0-beta-24A5418B-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.0_24A5418b_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026SpringSeed/266ec6c2-995e-4d5c-89a9-bac86b8b82c4/iPad15,8_27.0_24A5418b_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.0-beta-24A5418B-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -3619,6 +3762,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.0_24A5418b_Restore.ipsw",
@@ -3631,6 +3775,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -3644,6 +3789,7 @@
           "name": "iPad Air 13-inch (M2) Wi-Fi IPSW",
           "devices": [
             "iPad14,10",
+            "iPad14,11",
             "iPad14,8",
             "iPad14,9"
           ],
@@ -3654,9 +3800,10 @@
         },
         {
           "id": "ipados-beta-27.0-beta-24A5418B-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.0_24A5418b_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/24f11c36-3814-4c78-a296-c0ae6916d739/iPad_Fall_2021_27.0_24A5418b_Restore.ipsw",
@@ -3664,9 +3811,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A5418B-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.0-beta-24A5418B-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.0_24A5418b_Restore.ipsw",
@@ -3692,9 +3840,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.0_24A5418b_Restore.ipsw",
@@ -3715,24 +3865,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A5418B-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.0-beta-24A5418B-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.0_24A5418b_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/4f51f738-31f3-4263-b471-b43360823e1f/iPad_10.2_2021_27.0_24A5418b_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.0-beta-24A5418B-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.0_24A5418b_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026SpringSeed/266ec6c2-995e-4d5c-89a9-bac86b8b82c4/iPad15,8_27.0_24A5418b_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -3768,7 +3908,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5408d_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-86390/25EDC1B2-E383-4FF5-9152-D92987034E19/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5408d_Restore.ipsw",
@@ -3816,6 +3957,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.0-beta-24A5408D-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.0_24A5408d_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-87026/EA56F792-FB24-4B00-BD06-890285894999/iPad15,8_27.0_24A5408d_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.0-beta-24A5408D-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -3832,6 +3984,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.0_24A5408d_Restore.ipsw",
@@ -3844,6 +3997,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -3857,6 +4011,7 @@
           "name": "iPad Air 13-inch (M2) Wi-Fi IPSW",
           "devices": [
             "iPad14,10",
+            "iPad14,11",
             "iPad14,8",
             "iPad14,9"
           ],
@@ -3867,9 +4022,10 @@
         },
         {
           "id": "ipados-beta-27.0-beta-24A5408D-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.0_24A5408d_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-87665/D6CB1233-0481-4B99-8514-0372FC56A640/iPad_Fall_2021_27.0_24A5408d_Restore.ipsw",
@@ -3877,9 +4033,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A5408D-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.0-beta-24A5408D-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.0_24A5408d_Restore.ipsw",
@@ -3905,9 +4062,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.0_24A5408d_Restore.ipsw",
@@ -3928,24 +4087,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A5408D-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.0-beta-24A5408D-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.0_24A5408d_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-87030/208F4FE4-2387-4257-AB67-01BC1A29A919/iPad_10.2_2021_27.0_24A5408d_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.0-beta-24A5408D-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.0_24A5408d_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-87026/EA56F792-FB24-4B00-BD06-890285894999/iPad15,8_27.0_24A5408d_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -3981,7 +4130,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5390f_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-58023/C403AC7A-A3B4-432B-B0EA-FF21D7007C54/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5390f_Restore.ipsw",
@@ -4029,6 +4179,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.0-beta-24A5390F-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.0_24A5390f_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-57447/EC2E4AD5-273C-4FA5-8E59-5FB52EB4BDFB/iPad15,8_27.0_24A5390f_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.0-beta-24A5390F-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -4045,6 +4206,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.0_24A5390f_Restore.ipsw",
@@ -4057,6 +4219,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -4070,6 +4233,7 @@
           "name": "iPad Air 13-inch (M2) Wi-Fi IPSW",
           "devices": [
             "iPad14,10",
+            "iPad14,11",
             "iPad14,8",
             "iPad14,9"
           ],
@@ -4080,9 +4244,10 @@
         },
         {
           "id": "ipados-beta-27.0-beta-24A5390F-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.0_24A5390f_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-58834/EFBF4FB0-1E9B-4A14-BEA5-FDD8A0458736/iPad_Fall_2021_27.0_24A5390f_Restore.ipsw",
@@ -4090,9 +4255,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A5390F-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.0-beta-24A5390F-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.0_24A5390f_Restore.ipsw",
@@ -4118,9 +4284,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.0_24A5390f_Restore.ipsw",
@@ -4141,24 +4309,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A5390F-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.0-beta-24A5390F-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.0_24A5390f_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-57776/387CDBAD-09D7-4376-A750-AEBF543BBCF7/iPad_10.2_2021_27.0_24A5390f_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.0-beta-24A5390F-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.0_24A5390f_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-57447/EC2E4AD5-273C-4FA5-8E59-5FB52EB4BDFB/iPad15,8_27.0_24A5390f_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -4194,7 +4352,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5380l_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-38638/F64E0AEA-C297-4498-BC67-CB2A7651D3FD/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5380l_Restore.ipsw",
@@ -4242,6 +4401,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.0-beta-24A5380L-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.0_24A5380l_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-39241/7FBA62B1-C420-45C2-B747-392384D696AC/iPad15,8_27.0_24A5380l_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.0-beta-24A5380L-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -4258,6 +4428,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.0_24A5380l_Restore.ipsw",
@@ -4270,6 +4441,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -4283,6 +4455,7 @@
           "name": "iPad Air 13-inch (M2) Wi-Fi IPSW",
           "devices": [
             "iPad14,10",
+            "iPad14,11",
             "iPad14,8",
             "iPad14,9"
           ],
@@ -4293,9 +4466,10 @@
         },
         {
           "id": "ipados-beta-27.0-beta-24A5380L-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.0_24A5380l_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-38841/DB8EEA9D-83CC-4560-B8BC-360D9E8DED68/iPad_Fall_2021_27.0_24A5380l_Restore.ipsw",
@@ -4303,9 +4477,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A5380L-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.0-beta-24A5380L-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.0_24A5380l_Restore.ipsw",
@@ -4331,9 +4506,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.0_24A5380l_Restore.ipsw",
@@ -4354,24 +4531,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A5380L-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.0-beta-24A5380L-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.0_24A5380l_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-39221/89D0E969-29C1-447A-976D-D9114D7EBDC1/iPad_10.2_2021_27.0_24A5380l_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.0-beta-24A5380L-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.0_24A5380l_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-39241/7FBA62B1-C420-45C2-B747-392384D696AC/iPad15,8_27.0_24A5380l_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -4407,7 +4574,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5380h_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-36356/BCAB2CB2-1693-42B7-AD25-9AECA4664F80/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5380h_Restore.ipsw",
@@ -4455,6 +4623,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.0-beta-24A5380H-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.0_24A5380h_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-36163/22BA88C3-27C2-43A4-B444-E7D6B2EB94F8/iPad15,8_27.0_24A5380h_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.0-beta-24A5380H-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -4471,6 +4650,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.0_24A5380h_Restore.ipsw",
@@ -4483,6 +4663,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -4496,6 +4677,7 @@
           "name": "iPad Air 13-inch (M2) Wi-Fi IPSW",
           "devices": [
             "iPad14,10",
+            "iPad14,11",
             "iPad14,8",
             "iPad14,9"
           ],
@@ -4506,9 +4688,10 @@
         },
         {
           "id": "ipados-beta-27.0-beta-24A5380H-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.0_24A5380h_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-36210/CD017AFD-E366-45FE-8B40-05AFCEE9CB89/iPad_Fall_2021_27.0_24A5380h_Restore.ipsw",
@@ -4516,9 +4699,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A5380H-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.0-beta-24A5380H-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.0_24A5380h_Restore.ipsw",
@@ -4544,9 +4728,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.0_24A5380h_Restore.ipsw",
@@ -4567,24 +4753,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A5380H-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.0-beta-24A5380H-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.0_24A5380h_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-36171/129F16BE-330F-4058-83B7-8ADE9E55E835/iPad_10.2_2021_27.0_24A5380h_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.0-beta-24A5380H-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.0_24A5380h_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-36163/22BA88C3-27C2-43A4-B444-E7D6B2EB94F8/iPad15,8_27.0_24A5380h_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -4620,7 +4796,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5370h_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-22016/CD39F6DC-E21A-4250-8C3D-0D96FBC9A42B/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5370h_Restore.ipsw",
@@ -4668,6 +4845,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.0-beta-24A5370H-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.0_24A5370h_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-21640/E600129E-8D55-4A6D-8C44-B0AD2973BB53/iPad15,8_27.0_24A5370h_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.0-beta-24A5370H-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -4684,6 +4872,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.0_24A5370h_Restore.ipsw",
@@ -4696,6 +4885,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -4709,6 +4899,7 @@
           "name": "iPad Air 13-inch (M2) Wi-Fi IPSW",
           "devices": [
             "iPad14,10",
+            "iPad14,11",
             "iPad14,8",
             "iPad14,9"
           ],
@@ -4719,9 +4910,10 @@
         },
         {
           "id": "ipados-beta-27.0-beta-24A5370H-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.0_24A5370h_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-21572/6766089F-413D-4830-9248-1B4802B21F22/iPad_Fall_2021_27.0_24A5370h_Restore.ipsw",
@@ -4729,9 +4921,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A5370H-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.0-beta-24A5370H-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.0_24A5370h_Restore.ipsw",
@@ -4757,9 +4950,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.0_24A5370h_Restore.ipsw",
@@ -4780,24 +4975,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A5370H-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.0-beta-24A5370H-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.0_24A5370h_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-21637/61362573-2EE1-4BA4-8EA9-A23B085F664C/iPad_10.2_2021_27.0_24A5370h_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.0-beta-24A5370H-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.0_24A5370h_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/140-21640/E600129E-8D55-4A6D-8C44-B0AD2973BB53/iPad15,8_27.0_24A5370h_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -4833,7 +5018,8 @@
           "devices": [
             "iPad17,1",
             "iPad17,2",
-            "iPad17,3"
+            "iPad17,3",
+            "iPad17,4"
           ],
           "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5355q_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/122-99608/2AD0F723-D5F7-494B-928B-0BD22EEB032E/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0_24A5355q_Restore.ipsw",
@@ -4881,6 +5067,17 @@
           "signed": null
         },
         {
+          "id": "ipados-beta-27.0-beta-24A5355Q-iPad15,8",
+          "name": "iPad (A16) Wi-Fi + Cellular",
+          "devices": [
+            "iPad15,8"
+          ],
+          "filename": "iPad15,8_27.0_24A5355q_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/122-99464/E4B80A14-4361-464F-BC61-6B65FC12352F/iPad15,8_27.0_24A5355q_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
           "id": "ipados-beta-27.0-beta-24A5355Q-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
           "devices": [
@@ -4897,6 +5094,7 @@
           "devices": [
             "iPad15,3",
             "iPad15,4",
+            "iPad15,5",
             "iPad15,6"
           ],
           "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.0_24A5355q_Restore.ipsw",
@@ -4909,6 +5107,7 @@
           "name": "iPad Pro 11-inch (4th generation) Wi-Fi IPSW",
           "devices": [
             "iPad14,3",
+            "iPad14,4",
             "iPad14,5",
             "iPad14,6"
           ],
@@ -4922,6 +5121,7 @@
           "name": "iPad Air 13-inch (M2) Wi-Fi IPSW",
           "devices": [
             "iPad14,10",
+            "iPad14,11",
             "iPad14,8",
             "iPad14,9"
           ],
@@ -4932,9 +5132,10 @@
         },
         {
           "id": "ipados-beta-27.0-beta-24A5355Q-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad mini (6th generation) Wi-Fi IPSW",
           "devices": [
-            "iPad14,1"
+            "iPad14,1",
+            "iPad14,2"
           ],
           "filename": "iPad_Fall_2021_27.0_24A5355q_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/122-99498/47C7EE24-81D4-4E75-AC50-EB42D3AD82F6/iPad_Fall_2021_27.0_24A5355q_Restore.ipsw",
@@ -4942,9 +5143,10 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A5355Q-iPad13,19",
-          "name": "iPad (Cellular, 10th generation)",
+          "id": "ipados-beta-27.0-beta-24A5355Q-iPad13,18",
+          "name": "iPad (10th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad13,18",
             "iPad13,19"
           ],
           "filename": "iPad_Fall_2022_27.0_24A5355q_Restore.ipsw",
@@ -4970,9 +5172,11 @@
           "devices": [
             "iPad13,10",
             "iPad13,11",
+            "iPad13,4",
             "iPad13,5",
             "iPad13,6",
             "iPad13,7",
+            "iPad13,8",
             "iPad13,9"
           ],
           "filename": "iPad_Pro_Spring_2021_27.0_24A5355q_Restore.ipsw",
@@ -4993,24 +5197,14 @@
           "signed": null
         },
         {
-          "id": "ipados-beta-27.0-beta-24A5355Q-iPad12,2",
-          "name": "iPad (Cellular, 9th generation)",
+          "id": "ipados-beta-27.0-beta-24A5355Q-iPad12,1",
+          "name": "iPad (9th generation) Wi-Fi IPSW",
           "devices": [
+            "iPad12,1",
             "iPad12,2"
           ],
           "filename": "iPad_10.2_2021_27.0_24A5355q_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/122-99534/A8354C18-4452-41C6-B1A8-CF7571EC6662/iPad_10.2_2021_27.0_24A5355q_Restore.ipsw",
-          "sha1": null,
-          "signed": null
-        },
-        {
-          "id": "ipados-beta-27.0-beta-24A5355Q-iPad15,8",
-          "name": "iPad (A16) Wi-Fi + Cellular",
-          "devices": [
-            "iPad15,8"
-          ],
-          "filename": "iPad15,8_27.0_24A5355q_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026SpringSeed/fullrestores/122-99464/E4B80A14-4361-464F-BC61-6B65FC12352F/iPad15,8_27.0_24A5355q_Restore.ipsw",
           "sha1": null,
           "signed": null
         }
@@ -74372,5 +74566,5 @@
       ]
     }
   ],
-  "generated_at_tokyo": "2026-12-01T20:50:34+09:00"
+  "generated_at_tokyo": "2026-12-01T21:05:37+09:00"
 }
