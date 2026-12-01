@@ -4,16 +4,29 @@
   "version": "26.3",
   "version_label": "26.3",
   "build": "23D127",
-  "released_at": "2026-02-11T18:34:24Z",
+  "released_at": "2026-02-11T18:34:23Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-11-30T23:00:34Z"
+      "checked_at": "2026-12-01T11:10:31Z"
     }
   ],
   "firmwares": [
+    {
+      "name": "iPad Air 4 (WiFi)",
+      "devices": [
+        "iPad13,1"
+      ],
+      "url": "https://updates.cdn-apple.com/2026WinterFCS/fullrestores/047-57204/61424541-44E9-41E0-8007-ECE73C867401/iPad_Fall_2020_26.3_23D127_Restore.ipsw",
+      "filename": "iPad_Fall_2020_26.3_23D127_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-01T11:10:31Z",
+        "unsigned_since": "2026-12-01T11:10:31Z"
+      }
+    },
     {
       "name": "iPad Pro 13-inch (M5, Cellular)",
       "devices": [
@@ -225,20 +238,6 @@
       }
     },
     {
-      "name": "iPad Air 4 (WiFi)",
-      "devices": [
-        "iPad13,1",
-        "iPad13,2"
-      ],
-      "url": "https://updates.cdn-apple.com/2026WinterFCS/fullrestores/047-57204/61424541-44E9-41E0-8007-ECE73C867401/iPad_Fall_2020_26.3_23D127_Restore.ipsw",
-      "filename": "iPad_Fall_2020_26.3_23D127_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
-      }
-    },
-    {
       "name": "iPad mini 5 (WiFi)",
       "devices": [
         "iPad11,1",
@@ -280,5 +279,5 @@
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-11-30T23:00:34Z"
+  "last_seen_at": "2026-12-01T11:10:31Z"
 }

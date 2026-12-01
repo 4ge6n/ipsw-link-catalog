@@ -4,29 +4,16 @@
   "version": "14.2.1",
   "version_label": "14.2.1",
   "build": "18B121",
-  "released_at": "2020-11-19T18:24:59Z",
+  "released_at": "2020-11-19T18:25:00Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-11-30T23:00:34Z"
+      "checked_at": "2026-12-01T11:10:31Z"
     }
   ],
   "firmwares": [
-    {
-      "name": "iPhone 12 Pro",
-      "devices": [
-        "iPhone13,3"
-      ],
-      "url": "https://updates.cdn-apple.com/2020FallFCS/fullrestores/001-83356/ED9F1541-E3F2-4074-B3B2-E787DA63D205/iPhone13,3_14.2.1_18B121_Restore.ipsw",
-      "filename": "iPhone13,3_14.2.1_18B121_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
-      }
-    },
     {
       "name": "iPhone 12 Pro Max",
       "devices": [
@@ -34,6 +21,19 @@
       ],
       "url": "https://updates.cdn-apple.com/2020FallFCS/fullrestores/001-83359/ED24E536-93A8-456A-98A9-24E3153707C1/iPhone13,4_14.2.1_18B121_Restore.ipsw",
       "filename": "iPhone13,4_14.2.1_18B121_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-01T11:10:31Z",
+        "unsigned_since": "2026-12-01T11:10:31Z"
+      }
+    },
+    {
+      "name": "iPhone 12 Pro",
+      "devices": [
+        "iPhone13,3"
+      ],
+      "url": "https://updates.cdn-apple.com/2020FallFCS/fullrestores/001-83356/ED9F1541-E3F2-4074-B3B2-E787DA63D205/iPhone13,3_14.2.1_18B121_Restore.ipsw",
+      "filename": "iPhone13,3_14.2.1_18B121_Restore.ipsw",
       "signing": {
         "status": "unsigned",
         "checked_at": "2026-11-30T23:00:34Z",
@@ -68,5 +68,5 @@
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-11-30T23:00:34Z"
+  "last_seen_at": "2026-12-01T11:10:31Z"
 }

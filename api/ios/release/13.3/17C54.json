@@ -10,10 +10,23 @@
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-11-30T23:00:34Z"
+      "checked_at": "2026-12-01T11:10:31Z"
     }
   ],
   "firmwares": [
+    {
+      "name": "iPhone 11",
+      "devices": [
+        "iPhone12,1"
+      ],
+      "url": "https://updates.cdn-apple.com/2019FallFCS/fullrestores/061-61311/1EF76538-179E-11EA-9FC5-AA4876E6C5EB/iPhone11,8,iPhone12,1_13.3_17C54_Restore.ipsw",
+      "filename": "iPhone11,8,iPhone12,1_13.3_17C54_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-01T11:10:31Z",
+        "unsigned_since": "2026-12-01T11:10:31Z"
+      }
+    },
     {
       "name": "iPod touch (7th generation)",
       "devices": [
@@ -21,20 +34,6 @@
       ],
       "url": "https://updates.cdn-apple.com/2019FallFCS/fullrestores/061-61298/1F083BBA-179E-11EA-A46D-C757D7D53202/iPodtouch_7_13.3_17C54_Restore.ipsw",
       "filename": "iPodtouch_7_13.3_17C54_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
-      }
-    },
-    {
-      "name": "iPhone XR",
-      "devices": [
-        "iPhone11,8",
-        "iPhone12,1"
-      ],
-      "url": "https://updates.cdn-apple.com/2019FallFCS/fullrestores/061-61311/1EF76538-179E-11EA-9FC5-AA4876E6C5EB/iPhone11,8,iPhone12,1_13.3_17C54_Restore.ipsw",
-      "filename": "iPhone11,8,iPhone12,1_13.3_17C54_Restore.ipsw",
       "signing": {
         "status": "unsigned",
         "checked_at": "2026-11-30T23:00:34Z",
@@ -145,5 +144,5 @@
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-11-30T23:00:34Z"
+  "last_seen_at": "2026-12-01T11:10:31Z"
 }

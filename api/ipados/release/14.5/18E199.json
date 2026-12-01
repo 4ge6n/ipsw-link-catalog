@@ -4,16 +4,29 @@
   "version": "14.5",
   "version_label": "14.5",
   "build": "18E199",
-  "released_at": "2021-04-26T16:43:25Z",
+  "released_at": "2021-04-26T16:43:14Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-11-30T23:00:34Z"
+      "checked_at": "2026-12-01T11:10:31Z"
     }
   ],
   "firmwares": [
+    {
+      "name": "iPad Air 4 (WiFi)",
+      "devices": [
+        "iPad13,1"
+      ],
+      "url": "https://updates.cdn-apple.com/2021SpringFCS/fullrestores/071-17713/281B0BAF-0966-4406-BF9B-FE0B64ED8769/iPad_Fall_2020_14.5_18E199_Restore.ipsw",
+      "filename": "iPad_Fall_2020_14.5_18E199_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-01T11:10:31Z",
+        "unsigned_since": "2026-12-01T11:10:31Z"
+      }
+    },
     {
       "name": "iPad Pro (12.9-inch, WiFi) (5th generation)",
       "devices": [
@@ -54,20 +67,6 @@
       ],
       "url": "https://updates.cdn-apple.com/2021SpringFCS/fullrestores/071-17732/5DC250C2-66CF-40F4-9DBA-A025067C497F/iPad_Educational_2020_14.5_18E199_Restore.ipsw",
       "filename": "iPad_Educational_2020_14.5_18E199_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
-      }
-    },
-    {
-      "name": "iPad Air 4 (WiFi)",
-      "devices": [
-        "iPad13,1",
-        "iPad13,2"
-      ],
-      "url": "https://updates.cdn-apple.com/2021SpringFCS/fullrestores/071-17713/281B0BAF-0966-4406-BF9B-FE0B64ED8769/iPad_Fall_2020_14.5_18E199_Restore.ipsw",
-      "filename": "iPad_Fall_2020_14.5_18E199_Restore.ipsw",
       "signing": {
         "status": "unsigned",
         "checked_at": "2026-11-30T23:00:34Z",
@@ -206,5 +205,5 @@
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-11-30T23:00:34Z"
+  "last_seen_at": "2026-12-01T11:10:31Z"
 }

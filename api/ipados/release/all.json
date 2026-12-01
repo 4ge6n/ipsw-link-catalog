@@ -4,34 +4,10 @@
   "os_key": "ipados",
   "channel": "release",
   "definition": "all currently signed release IPSWs",
-  "generated_at": "2026-11-30T23:00:34Z",
+  "generated_at": "2026-12-01T11:10:31Z",
   "release_count": 277,
   "firmware_count": 2236,
   "releases": [
-    {
-      "id": "ipados-release-27.2.1-24B8156",
-      "version": "27.2.1",
-      "version_label": "27.2.1",
-      "build": "24B8156",
-      "released_at": "2026-11-09T18:27:07Z",
-      "signed_firmware_count": 1,
-      "total_firmware_count": 1,
-      "data": "27.2.1/24B8156.json",
-      "firmwares": [
-        {
-          "id": "ipados-release-27.2.1-24B8156-iPad19,1",
-          "name": "iPad mini (A20 Pro, Cellular)",
-          "devices": [
-            "iPad19,1",
-            "iPad19,2"
-          ],
-          "filename": "iPad19,1,iPad19,2_27.2.1_24B8156_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallFCS/8da0c0d3-af9e-4eed-807e-c5f9edcc6a67/iPad19,1,iPad19,2_27.2.1_24B8156_Restore.ipsw",
-          "sha1": "af123fa0c79c920ee3bc2efb2d93716ee7e5c6ff",
-          "signed": true
-        }
-      ]
-    },
     {
       "id": "ipados-release-27.2.1-24B156",
       "version": "27.2.1",
@@ -44,7 +20,7 @@
       "firmwares": [
         {
           "id": "ipados-release-27.2.1-24B156-iPad16,10",
-          "name": "iPad Air 13-inch (M4, WiFi)",
+          "name": "iPad16,10",
           "devices": [
             "iPad16,10",
             "iPad16,11",
@@ -58,7 +34,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad17,1",
-          "name": "iPad Pro 11-inch (M5, Cellular)",
+          "name": "iPad17,2",
           "devices": [
             "iPad17,1",
             "iPad17,2",
@@ -72,7 +48,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad15,3",
-          "name": "iPad Air 13-inch (M3, WiFi)",
+          "name": "iPad15,5",
           "devices": [
             "iPad15,3",
             "iPad15,4",
@@ -108,7 +84,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad16,3",
-          "name": "iPad Pro (M4, 11-inch, WiFi)",
+          "name": "iPad16,3",
           "devices": [
             "iPad16,3",
             "iPad16,4",
@@ -122,7 +98,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad16,1",
-          "name": "iPad mini (A17 Pro, WiFi)",
+          "name": "iPad16,1",
           "devices": [
             "iPad16,1",
             "iPad16,2"
@@ -134,7 +110,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad14,10",
-          "name": "iPad Air (M2, 11-inch, WiFi)",
+          "name": "iPad14,8",
           "devices": [
             "iPad14,10",
             "iPad14,11",
@@ -148,7 +124,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad14,3",
-          "name": "iPad Pro (11-inch, WiFi) (4th generation)",
+          "name": "iPad14,3",
           "devices": [
             "iPad14,3",
             "iPad14,4",
@@ -162,7 +138,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad14,1",
           "devices": [
             "iPad14,1",
             "iPad14,2"
@@ -174,7 +150,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad13,18",
-          "name": "iPad (WiFi, 10th generation)",
+          "name": "iPad13,18",
           "devices": [
             "iPad13,18",
             "iPad13,19"
@@ -186,7 +162,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad13,16",
-          "name": "iPad Air 5 (WiFi)",
+          "name": "iPad13,16",
           "devices": [
             "iPad13,16",
             "iPad13,17"
@@ -198,7 +174,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad13,10",
-          "name": "iPad Pro (11-inch, WiFi) (3rd generation)",
+          "name": "iPad13,4",
           "devices": [
             "iPad13,10",
             "iPad13,11",
@@ -228,7 +204,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad12,1",
-          "name": "iPad (WiFi, 9th generation)",
+          "name": "iPad12,1",
           "devices": [
             "iPad12,1",
             "iPad12,2"
@@ -240,7 +216,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad8,10",
-          "name": "iPad Pro 4 (11-inch, WiFi)",
+          "name": "iPad8,9",
           "devices": [
             "iPad8,10",
             "iPad8,11",
@@ -250,6 +226,30 @@
           "filename": "iPad_Pro_A12X_A12Z_27.2.1_24B156_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/63682954-9587-4adb-80e3-99f12cd21256/iPad_Pro_A12X_A12Z_27.2.1_24B156_Restore.ipsw",
           "sha1": "bd882d87e1be07e1cd19c19a30a403c0cd58ada3",
+          "signed": true
+        }
+      ]
+    },
+    {
+      "id": "ipados-release-27.2.1-24B8156",
+      "version": "27.2.1",
+      "version_label": "27.2.1",
+      "build": "24B8156",
+      "released_at": null,
+      "signed_firmware_count": 1,
+      "total_firmware_count": 1,
+      "data": "27.2.1/24B8156.json",
+      "firmwares": [
+        {
+          "id": "ipados-release-27.2.1-24B8156-iPad19,1",
+          "name": "iPad19,2",
+          "devices": [
+            "iPad19,1",
+            "iPad19,2"
+          ],
+          "filename": "iPad19,1,iPad19,2_27.2.1_24B8156_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallFCS/8da0c0d3-af9e-4eed-807e-c5f9edcc6a67/iPad19,1,iPad19,2_27.2.1_24B8156_Restore.ipsw",
+          "sha1": "af123fa0c79c920ee3bc2efb2d93716ee7e5c6ff",
           "signed": true
         }
       ]
@@ -288,6 +288,17 @@
       "total_firmware_count": 16,
       "data": "27.2/24B119.json",
       "firmwares": [
+        {
+          "id": "ipados-release-27.2-24B119-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_27.2_24B119_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallFCS/9738ea88-b9d2-42a5-9a18-f678357537ce/iPad_Fall_2020_27.2_24B119_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-27.2-24B119-iPad16,10",
           "name": "iPad Air 11-inch (M4, Cellular)",
@@ -473,18 +484,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-27.2-24B119-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_27.2_24B119_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallFCS/9738ea88-b9d2-42a5-9a18-f678357537ce/iPad_Fall_2020_27.2_24B119_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-27.2-24B119-iPad8,10",
           "name": "iPad Pro 4 (12.9-inch, Cellular)",
           "devices": [
@@ -510,6 +509,17 @@
       "total_firmware_count": 16,
       "data": "27.0.1/24A446.json",
       "firmwares": [
+        {
+          "id": "ipados-release-27.0.1-24A446-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_27.0.1_24A446_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallFCS/b46db8e1-5a09-4580-8083-83df8e8dd629/iPad_Fall_2020_27.0.1_24A446_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-27.0.1-24A446-iPad16,10",
           "name": "iPad Air 11-inch (M4, Cellular)",
@@ -695,18 +705,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-27.0.1-24A446-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_27.0.1_24A446_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallFCS/b46db8e1-5a09-4580-8083-83df8e8dd629/iPad_Fall_2020_27.0.1_24A446_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-27.0.1-24A446-iPad8,10",
           "name": "iPad Pro 4 (12.9-inch, Cellular)",
           "devices": [
@@ -732,6 +730,17 @@
       "total_firmware_count": 16,
       "data": "27.0/24A437.json",
       "firmwares": [
+        {
+          "id": "ipados-release-27.0-24A437-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_27.0_24A437_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallFCS/faf5d4c4-a259-4c1f-b4e3-f535d2f07292/iPad_Fall_2020_27.0_24A437_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-27.0-24A437-iPad16,10",
           "name": "iPad Air 11-inch (M4, Cellular)",
@@ -917,18 +926,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-27.0-24A437-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_27.0_24A437_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallFCS/faf5d4c4-a259-4c1f-b4e3-f535d2f07292/iPad_Fall_2020_27.0_24A437_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-27.0-24A437-iPad8,10",
           "name": "iPad Pro 4 (12.9-inch, Cellular)",
           "devices": [
@@ -956,7 +953,7 @@
       "firmwares": [
         {
           "id": "ipados-release-26.7.3-23H131-iPad11,6",
-          "name": "iPad 8 (WiFi)",
+          "name": "iPad11,6",
           "devices": [
             "iPad11,6",
             "iPad11,7"
@@ -968,7 +965,7 @@
         },
         {
           "id": "ipados-release-26.7.3-23H131-iPad11,1",
-          "name": "iPad mini 5 (WiFi)",
+          "name": "iPad11,1",
           "devices": [
             "iPad11,1",
             "iPad11,2",
@@ -982,7 +979,7 @@
         },
         {
           "id": "ipados-release-26.7.3-23H131-iPad8,1",
-          "name": "iPad Pro 3 (11-inch, WiFi)",
+          "name": "iPad8,1",
           "devices": [
             "iPad8,1",
             "iPad8,2",
@@ -1187,6 +1184,17 @@
       "data": "26.6.2/23G90.json",
       "firmwares": [
         {
+          "id": "ipados-release-26.6.2-23G90-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_26.6.2_23G90_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026SummerFCS/634b8e4f-55a5-414c-a554-df8624f9aee5/iPad_Fall_2020_26.6.2_23G90_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
+        {
           "id": "ipados-release-26.6.2-23G90-iPad16,10",
           "name": "iPad Air 11-inch (M4, Cellular)",
           "devices": [
@@ -1383,18 +1391,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-26.6.2-23G90-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_26.6.2_23G90_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026SummerFCS/634b8e4f-55a5-414c-a554-df8624f9aee5/iPad_Fall_2020_26.6.2_23G90_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-26.6.2-23G90-iPad11,1",
           "name": "iPad mini 5 (WiFi)",
           "devices": [
@@ -1442,6 +1438,17 @@
       "total_firmware_count": 18,
       "data": "26.6.1/23G83.json",
       "firmwares": [
+        {
+          "id": "ipados-release-26.6.1-23G83-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_26.6.1_23G83_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026SummerFCS/fullrestores/140-73972/2C52784B-059F-41B4-B2E4-DC7A2CADCCD4/iPad_Fall_2020_26.6.1_23G83_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-26.6.1-23G83-iPad16,10",
           "name": "iPad Air 11-inch (M4, Cellular)",
@@ -1639,18 +1646,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-26.6.1-23G83-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_26.6.1_23G83_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026SummerFCS/fullrestores/140-73972/2C52784B-059F-41B4-B2E4-DC7A2CADCCD4/iPad_Fall_2020_26.6.1_23G83_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-26.6.1-23G83-iPad11,1",
           "name": "iPad mini 5 (WiFi)",
           "devices": [
@@ -1698,6 +1693,17 @@
       "total_firmware_count": 18,
       "data": "26.6/23G71.json",
       "firmwares": [
+        {
+          "id": "ipados-release-26.6-23G71-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_26.6_23G71_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026SummerFCS/fullrestores/140-57633/DD43D312-C5A1-46F8-95A2-6BC884ADB57F/iPad_Fall_2020_26.6_23G71_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-26.6-23G71-iPad16,10",
           "name": "iPad Air 11-inch (M4, Cellular)",
@@ -1895,18 +1901,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-26.6-23G71-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_26.6_23G71_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026SummerFCS/fullrestores/140-57633/DD43D312-C5A1-46F8-95A2-6BC884ADB57F/iPad_Fall_2020_26.6_23G71_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-26.6-23G71-iPad11,1",
           "name": "iPad mini 5 (WiFi)",
           "devices": [
@@ -1954,6 +1948,17 @@
       "total_firmware_count": 18,
       "data": "26.5.2/23F84.json",
       "firmwares": [
+        {
+          "id": "ipados-release-26.5.2-23F84-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_26.5.2_23F84_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026SpringFCS/fullrestores/140-26732/709A318D-2832-4ED2-9657-0498EEF2080C/iPad_Fall_2020_26.5.2_23F84_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-26.5.2-23F84-iPad16,10",
           "name": "iPad Air 11-inch (M4, Cellular)",
@@ -2151,18 +2156,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-26.5.2-23F84-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_26.5.2_23F84_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026SpringFCS/fullrestores/140-26732/709A318D-2832-4ED2-9657-0498EEF2080C/iPad_Fall_2020_26.5.2_23F84_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-26.5.2-23F84-iPad11,1",
           "name": "iPad mini 5 (WiFi)",
           "devices": [
@@ -2210,6 +2203,17 @@
       "total_firmware_count": 18,
       "data": "26.5/23F77.json",
       "firmwares": [
+        {
+          "id": "ipados-release-26.5-23F77-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_26.5_23F77_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026SpringFCS/fullrestores/122-64199/DF876EF5-2A25-44BB-898A-EA0EED26E4F0/iPad_Fall_2020_26.5_23F77_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-26.5-23F77-iPad16,10",
           "name": "iPad Air 11-inch (M4, Cellular)",
@@ -2407,18 +2411,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-26.5-23F77-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_26.5_23F77_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026SpringFCS/fullrestores/122-64199/DF876EF5-2A25-44BB-898A-EA0EED26E4F0/iPad_Fall_2020_26.5_23F77_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-26.5-23F77-iPad11,1",
           "name": "iPad mini 5 (WiFi)",
           "devices": [
@@ -2461,11 +2453,22 @@
       "version": "26.4.2",
       "version_label": "26.4.2",
       "build": "23E261",
-      "released_at": "2026-04-22T17:34:55Z",
+      "released_at": "2026-04-22T17:34:46Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 18,
       "data": "26.4.2/23E261.json",
       "firmwares": [
+        {
+          "id": "ipados-release-26.4.2-23E261-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_26.4.2_23E261_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026SpringFCS/fullrestores/122-60825/903D2DA3-4A17-44BE-8C94-36FE2FEE1700/iPad_Fall_2020_26.4.2_23E261_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-26.4.2-23E261-iPad16,10",
           "name": "iPad Air 11-inch (M4, Cellular)",
@@ -2663,18 +2666,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-26.4.2-23E261-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_26.4.2_23E261_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026SpringFCS/fullrestores/122-60825/903D2DA3-4A17-44BE-8C94-36FE2FEE1700/iPad_Fall_2020_26.4.2_23E261_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-26.4.2-23E261-iPad11,1",
           "name": "iPad mini 5 (WiFi)",
           "devices": [
@@ -2717,11 +2708,22 @@
       "version": "26.4.1",
       "version_label": "26.4.1",
       "build": "23E254",
-      "released_at": "2026-04-08T20:20:48Z",
+      "released_at": "2026-04-08T20:20:27Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 18,
       "data": "26.4.1/23E254.json",
       "firmwares": [
+        {
+          "id": "ipados-release-26.4.1-23E254-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_26.4.1_23E254_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026SpringFCS/fullrestores/122-28479/09EA46BF-3A76-48BB-80CF-0A8C3BC0D585/iPad_Fall_2020_26.4.1_23E254_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-26.4.1-23E254-iPad16,10",
           "name": "iPad Air 11-inch (M4, Cellular)",
@@ -2919,18 +2921,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-26.4.1-23E254-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_26.4.1_23E254_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026SpringFCS/fullrestores/122-28479/09EA46BF-3A76-48BB-80CF-0A8C3BC0D585/iPad_Fall_2020_26.4.1_23E254_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-26.4.1-23E254-iPad11,1",
           "name": "iPad mini 5 (WiFi)",
           "devices": [
@@ -2973,11 +2963,22 @@
       "version": "26.4",
       "version_label": "26.4",
       "build": "23E246",
-      "released_at": "2026-03-24T17:40:01Z",
+      "released_at": "2026-03-24T17:39:54Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 18,
       "data": "26.4/23E246.json",
       "firmwares": [
+        {
+          "id": "ipados-release-26.4-23E246-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_26.4_23E246_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026SpringFCS/fullrestores/122-06782/6FEC6A77-7D8E-4803-949F-3475C61CA80B/iPad_Fall_2020_26.4_23E246_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-26.4-23E246-iPad16,10",
           "name": "iPad Air 11-inch (M4, Cellular)",
@@ -3175,18 +3176,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-26.4-23E246-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_26.4_23E246_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026SpringFCS/fullrestores/122-06782/6FEC6A77-7D8E-4803-949F-3475C61CA80B/iPad_Fall_2020_26.4_23E246_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-26.4-23E246-iPad11,1",
           "name": "iPad mini 5 (WiFi)",
           "devices": [
@@ -3229,11 +3218,22 @@
       "version": "26.3.1",
       "version_label": "26.3.1",
       "build": "23D8133",
-      "released_at": "2026-03-04T18:41:59Z",
+      "released_at": "2026-03-04T18:42:24Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 18,
       "data": "26.3.1/23D8133.json",
       "firmwares": [
+        {
+          "id": "ipados-release-26.3.1-23D8133-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_26.3.1_23D8133_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026WinterFCS/fullrestores/047-89618/1FC1F4D8-885D-447E-8079-E737BAECECBD/iPad_Fall_2020_26.3.1_23D8133_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-26.3.1-23D8133-iPad16,10",
           "name": "iPad Air 11-inch (M4, Cellular)",
@@ -3431,18 +3431,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-26.3.1-23D8133-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_26.3.1_23D8133_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026WinterFCS/fullrestores/047-89618/1FC1F4D8-885D-447E-8079-E737BAECECBD/iPad_Fall_2020_26.3.1_23D8133_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-26.3.1-23D8133-iPad11,1",
           "name": "iPad mini 5 (WiFi)",
           "devices": [
@@ -3485,11 +3473,22 @@
       "version": "26.3",
       "version_label": "26.3",
       "build": "23D127",
-      "released_at": "2026-02-11T18:34:24Z",
+      "released_at": "2026-02-11T18:34:23Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 17,
       "data": "26.3/23D127.json",
       "firmwares": [
+        {
+          "id": "ipados-release-26.3-23D127-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_26.3_23D127_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026WinterFCS/fullrestores/047-57204/61424541-44E9-41E0-8007-ECE73C867401/iPad_Fall_2020_26.3_23D127_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-26.3-23D127-iPad17,1",
           "name": "iPad Pro 13-inch (M5, Cellular)",
@@ -3673,18 +3672,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-26.3-23D127-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_26.3_23D127_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026WinterFCS/fullrestores/047-57204/61424541-44E9-41E0-8007-ECE73C867401/iPad_Fall_2020_26.3_23D127_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-26.3-23D127-iPad11,1",
           "name": "iPad mini 5 (WiFi)",
           "devices": [
@@ -3727,11 +3714,22 @@
       "version": "26.2.1",
       "version_label": "26.2.1",
       "build": "23C71",
-      "released_at": "2026-01-26T18:21:48Z",
+      "released_at": "2026-01-26T18:21:54Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 17,
       "data": "26.2.1/23C71.json",
       "firmwares": [
+        {
+          "id": "ipados-release-26.2.1-23C71-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_26.2.1_23C71_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2025FallFCS/fullrestores/047-34178/D7F950AD-7B33-4339-8B5C-4BCC193F1C5E/iPad_Fall_2020_26.2.1_23C71_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-26.2.1-23C71-iPad17,1",
           "name": "iPad Pro 13-inch (M5, Cellular)",
@@ -3915,18 +3913,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-26.2.1-23C71-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_26.2.1_23C71_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2025FallFCS/fullrestores/047-34178/D7F950AD-7B33-4339-8B5C-4BCC193F1C5E/iPad_Fall_2020_26.2.1_23C71_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-26.2.1-23C71-iPad11,1",
           "name": "iPad mini 5 (WiFi)",
           "devices": [
@@ -3969,11 +3955,22 @@
       "version": "26.2",
       "version_label": "26.2",
       "build": "23C55",
-      "released_at": "2025-12-13T00:20:50Z",
+      "released_at": "2025-12-13T00:20:48Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 17,
       "data": "26.2/23C55.json",
       "firmwares": [
+        {
+          "id": "ipados-release-26.2-23C55-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_26.2_23C55_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2025FallFCS/fullrestores/089-79559/8FA88244-B8A1-490D-9E15-696E62F434C9/iPad_Fall_2020_26.2_23C55_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-26.2-23C55-iPad17,1",
           "name": "iPad Pro 13-inch (M5, Cellular)",
@@ -4157,18 +4154,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-26.2-23C55-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_26.2_23C55_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2025FallFCS/fullrestores/089-79559/8FA88244-B8A1-490D-9E15-696E62F434C9/iPad_Fall_2020_26.2_23C55_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-26.2-23C55-iPad11,1",
           "name": "iPad mini 5 (WiFi)",
           "devices": [
@@ -4211,11 +4196,22 @@
       "version": "26.1",
       "version_label": "26.1",
       "build": "23B85",
-      "released_at": "2025-11-03T21:45:32Z",
+      "released_at": "2025-11-03T21:45:30Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 17,
       "data": "26.1/23B85.json",
       "firmwares": [
+        {
+          "id": "ipados-release-26.1-23B85-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_26.1_23B85_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2025FallFCS/fullrestores/089-12664/5B95C210-0E44-4784-AE18-CB06C38BD942/iPad_Fall_2020_26.1_23B85_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-26.1-23B85-iPad17,1",
           "name": "iPad Pro 13-inch (M5, Cellular)",
@@ -4399,18 +4395,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-26.1-23B85-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_26.1_23B85_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2025FallFCS/fullrestores/089-12664/5B95C210-0E44-4784-AE18-CB06C38BD942/iPad_Fall_2020_26.1_23B85_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-26.1-23B85-iPad11,1",
           "name": "iPad mini 5 (WiFi)",
           "devices": [
@@ -4505,11 +4489,22 @@
       "version": "26.0.1",
       "version_label": "26.0.1",
       "build": "23A355",
-      "released_at": "2025-09-29T17:44:03Z",
+      "released_at": "2025-09-29T17:44:01Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 16,
       "data": "26.0.1/23A355.json",
       "firmwares": [
+        {
+          "id": "ipados-release-26.0.1-23A355-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_26.0.1_23A355_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2025FallFCS/fullrestores/093-45595/60A18599-DF8D-464A-A558-6DFDCAFBD28C/iPad_Fall_2020_26.0.1_23A355_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-26.0.1-23A355-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
@@ -4679,18 +4674,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-26.0.1-23A355-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_26.0.1_23A355_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2025FallFCS/fullrestores/093-45595/60A18599-DF8D-464A-A558-6DFDCAFBD28C/iPad_Fall_2020_26.0.1_23A355_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-26.0.1-23A355-iPad11,1",
           "name": "iPad mini 5 (WiFi)",
           "devices": [
@@ -4733,11 +4716,22 @@
       "version": "26.0",
       "version_label": "26.0",
       "build": "23A341",
-      "released_at": "2025-09-15T17:06:21Z",
+      "released_at": "2025-09-15T17:06:02Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 16,
       "data": "26.0/23A341.json",
       "firmwares": [
+        {
+          "id": "ipados-release-26.0-23A341-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_26.0_23A341_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2025FallFCS/fullrestores/093-39745/E25B86BD-860F-48D0-8FED-E11A805A0890/iPad_Fall_2020_26.0_23A341_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-26.0-23A341-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
@@ -4907,18 +4901,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-26.0-23A341-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_26.0_23A341_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2025FallFCS/fullrestores/093-39745/E25B86BD-860F-48D0-8FED-E11A805A0890/iPad_Fall_2020_26.0_23A341_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-26.0-23A341-iPad11,1",
           "name": "iPad mini 5 (WiFi)",
           "devices": [
@@ -4968,7 +4950,7 @@
       "firmwares": [
         {
           "id": "ipados-release-18.7.12-22H390-iPad7,11",
-          "name": "iPad 7 (WiFi)",
+          "name": "iPad7,11",
           "devices": [
             "iPad7,11",
             "iPad7,12"
@@ -5273,11 +5255,22 @@
       "version": "18.6.2",
       "version_label": "18.6.2",
       "build": "22G100",
-      "released_at": "2025-08-20T17:34:45Z",
+      "released_at": "2025-08-20T17:34:47Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 17,
       "data": "18.6.2/22G100.json",
       "firmwares": [
+        {
+          "id": "ipados-release-18.6.2-22G100-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_18.6.2_22G100_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2025SummerFCS/fullrestores/093-21161/0865266E-B894-432B-8613-7CD1C2A52AD0/iPad_Fall_2020_18.6.2_22G100_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-18.6.2-22G100-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
@@ -5447,18 +5440,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-18.6.2-22G100-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_18.6.2_22G100_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2025SummerFCS/fullrestores/093-21161/0865266E-B894-432B-8613-7CD1C2A52AD0/iPad_Fall_2020_18.6.2_22G100_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-18.6.2-22G100-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -5513,11 +5494,22 @@
       "version": "18.6",
       "version_label": "18.6",
       "build": "22G86",
-      "released_at": "2025-07-29T18:40:49Z",
+      "released_at": "2025-07-29T18:40:51Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 17,
       "data": "18.6/22G86.json",
       "firmwares": [
+        {
+          "id": "ipados-release-18.6-22G86-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_18.6_22G86_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2025SummerFCS/fullrestores/082-99011/BAD454A6-0D8F-44FB-AC7F-5B468D71F858/iPad_Fall_2020_18.6_22G86_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-18.6-22G86-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
@@ -5687,18 +5679,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-18.6-22G86-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_18.6_22G86_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2025SummerFCS/fullrestores/082-99011/BAD454A6-0D8F-44FB-AC7F-5B468D71F858/iPad_Fall_2020_18.6_22G86_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-18.6-22G86-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -5753,11 +5733,22 @@
       "version": "18.5",
       "version_label": "18.5",
       "build": "22F76",
-      "released_at": "2025-05-12T17:18:20Z",
+      "released_at": "2025-05-12T17:18:22Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 17,
       "data": "18.5/22F76.json",
       "firmwares": [
+        {
+          "id": "ipados-release-18.5-22F76-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_18.5_22F76_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2025SpringFCS/fullrestores/082-46208/7FDE1C01-8D6A-4E6F-9235-4300403BAB6F/iPad_Fall_2020_18.5_22F76_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-18.5-22F76-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
@@ -5927,18 +5918,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-18.5-22F76-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_18.5_22F76_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2025SpringFCS/fullrestores/082-46208/7FDE1C01-8D6A-4E6F-9235-4300403BAB6F/iPad_Fall_2020_18.5_22F76_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-18.5-22F76-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -5993,11 +5972,22 @@
       "version": "18.4.1",
       "version_label": "18.4.1",
       "build": "22E252",
-      "released_at": "2025-04-16T19:25:59Z",
+      "released_at": "2025-04-16T19:25:58Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 17,
       "data": "18.4.1/22E252.json",
       "firmwares": [
+        {
+          "id": "ipados-release-18.4.1-22E252-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_18.4.1_22E252_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2025SpringFCS/fullrestores/082-30470/5CE60456-6B38-4045-9B63-40953A63732D/iPad_Fall_2020_18.4.1_22E252_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-18.4.1-22E252-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
@@ -6167,18 +6157,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-18.4.1-22E252-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_18.4.1_22E252_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2025SpringFCS/fullrestores/082-30470/5CE60456-6B38-4045-9B63-40953A63732D/iPad_Fall_2020_18.4.1_22E252_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-18.4.1-22E252-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -6233,11 +6211,22 @@
       "version": "18.4",
       "version_label": "18.4",
       "build": "22E240",
-      "released_at": "2025-03-31T17:30:10Z",
+      "released_at": "2025-03-31T17:30:16Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 17,
       "data": "18.4/22E240.json",
       "firmwares": [
+        {
+          "id": "ipados-release-18.4-22E240-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_18.4_22E240_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2025SpringFCS/fullrestores/082-14254/C924509B-05D7-41D1-9678-7B31CB28A432/iPad_Fall_2020_18.4_22E240_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-18.4-22E240-iPad15,7",
           "name": "iPad (A16) Wi-Fi",
@@ -6407,18 +6396,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-18.4-22E240-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_18.4_22E240_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2025SpringFCS/fullrestores/082-14254/C924509B-05D7-41D1-9678-7B31CB28A432/iPad_Fall_2020_18.4_22E240_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-18.4-22E240-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -6521,11 +6498,22 @@
       "version": "18.3.2",
       "version_label": "18.3.2",
       "build": "22D82",
-      "released_at": "2025-03-11T17:35:12Z",
+      "released_at": "2025-03-11T17:34:57Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 14,
       "data": "18.3.2/22D82.json",
       "firmwares": [
+        {
+          "id": "ipados-release-18.3.2-22D82-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_18.3.2_22D82_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2025WinterFCS/fullrestores/082-03024/BEA4AB98-BC2F-4164-8DDB-87895DFD39B0/iPad_Fall_2020_18.3.2_22D82_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-18.3.2-22D82-iPad16,1",
           "name": "iPad mini (A17 Pro, Cellular)",
@@ -6659,18 +6647,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-18.3.2-22D82-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_18.3.2_22D82_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2025WinterFCS/fullrestores/082-03024/BEA4AB98-BC2F-4164-8DDB-87895DFD39B0/iPad_Fall_2020_18.3.2_22D82_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-18.3.2-22D82-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -6725,11 +6701,22 @@
       "version": "18.3.1",
       "version_label": "18.3.1",
       "build": "22D72",
-      "released_at": "2025-02-10T18:32:33Z",
+      "released_at": "2025-02-10T18:32:32Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 14,
       "data": "18.3.1/22D72.json",
       "firmwares": [
+        {
+          "id": "ipados-release-18.3.1-22D72-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_18.3.1_22D72_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2025WinterFCS/fullrestores/072-84864/21C6FEB4-5963-4A8D-B33D-B173E49C6446/iPad_Fall_2020_18.3.1_22D72_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-18.3.1-22D72-iPad16,1",
           "name": "iPad mini (A17 Pro, Cellular)",
@@ -6863,18 +6850,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-18.3.1-22D72-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_18.3.1_22D72_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2025WinterFCS/fullrestores/072-84864/21C6FEB4-5963-4A8D-B33D-B173E49C6446/iPad_Fall_2020_18.3.1_22D72_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-18.3.1-22D72-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -6934,6 +6909,17 @@
       "total_firmware_count": 14,
       "data": "18.3/22D63.json",
       "firmwares": [
+        {
+          "id": "ipados-release-18.3-22D63-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_18.3_22D63_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2025WinterFCS/fullrestores/072-66840/2419BFDD-6C33-4235-83A4-3DD41F5E1AB7/iPad_Fall_2020_18.3_22D63_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-18.3-22D63-iPad16,1",
           "name": "iPad mini (A17 Pro, Cellular)",
@@ -7067,18 +7053,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-18.3-22D63-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_18.3_22D63_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2025WinterFCS/fullrestores/072-66840/2419BFDD-6C33-4235-83A4-3DD41F5E1AB7/iPad_Fall_2020_18.3_22D63_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-18.3-22D63-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -7133,11 +7107,22 @@
       "version": "18.2.1",
       "version_label": "18.2.1",
       "build": "22C161",
-      "released_at": "2025-01-06T18:07:14Z",
+      "released_at": "2025-01-06T18:07:13Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 14,
       "data": "18.2.1/22C161.json",
       "firmwares": [
+        {
+          "id": "ipados-release-18.2.1-22C161-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_18.2.1_22C161_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2024FallFCS/fullrestores/072-56691/8BE3561E-445B-428E-B768-A58097342366/iPad_Fall_2020_18.2.1_22C161_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-18.2.1-22C161-iPad16,1",
           "name": "iPad mini (A17 Pro, Cellular)",
@@ -7271,18 +7256,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-18.2.1-22C161-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_18.2.1_22C161_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2024FallFCS/fullrestores/072-56691/8BE3561E-445B-428E-B768-A58097342366/iPad_Fall_2020_18.2.1_22C161_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-18.2.1-22C161-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -7342,6 +7315,17 @@
       "total_firmware_count": 14,
       "data": "18.2/22C152.json",
       "firmwares": [
+        {
+          "id": "ipados-release-18.2-22C152-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_18.2_22C152_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2024FallFCS/fullrestores/072-43217/2024CF8E-EED2-449A-9AE1-0FD7FFED701A/iPad_Fall_2020_18.2_22C152_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-18.2-22C152-iPad16,1",
           "name": "iPad mini (A17 Pro, Cellular)",
@@ -7475,18 +7459,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-18.2-22C152-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_18.2_22C152_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2024FallFCS/fullrestores/072-43217/2024CF8E-EED2-449A-9AE1-0FD7FFED701A/iPad_Fall_2020_18.2_22C152_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-18.2-22C152-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -7541,11 +7513,22 @@
       "version": "18.1.1",
       "version_label": "18.1.1",
       "build": "22B91",
-      "released_at": "2024-11-19T18:24:02Z",
+      "released_at": "2024-11-19T18:23:59Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 14,
       "data": "18.1.1/22B91.json",
       "firmwares": [
+        {
+          "id": "ipados-release-18.1.1-22B91-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_18.1.1_22B91_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2024FallFCS/fullrestores/072-33039/B18C92C9-AB34-4344-A994-593A52E4991E/iPad_Fall_2020_18.1.1_22B91_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-18.1.1-22B91-iPad16,1",
           "name": "iPad mini (A17 Pro, Cellular)",
@@ -7679,18 +7662,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-18.1.1-22B91-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_18.1.1_22B91_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2024FallFCS/fullrestores/072-33039/B18C92C9-AB34-4344-A994-593A52E4991E/iPad_Fall_2020_18.1.1_22B91_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-18.1.1-22B91-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -7745,11 +7716,22 @@
       "version": "18.1",
       "version_label": "18.1",
       "build": "22B83",
-      "released_at": "2024-10-28T17:33:15Z",
+      "released_at": "2024-10-28T17:33:14Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 14,
       "data": "18.1/22B83.json",
       "firmwares": [
+        {
+          "id": "ipados-release-18.1-22B83-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_18.1_22B83_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2024FallFCS/fullrestores/072-12765/C21DC904-5A7F-41CE-B210-E834988A32F3/iPad_Fall_2020_18.1_22B83_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-18.1-22B83-iPad16,1",
           "name": "iPad mini (A17 Pro, Cellular)",
@@ -7883,18 +7865,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-18.1-22B83-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_18.1_22B83_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2024FallFCS/fullrestores/072-12765/C21DC904-5A7F-41CE-B210-E834988A32F3/iPad_Fall_2020_18.1_22B83_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-18.1-22B83-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -7973,11 +7943,22 @@
       "version": "18.0.1",
       "version_label": "18.0.1",
       "build": "22A3370",
-      "released_at": "2024-10-03T21:57:08Z",
+      "released_at": "2024-10-03T21:57:10Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "18.0.1/22A3370.json",
       "firmwares": [
+        {
+          "id": "ipados-release-18.0.1-22A3370-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_18.0.1_22A3370_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2024FallFCS/fullrestores/072-02283/605A2FCE-2011-4513-8E84-F2753B99FA16/iPad_Fall_2020_18.0.1_22A3370_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-18.0.1-22A3370-iPad14,10",
           "name": "iPad Air (M2, 13-inch, WiFi)",
@@ -8099,18 +8080,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-18.0.1-22A3370-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_18.0.1_22A3370_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2024FallFCS/fullrestores/072-02283/605A2FCE-2011-4513-8E84-F2753B99FA16/iPad_Fall_2020_18.0.1_22A3370_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-18.0.1-22A3370-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -8165,11 +8134,22 @@
       "version": "18.0",
       "version_label": "18.0",
       "build": "22A3354",
-      "released_at": "2024-09-16T17:18:00Z",
+      "released_at": "2024-09-16T17:18:50Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "18.0/22A3354.json",
       "firmwares": [
+        {
+          "id": "ipados-release-18.0-22A3354-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_18.0_22A3354_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2024FallFCS/fullrestores/062-77842/895905A1-B56F-4FE9-BBF9-DD1FD919A245/iPad_Fall_2020_18.0_22A3354_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-18.0-22A3354-iPad14,10",
           "name": "iPad Air (M2, 13-inch, WiFi)",
@@ -8291,18 +8271,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-18.0-22A3354-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_18.0_22A3354_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2024FallFCS/fullrestores/062-77842/895905A1-B56F-4FE9-BBF9-DD1FD919A245/iPad_Fall_2020_18.0_22A3354_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-18.0-22A3354-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -8364,7 +8332,7 @@
       "firmwares": [
         {
           "id": "ipados-release-17.7.11-21H461-iPad7,5",
-          "name": "iPad 6 (WiFi)",
+          "name": "iPad7,5",
           "devices": [
             "iPad7,5",
             "iPad7,6"
@@ -8376,7 +8344,7 @@
         },
         {
           "id": "ipados-release-17.7.11-21H461-iPad7,1",
-          "name": "iPad Pro 2 (12.9-inch, WiFi)",
+          "name": "iPad7,1",
           "devices": [
             "iPad7,1",
             "iPad7,2",
@@ -8781,6 +8749,17 @@
       "data": "17.7/21H16.json",
       "firmwares": [
         {
+          "id": "ipados-release-17.7-21H16-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.7_21H16_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2024FallFCS/fullrestores/062-78903/405F7A7B-CEC7-412C-9162-200631208906/iPad_Fall_2020_17.7_21H16_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
+        {
           "id": "ipados-release-17.7-21H16-iPad14,10",
           "name": "iPad Air (M2, 13-inch, WiFi)",
           "devices": [
@@ -8901,18 +8880,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-17.7-21H16-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.7_21H16_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2024FallFCS/fullrestores/062-78903/405F7A7B-CEC7-412C-9162-200631208906/iPad_Fall_2020_17.7_21H16_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-17.7-21H16-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -8993,11 +8960,22 @@
       "version": "17.6.1",
       "version_label": "17.6.1",
       "build": "21G101",
-      "released_at": "2024-08-19T17:59:50Z",
+      "released_at": "2024-08-19T17:59:49Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 15,
       "data": "17.6.1/21G101.json",
       "firmwares": [
+        {
+          "id": "ipados-release-17.6.1-21G101-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.6.1_21G101_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2024SummerFCS/fullrestores/062-69631/4B0853F0-3ECD-4C20-A710-F0984CD0CBAD/iPad_Fall_2020_17.6.1_21G101_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-17.6.1-21G101-iPad14,10",
           "name": "iPad Air (M2, 13-inch, WiFi)",
@@ -9119,18 +9097,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-17.6.1-21G101-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.6.1_21G101_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2024SummerFCS/fullrestores/062-69631/4B0853F0-3ECD-4C20-A710-F0984CD0CBAD/iPad_Fall_2020_17.6.1_21G101_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-17.6.1-21G101-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -9216,6 +9182,17 @@
       "total_firmware_count": 15,
       "data": "17.6.1/21G93.json",
       "firmwares": [
+        {
+          "id": "ipados-release-17.6.1-21G93-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.6.1_21G93_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2024SummerFCS/fullrestores/062-57931/267D86AB-111C-43A2-82BC-794234A74496/iPad_Fall_2020_17.6.1_21G93_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-17.6.1-21G93-iPad14,10",
           "name": "iPad Air (M2, 13-inch, WiFi)",
@@ -9337,18 +9314,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-17.6.1-21G93-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.6.1_21G93_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2024SummerFCS/fullrestores/062-57931/267D86AB-111C-43A2-82BC-794234A74496/iPad_Fall_2020_17.6.1_21G93_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-17.6.1-21G93-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -9429,11 +9394,22 @@
       "version": "17.6",
       "version_label": "17.6",
       "build": "21G80",
-      "released_at": "2024-07-29T20:41:13Z",
+      "released_at": "2024-07-29T20:41:06Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 15,
       "data": "17.6/21G80.json",
       "firmwares": [
+        {
+          "id": "ipados-release-17.6-21G80-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.6_21G80_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2024SummerFCS/fullrestores/062-44418/270FF298-182A-4589-B4E3-82CD0CC54F28/iPad_Fall_2020_17.6_21G80_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-17.6-21G80-iPad14,10",
           "name": "iPad Air (M2, 13-inch, WiFi)",
@@ -9555,18 +9531,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-17.6-21G80-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.6_21G80_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2024SummerFCS/fullrestores/062-44418/270FF298-182A-4589-B4E3-82CD0CC54F28/iPad_Fall_2020_17.6_21G80_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-17.6-21G80-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -9671,11 +9635,22 @@
       "version": "17.5.1",
       "version_label": "17.5.1",
       "build": "21F90",
-      "released_at": "2024-05-20T18:01:24Z",
+      "released_at": "2024-05-20T18:01:23Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 15,
       "data": "17.5.1/21F90.json",
       "firmwares": [
+        {
+          "id": "ipados-release-17.5.1-21F90-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.5.1_21F90_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2024SpringFCS/fullrestores/062-06244/282C1EB4-ACBF-47E6-90B0-9AA4D09B9FF2/iPad_Fall_2020_17.5.1_21F90_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-17.5.1-21F90-iPad14,10",
           "name": "iPad Air (M2, 13-inch, WiFi)",
@@ -9793,18 +9768,6 @@
           ],
           "filename": "iPad_10.2_2020_17.5.1_21F90_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2024SpringFCS/fullrestores/062-05376/582E464B-76EE-4F93-99F2-1C4DC2A32E22/iPad_10.2_2020_17.5.1_21F90_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-17.5.1-21F90-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.5.1_21F90_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2024SpringFCS/fullrestores/062-06244/282C1EB4-ACBF-47E6-90B0-9AA4D09B9FF2/iPad_Fall_2020_17.5.1_21F90_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -9935,6 +9898,17 @@
       "data": "17.5/21F79.json",
       "firmwares": [
         {
+          "id": "ipados-release-17.5-21F79-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.5_21F79_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2024SpringFCS/fullrestores/052-39329/82F39460-33FA-4041-88E7-92F3638FBF00/iPad_Fall_2020_17.5_21F79_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
+        {
           "id": "ipados-release-17.5-21F79-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
           "devices": [
@@ -10027,18 +10001,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-17.5-21F79-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.5_21F79_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2024SpringFCS/fullrestores/052-39329/82F39460-33FA-4041-88E7-92F3638FBF00/iPad_Fall_2020_17.5_21F79_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-17.5-21F79-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -10119,11 +10081,22 @@
       "version": "17.4.1",
       "version_label": "17.4.1",
       "build": "21E237",
-      "released_at": "2024-03-27T04:12:48Z",
+      "released_at": "2024-03-27T04:12:45Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "17.4.1/21E237.json",
       "firmwares": [
+        {
+          "id": "ipados-release-17.4.1-21E237-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.4.1_21E237_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2024WinterFCS/fullrestores/052-79754/46491473-4D21-4C2C-8B80-AF4AF1B64BEA/iPad_Fall_2020_17.4.1_21E237_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-17.4.1-21E237-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -10217,18 +10190,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-17.4.1-21E237-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.4.1_21E237_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2024WinterFCS/fullrestores/052-79754/46491473-4D21-4C2C-8B80-AF4AF1B64BEA/iPad_Fall_2020_17.4.1_21E237_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-17.4.1-21E237-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -10309,11 +10270,22 @@
       "version": "17.4.1",
       "version_label": "17.4.1",
       "build": "21E236",
-      "released_at": "2024-03-21T18:13:09Z",
+      "released_at": "2024-03-21T18:13:07Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "17.4.1/21E236.json",
       "firmwares": [
+        {
+          "id": "ipados-release-17.4.1-21E236-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.4.1_21E236_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2024WinterFCS/fullrestores/052-74158/28B3412F-78E4-410E-ADC3-6E7A90C6AFE7/iPad_Fall_2020_17.4.1_21E236_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-17.4.1-21E236-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -10407,18 +10379,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-17.4.1-21E236-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.4.1_21E236_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2024WinterFCS/fullrestores/052-74158/28B3412F-78E4-410E-ADC3-6E7A90C6AFE7/iPad_Fall_2020_17.4.1_21E236_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-17.4.1-21E236-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -10499,11 +10459,22 @@
       "version": "17.4",
       "version_label": "17.4",
       "build": "21E219",
-      "released_at": "2024-03-05T19:30:13Z",
+      "released_at": "2024-03-05T19:30:12Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "17.4/21E219.json",
       "firmwares": [
+        {
+          "id": "ipados-release-17.4-21E219-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.4_21E219_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2024WinterFCS/fullrestores/052-61502/925730FC-BCEE-4398-B942-09677AF0AE2B/iPad_Fall_2020_17.4_21E219_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-17.4-21E219-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -10597,18 +10568,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-17.4-21E219-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.4_21E219_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2024WinterFCS/fullrestores/052-61502/925730FC-BCEE-4398-B942-09677AF0AE2B/iPad_Fall_2020_17.4_21E219_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-17.4-21E219-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -10689,11 +10648,22 @@
       "version": "17.3.1",
       "version_label": "17.3.1",
       "build": "21D61",
-      "released_at": "2024-02-08T19:54:14Z",
+      "released_at": "2024-02-08T19:54:12Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "17.3.1/21D61.json",
       "firmwares": [
+        {
+          "id": "ipados-release-17.3.1-21D61-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.3.1_21D61_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2024WinterFCS/fullrestores/052-41945/5EAB4025-FC9D-4D00-AEE3-9F78D6B28A9F/iPad_Fall_2020_17.3.1_21D61_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-17.3.1-21D61-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -10787,18 +10757,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-17.3.1-21D61-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.3.1_21D61_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2024WinterFCS/fullrestores/052-41945/5EAB4025-FC9D-4D00-AEE3-9F78D6B28A9F/iPad_Fall_2020_17.3.1_21D61_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-17.3.1-21D61-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -10879,11 +10837,22 @@
       "version": "17.3",
       "version_label": "17.3",
       "build": "21D50",
-      "released_at": "2024-01-22T18:58:59Z",
+      "released_at": "2024-01-22T18:59:00Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "17.3/21D50.json",
       "firmwares": [
+        {
+          "id": "ipados-release-17.3-21D50-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.3_21D50_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2024WinterFCS/fullrestores/042-81188/73981FD0-FE7C-4590-B1E6-3A4C5917B201/iPad_Fall_2020_17.3_21D50_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-17.3-21D50-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -10977,18 +10946,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-17.3-21D50-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.3_21D50_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2024WinterFCS/fullrestores/042-81188/73981FD0-FE7C-4590-B1E6-3A4C5917B201/iPad_Fall_2020_17.3_21D50_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-17.3-21D50-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -11069,11 +11026,22 @@
       "version": "17.2",
       "version_label": "17.2",
       "build": "21C62",
-      "released_at": "2023-12-11T18:58:33Z",
+      "released_at": "2023-12-11T18:58:32Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "17.2/21C62.json",
       "firmwares": [
+        {
+          "id": "ipados-release-17.2-21C62-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.2_21C62_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2023FallFCS/fullrestores/042-36690/A728F259-F191-4667-8CEA-435A0298ECC4/iPad_Fall_2020_17.2_21C62_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-17.2-21C62-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -11167,18 +11135,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-17.2-21C62-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.2_21C62_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2023FallFCS/fullrestores/042-36690/A728F259-F191-4667-8CEA-435A0298ECC4/iPad_Fall_2020_17.2_21C62_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-17.2-21C62-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -11259,11 +11215,22 @@
       "version": "17.1.2",
       "version_label": "17.1.2",
       "build": "21B101",
-      "released_at": "2023-11-30T18:28:34Z",
+      "released_at": "2023-11-30T18:28:37Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "17.1.2/21B101.json",
       "firmwares": [
+        {
+          "id": "ipados-release-17.1.2-21B101-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.1.2_21B101_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2023FallFCS/fullrestores/052-10525/67DD19F3-317F-4FDC-AAD5-A56E70DFBFE5/iPad_Fall_2020_17.1.2_21B101_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-17.1.2-21B101-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -11357,18 +11324,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-17.1.2-21B101-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.1.2_21B101_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2023FallFCS/fullrestores/052-10525/67DD19F3-317F-4FDC-AAD5-A56E70DFBFE5/iPad_Fall_2020_17.1.2_21B101_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-17.1.2-21B101-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -11449,11 +11404,22 @@
       "version": "17.1.1",
       "version_label": "17.1.1",
       "build": "21B91",
-      "released_at": "2023-11-08T18:58:23Z",
+      "released_at": "2023-11-08T18:58:25Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "17.1.1/21B91.json",
       "firmwares": [
+        {
+          "id": "ipados-release-17.1.1-21B91-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.1.1_21B91_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2023FallFCS/fullrestores/042-95746/D36A5525-7B5E-4F0D-AE8E-6845645E683D/iPad_Fall_2020_17.1.1_21B91_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-17.1.1-21B91-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -11547,18 +11513,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-17.1.1-21B91-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.1.1_21B91_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2023FallFCS/fullrestores/042-95746/D36A5525-7B5E-4F0D-AE8E-6845645E683D/iPad_Fall_2020_17.1.1_21B91_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-17.1.1-21B91-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -11639,11 +11593,22 @@
       "version": "17.1",
       "version_label": "17.1",
       "build": "21B74",
-      "released_at": "2023-10-25T17:36:33Z",
+      "released_at": "2023-10-25T17:36:32Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "17.1/21B74.json",
       "firmwares": [
+        {
+          "id": "ipados-release-17.1-21B74-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.1_21B74_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2023FallFCS/fullrestores/042-07823/AFC30AA7-BE92-4550-8DE1-CA9683DF31F6/iPad_Fall_2020_17.1_21B74_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-17.1-21B74-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -11737,18 +11702,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-17.1-21B74-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.1_21B74_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2023FallFCS/fullrestores/042-07823/AFC30AA7-BE92-4550-8DE1-CA9683DF31F6/iPad_Fall_2020_17.1_21B74_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-17.1-21B74-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -11829,11 +11782,22 @@
       "version": "17.0.3",
       "version_label": "17.0.3",
       "build": "21A360",
-      "released_at": "2023-10-04T17:39:09Z",
+      "released_at": "2023-10-04T17:39:10Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "17.0.3/21A360.json",
       "firmwares": [
+        {
+          "id": "ipados-release-17.0.3-21A360-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.0.3_21A360_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2023FallFCS/fullrestores/042-71903/23B469BC-5D51-4107-87D5-159CAAD46D1C/iPad_Fall_2020_17.0.3_21A360_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-17.0.3-21A360-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -11927,18 +11891,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-17.0.3-21A360-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.0.3_21A360_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2023FallFCS/fullrestores/042-71903/23B469BC-5D51-4107-87D5-159CAAD46D1C/iPad_Fall_2020_17.0.3_21A360_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-17.0.3-21A360-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -12019,11 +11971,22 @@
       "version": "17.0.2",
       "version_label": "17.0.2",
       "build": "21A351",
-      "released_at": "2023-09-26T20:14:53Z",
+      "released_at": "2023-09-26T20:14:55Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "17.0.2/21A351.json",
       "firmwares": [
+        {
+          "id": "ipados-release-17.0.2-21A351-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.0.2_21A351_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2023SummerFCS/fullrestores/042-64870/9C92CDC1-9D06-4E1E-B65E-54F2C4733886/iPad_Fall_2020_17.0.2_21A351_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-17.0.2-21A351-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -12117,18 +12080,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-17.0.2-21A351-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.0.2_21A351_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2023SummerFCS/fullrestores/042-64870/9C92CDC1-9D06-4E1E-B65E-54F2C4733886/iPad_Fall_2020_17.0.2_21A351_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-17.0.2-21A351-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -12209,11 +12160,22 @@
       "version": "17.0.1",
       "version_label": "17.0.1",
       "build": "21A340",
-      "released_at": "2023-09-21T18:18:50Z",
+      "released_at": "2023-09-21T18:18:46Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "17.0.1/21A340.json",
       "firmwares": [
+        {
+          "id": "ipados-release-17.0.1-21A340-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.0.1_21A340_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2023FallFCS/fullrestores/042-55428/8C122C39-3772-47D6-9EA6-1C9D5423A187/iPad_Fall_2020_17.0.1_21A340_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-17.0.1-21A340-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -12307,18 +12269,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-17.0.1-21A340-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.0.1_21A340_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2023FallFCS/fullrestores/042-55428/8C122C39-3772-47D6-9EA6-1C9D5423A187/iPad_Fall_2020_17.0.1_21A340_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-17.0.1-21A340-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -12399,11 +12349,22 @@
       "version": "17.0",
       "version_label": "17.0",
       "build": "21A329",
-      "released_at": "2023-09-18T19:08:45Z",
+      "released_at": "2023-09-18T19:08:42Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "17.0/21A329.json",
       "firmwares": [
+        {
+          "id": "ipados-release-17.0-21A329-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_17.0_21A329_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2023FallFCS/fullrestores/042-49493/1A992AEB-7D63-4478-B75D-964DAAB37CFA/iPad_Fall_2020_17.0_21A329_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-17.0-21A329-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -12497,18 +12458,6 @@
           "signed": false
         },
         {
-          "id": "ipados-release-17.0-21A329-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_17.0_21A329_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2023FallFCS/fullrestores/042-49493/1A992AEB-7D63-4478-B75D-964DAAB37CFA/iPad_Fall_2020_17.0_21A329_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
           "id": "ipados-release-17.0-21A329-iPad7,11",
           "name": "iPad 7 (Cellular)",
           "devices": [
@@ -12596,7 +12545,7 @@
       "firmwares": [
         {
           "id": "ipados-release-16.7.16-20H392-iPad6,11",
-          "name": "iPad 5 (WiFi)",
+          "name": "iPad6,11",
           "devices": [
             "iPad6,11",
             "iPad6,12"
@@ -12608,7 +12557,7 @@
         },
         {
           "id": "ipados-release-16.7.16-20H392-iPad6,7",
-          "name": "iPad Pro 12.9-inch (WiFi)",
+          "name": "iPad6,7",
           "devices": [
             "iPad6,7",
             "iPad6,8"
@@ -12620,7 +12569,7 @@
         },
         {
           "id": "ipados-release-16.7.16-20H392-iPad6,3",
-          "name": "iPad Pro 9.7-inch (WiFi)",
+          "name": "iPad6,3",
           "devices": [
             "iPad6,3",
             "iPad6,4"
@@ -13411,6 +13360,17 @@
       "data": "16.6.1/20G81.json",
       "firmwares": [
         {
+          "id": "ipados-release-16.6.1-20G81-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_16.6.1_20G81_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2023SummerFCS/fullrestores/042-44527/AE4D1B09-960F-4A30-A56F-CB0A7D1E2276/iPad_Fall_2020_16.6.1_20G81_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
+        {
           "id": "ipados-release-16.6.1-20G81-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
           "devices": [
@@ -13499,18 +13459,6 @@
           ],
           "filename": "iPad_10.2_2020_16.6.1_20G81_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2023SummerFCS/fullrestores/042-44697/34AA3C11-AC7A-48B7-9CF5-0988D591EEDB/iPad_10.2_2020_16.6.1_20G81_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-16.6.1-20G81-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_16.6.1_20G81_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2023SummerFCS/fullrestores/042-44527/AE4D1B09-960F-4A30-A56F-CB0A7D1E2276/iPad_Fall_2020_16.6.1_20G81_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -13621,11 +13569,22 @@
       "version": "16.6",
       "version_label": "16.6",
       "build": "20G75",
-      "released_at": "2023-07-24T18:16:40Z",
+      "released_at": "2023-07-24T18:16:42Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 15,
       "data": "16.6/20G75.json",
       "firmwares": [
+        {
+          "id": "ipados-release-16.6-20G75-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_16.6_20G75_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2023SummerFCS/fullrestores/042-17863/D29E3351-2C8B-4F15-AF9A-EE098661183E/iPad_Fall_2020_16.6_20G75_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-16.6-20G75-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -13715,18 +13674,6 @@
           ],
           "filename": "iPad_10.2_2020_16.6_20G75_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2023SummerFCS/fullrestores/042-17462/7F49BAF9-DA81-4FC3-8740-C6E0CCC5B0D6/iPad_10.2_2020_16.6_20G75_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-16.6-20G75-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_16.6_20G75_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2023SummerFCS/fullrestores/042-17863/D29E3351-2C8B-4F15-AF9A-EE098661183E/iPad_Fall_2020_16.6_20G75_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -13843,6 +13790,17 @@
       "data": "16.5.1/20F75.json",
       "firmwares": [
         {
+          "id": "ipados-release-16.5.1-20F75-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_16.5.1_20F75_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/042-02618/7BFE8708-9EB2-431B-A201-109330D91F52/iPad_Fall_2020_16.5.1_20F75_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
+        {
           "id": "ipados-release-16.5.1-20F75-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
           "devices": [
@@ -13931,18 +13889,6 @@
           ],
           "filename": "iPad_10.2_2020_16.5.1_20F75_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/042-02090/6713A6D5-397C-4C65-9FD2-2AABF36C3D4A/iPad_10.2_2020_16.5.1_20F75_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-16.5.1-20F75-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_16.5.1_20F75_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/042-02618/7BFE8708-9EB2-431B-A201-109330D91F52/iPad_Fall_2020_16.5.1_20F75_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -14053,11 +13999,22 @@
       "version": "16.5",
       "version_label": "16.5",
       "build": "20F66",
-      "released_at": "2023-05-18T18:14:21Z",
+      "released_at": "2023-05-18T18:14:18Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 15,
       "data": "16.5/20F66.json",
       "firmwares": [
+        {
+          "id": "ipados-release-16.5-20F66-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_16.5_20F66_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85030/B6A7834D-C169-4297-9ABE-0A831F54D9BC/iPad_Fall_2020_16.5_20F66_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-16.5-20F66-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -14147,18 +14104,6 @@
           ],
           "filename": "iPad_10.2_2020_16.5_20F66_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-84955/9714295D-6AED-4024-A539-8BF13769F3F9/iPad_10.2_2020_16.5_20F66_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-16.5-20F66-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_16.5_20F66_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85030/B6A7834D-C169-4297-9ABE-0A831F54D9BC/iPad_Fall_2020_16.5_20F66_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -14269,11 +14214,22 @@
       "version": "16.4.1",
       "version_label": "16.4.1",
       "build": "20E252",
-      "released_at": "2023-04-07T18:15:15Z",
+      "released_at": "2023-04-07T18:15:14Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 15,
       "data": "16.4.1/20E252.json",
       "firmwares": [
+        {
+          "id": "ipados-release-16.4.1-20E252-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_16.4.1_20E252_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-71235/221F5351-2FDB-4C0D-B79D-18F454D5489C/iPad_Fall_2020_16.4.1_20E252_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-16.4.1-20E252-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -14363,18 +14319,6 @@
           ],
           "filename": "iPad_10.2_2020_16.4.1_20E252_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-71230/70C66AFF-622B-4122-B604-FF45129E8FB2/iPad_10.2_2020_16.4.1_20E252_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-16.4.1-20E252-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_16.4.1_20E252_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-71235/221F5351-2FDB-4C0D-B79D-18F454D5489C/iPad_Fall_2020_16.4.1_20E252_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -14485,11 +14429,22 @@
       "version": "16.4",
       "version_label": "16.4",
       "build": "20E246",
-      "released_at": "2023-03-27T18:24:27Z",
+      "released_at": "2023-03-27T18:24:28Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 15,
       "data": "16.4/20E246.json",
       "firmwares": [
+        {
+          "id": "ipados-release-16.4-20E246-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_16.4_20E246_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2023WinterSeed/fullrestores/032-66072/3920BEF8-A22A-47E3-BBBA-F1243E0E4A71/iPad_Fall_2020_16.4_20E246_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-16.4-20E246-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -14579,18 +14534,6 @@
           ],
           "filename": "iPad_10.2_2020_16.4_20E246_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2023WinterSeed/fullrestores/032-66088/39D39C86-81DD-48F4-953E-154C92099213/iPad_10.2_2020_16.4_20E246_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-16.4-20E246-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_16.4_20E246_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2023WinterSeed/fullrestores/032-66072/3920BEF8-A22A-47E3-BBBA-F1243E0E4A71/iPad_Fall_2020_16.4_20E246_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -14701,11 +14644,22 @@
       "version": "16.3.1",
       "version_label": "16.3.1",
       "build": "20D67",
-      "released_at": "2023-02-13T18:50:39Z",
+      "released_at": "2023-02-13T18:50:38Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 15,
       "data": "16.3.1/20D67.json",
       "firmwares": [
+        {
+          "id": "ipados-release-16.3.1-20D67-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_16.3.1_20D67_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2023WinterFCS/fullrestores/032-50068/2E887141-268E-4C34-AA0C-B2009B8D8488/iPad_Fall_2020_16.3.1_20D67_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-16.3.1-20D67-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -14795,18 +14749,6 @@
           ],
           "filename": "iPad_10.2_2020_16.3.1_20D67_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2023WinterFCS/fullrestores/032-50142/65FCAEAD-7257-461D-B53B-6B1D342B53ED/iPad_10.2_2020_16.3.1_20D67_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-16.3.1-20D67-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_16.3.1_20D67_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2023WinterFCS/fullrestores/032-50068/2E887141-268E-4C34-AA0C-B2009B8D8488/iPad_Fall_2020_16.3.1_20D67_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -14917,11 +14859,22 @@
       "version": "16.3",
       "version_label": "16.3",
       "build": "20D47",
-      "released_at": "2023-01-23T21:37:29Z",
+      "released_at": "2023-01-23T21:37:31Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 15,
       "data": "16.3/20D47.json",
       "firmwares": [
+        {
+          "id": "ipados-release-16.3-20D47-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_16.3_20D47_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2023WinterFCS/fullrestores/032-36371/B67FA6F3-8808-4F29-9D83-7F7FF5FEBBF3/iPad_Fall_2020_16.3_20D47_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-16.3-20D47-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -15011,18 +14964,6 @@
           ],
           "filename": "iPad_10.2_2020_16.3_20D47_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2023WinterFCS/fullrestores/032-36451/F444352E-A709-40DC-99BF-1F4696DAD6B5/iPad_10.2_2020_16.3_20D47_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-16.3-20D47-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_16.3_20D47_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2023WinterFCS/fullrestores/032-36371/B67FA6F3-8808-4F29-9D83-7F7FF5FEBBF3/iPad_Fall_2020_16.3_20D47_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -15133,11 +15074,22 @@
       "version": "16.2",
       "version_label": "16.2",
       "build": "20C65",
-      "released_at": "2022-12-13T18:45:14Z",
+      "released_at": "2022-12-13T18:45:13Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 15,
       "data": "16.2/20C65.json",
       "firmwares": [
+        {
+          "id": "ipados-release-16.2-20C65-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_16.2_20C65_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/032-13969/1F280866-2A36-4A9B-ABF4-BDF75CDC5913/iPad_Fall_2020_16.2_20C65_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-16.2-20C65-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -15227,18 +15179,6 @@
           ],
           "filename": "iPad_10.2_2020_16.2_20C65_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/032-13996/C15C2CBE-4847-4C6A-AE89-60ABCC2EB22C/iPad_10.2_2020_16.2_20C65_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-16.2-20C65-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_16.2_20C65_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/032-13969/1F280866-2A36-4A9B-ABF4-BDF75CDC5913/iPad_Fall_2020_16.2_20C65_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -15349,11 +15289,22 @@
       "version": "16.1.1",
       "version_label": "16.1.1",
       "build": "20B101",
-      "released_at": "2022-11-09T18:48:56Z",
+      "released_at": "2022-11-09T18:48:55Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 15,
       "data": "16.1.1/20B101.json",
       "firmwares": [
+        {
+          "id": "ipados-release-16.1.1-20B101-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_16.1.1_20B101_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/012-97074/29795F49-9E4D-4D22-AF50-43F85586EA63/iPad_Fall_2020_16.1.1_20B101_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-16.1.1-20B101-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -15443,18 +15394,6 @@
           ],
           "filename": "iPad_10.2_2020_16.1.1_20B101_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/012-97057/923BC5C5-7079-4460-A88B-8456F00896B0/iPad_10.2_2020_16.1.1_20B101_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-16.1.1-20B101-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_16.1.1_20B101_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/012-97074/29795F49-9E4D-4D22-AF50-43F85586EA63/iPad_Fall_2020_16.1.1_20B101_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -15565,11 +15504,22 @@
       "version": "16.1",
       "version_label": "16.1",
       "build": "20B82",
-      "released_at": "2022-10-24T18:25:32Z",
+      "released_at": "2022-10-24T18:25:33Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 15,
       "data": "16.1/20B82.json",
       "firmwares": [
+        {
+          "id": "ipados-release-16.1-20B82-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_16.1_20B82_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/012-93022/880B5B84-0007-4058-973A-7BCD4C4DD222/iPad_Fall_2020_16.1_20B82_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-16.1-20B82-iPad14,3",
           "name": "iPad Pro (11-inch, WiFi) (4th generation)",
@@ -15659,18 +15609,6 @@
           ],
           "filename": "iPad_10.2_2020_16.1_20B82_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/012-92839/8E9B25D7-C036-4CC0-834C-107864A671BF/iPad_10.2_2020_16.1_20B82_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-16.1-20B82-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_16.1_20B82_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/012-93022/880B5B84-0007-4058-973A-7BCD4C4DD222/iPad_Fall_2020_16.1_20B82_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -15788,7 +15726,7 @@
       "firmwares": [
         {
           "id": "ipados-release-15.8.8-19H422-iPad5,1",
-          "name": "iPad mini 4 (WiFi)",
+          "name": "iPad5,1",
           "devices": [
             "iPad5,1",
             "iPad5,2",
@@ -16249,11 +16187,22 @@
       "version": "15.7",
       "version_label": "15.7",
       "build": "19H12",
-      "released_at": "2022-09-12T17:38:24Z",
+      "released_at": "2022-09-12T17:38:23Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 14,
       "data": "15.7/19H12.json",
       "firmwares": [
+        {
+          "id": "ipados-release-15.7-19H12-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_15.7_19H12_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/012-38899/2630B75A-D083-4518-AC41-6ADA2C7FD42A/iPad_Fall_2020_15.7_19H12_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-15.7-19H12-iPad13,16",
           "name": "iPad Air 5 (Cellular)",
@@ -16317,18 +16266,6 @@
           ],
           "filename": "iPad_10.2_2020_15.7_19H12_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/012-39017/9AB64EB2-F037-4AB0-9C91-76071F0B8712/iPad_10.2_2020_15.7_19H12_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-15.7-19H12-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_15.7_19H12_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/012-38899/2630B75A-D083-4518-AC41-6ADA2C7FD42A/iPad_Fall_2020_15.7_19H12_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -16453,11 +16390,22 @@
       "version": "15.6.1",
       "version_label": "15.6.1",
       "build": "19G82",
-      "released_at": "2022-08-17T19:57:29Z",
+      "released_at": "2022-08-17T19:57:28Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 14,
       "data": "15.6.1/19G82.json",
       "firmwares": [
+        {
+          "id": "ipados-release-15.6.1-19G82-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_15.6.1_19G82_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2022SummerFCS/fullrestores/012-52333/089AFE1C-ACCD-4167-AB01-B5A4BF6597E4/iPad_Fall_2020_15.6.1_19G82_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-15.6.1-19G82-iPad13,16",
           "name": "iPad Air 5 (Cellular)",
@@ -16521,18 +16469,6 @@
           ],
           "filename": "iPad_10.2_2020_15.6.1_19G82_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2022SummerFCS/fullrestores/012-52945/1DDAEEA6-1C96-440C-9DBA-6F4D33F57135/iPad_10.2_2020_15.6.1_19G82_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-15.6.1-19G82-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_15.6.1_19G82_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2022SummerFCS/fullrestores/012-52333/089AFE1C-ACCD-4167-AB01-B5A4BF6597E4/iPad_Fall_2020_15.6.1_19G82_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -16657,11 +16593,22 @@
       "version": "15.6",
       "version_label": "15.6",
       "build": "19G71",
-      "released_at": "2022-07-20T16:44:47Z",
+      "released_at": "2022-07-20T16:44:45Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 14,
       "data": "15.6/19G71.json",
       "firmwares": [
+        {
+          "id": "ipados-release-15.6-19G71-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_15.6_19G71_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2022SummerFCS/fullrestores/012-41738/01125072-4B7B-4FDF-8AD1-87866A0C8DE2/iPad_Fall_2020_15.6_19G71_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-15.6-19G71-iPad13,16",
           "name": "iPad Air 5 (Cellular)",
@@ -16725,18 +16672,6 @@
           ],
           "filename": "iPad_10.2_2020_15.6_19G71_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2022SummerFCS/fullrestores/012-41756/437F886B-D623-4FC7-A558-47EC2CFB8D14/iPad_10.2_2020_15.6_19G71_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-15.6-19G71-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_15.6_19G71_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2022SummerFCS/fullrestores/012-41738/01125072-4B7B-4FDF-8AD1-87866A0C8DE2/iPad_Fall_2020_15.6_19G71_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -16861,11 +16796,22 @@
       "version": "15.5",
       "version_label": "15.5",
       "build": "19F77",
-      "released_at": "2022-05-16T18:23:43Z",
+      "released_at": "2022-05-16T18:23:46Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 14,
       "data": "15.5/19F77.json",
       "firmwares": [
+        {
+          "id": "ipados-release-15.5-19F77-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_15.5_19F77_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2022SpringFCS/fullrestores/012-08020/51445E86-BD63-40A3-88B9-8AD27E79BDC6/iPad_Fall_2020_15.5_19F77_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-15.5-19F77-iPad13,16",
           "name": "iPad Air 5 (Cellular)",
@@ -16929,18 +16875,6 @@
           ],
           "filename": "iPad_10.2_2020_15.5_19F77_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2022SpringFCS/fullrestores/012-07114/D03D7EF2-319D-495E-A6C5-F53F79CDC8B4/iPad_10.2_2020_15.5_19F77_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-15.5-19F77-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_15.5_19F77_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2022SpringFCS/fullrestores/012-08020/51445E86-BD63-40A3-88B9-8AD27E79BDC6/iPad_Fall_2020_15.5_19F77_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -17071,6 +17005,17 @@
       "data": "15.4.1/19E258.json",
       "firmwares": [
         {
+          "id": "ipados-release-15.4.1-19E258-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_15.4.1_19E258_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2022FCSWinter/fullrestores/002-80397/4646D283-11F3-455B-AD51-5401F4C477D5/iPad_Fall_2020_15.4.1_19E258_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
+        {
           "id": "ipados-release-15.4.1-19E258-iPad13,16",
           "name": "iPad Air 5 (Cellular)",
           "devices": [
@@ -17133,18 +17078,6 @@
           ],
           "filename": "iPad_10.2_2020_15.4.1_19E258_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2022FCSWinter/fullrestores/002-80719/C26FCB44-C211-4BA3-A047-E141C4532AA1/iPad_10.2_2020_15.4.1_19E258_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-15.4.1-19E258-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_15.4.1_19E258_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2022FCSWinter/fullrestores/002-80397/4646D283-11F3-455B-AD51-5401F4C477D5/iPad_Fall_2020_15.4.1_19E258_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -17269,11 +17202,22 @@
       "version": "15.4",
       "version_label": "15.4",
       "build": "19E241",
-      "released_at": "2022-03-14T16:48:27Z",
+      "released_at": "2022-03-14T16:48:29Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 14,
       "data": "15.4/19E241.json",
       "firmwares": [
+        {
+          "id": "ipados-release-15.4-19E241-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_15.4_19E241_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2022FCSWinter/fullrestores/071-09757/3C0E7A80-E149-41D3-8CD1-B0CA121C3C09/iPad_Fall_2020_15.4_19E241_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-15.4-19E241-iPad13,16",
           "name": "iPad Air 5 (Cellular)",
@@ -17337,18 +17281,6 @@
           ],
           "filename": "iPad_10.2_2020_15.4_19E241_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2022FCSWinter/fullrestores/071-09764/2850B8D9-A653-4A58-8B64-AF21C21FFFEB/iPad_10.2_2020_15.4_19E241_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-15.4-19E241-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_15.4_19E241_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2022FCSWinter/fullrestores/071-09757/3C0E7A80-E149-41D3-8CD1-B0CA121C3C09/iPad_Fall_2020_15.4_19E241_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -17473,11 +17405,22 @@
       "version": "15.3.1",
       "version_label": "15.3.1",
       "build": "19D52",
-      "released_at": "2022-02-10T19:12:19Z",
+      "released_at": "2022-02-10T19:12:26Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "15.3.1/19D52.json",
       "firmwares": [
+        {
+          "id": "ipados-release-15.3.1-19D52-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_15.3.1_19D52_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2022FCSWinter/fullrestores/002-64669/E32C5174-2817-4302-A1BD-611F46B27B5A/iPad_Fall_2020_15.3.1_19D52_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-15.3.1-19D52-iPad14,1",
           "name": "iPad mini 6 (WiFi)",
@@ -17529,18 +17472,6 @@
           ],
           "filename": "iPad_10.2_2020_15.3.1_19D52_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2022FCSWinter/fullrestores/002-63839/6C473A2A-6B9E-4F35-A880-F92B93F6F457/iPad_10.2_2020_15.3.1_19D52_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-15.3.1-19D52-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_15.3.1_19D52_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2022FCSWinter/fullrestores/002-64669/E32C5174-2817-4302-A1BD-611F46B27B5A/iPad_Fall_2020_15.3.1_19D52_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -17665,11 +17596,22 @@
       "version": "15.3",
       "version_label": "15.3",
       "build": "19D50",
-      "released_at": "2022-01-26T18:02:14Z",
+      "released_at": "2022-01-26T18:02:21Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "15.3/19D50.json",
       "firmwares": [
+        {
+          "id": "ipados-release-15.3-19D50-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_15.3_19D50_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2022FCSWinter/fullrestores/002-57958/15E9199A-9BB3-4FC3-A6DF-6A7635295280/iPad_Fall_2020_15.3_19D50_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-15.3-19D50-iPad14,1",
           "name": "iPad mini 6 (WiFi)",
@@ -17721,18 +17663,6 @@
           ],
           "filename": "iPad_10.2_2020_15.3_19D50_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2022FCSWinter/fullrestores/002-57169/F48CBE83-171B-4CA9-A3A2-E5449CAAFEFA/iPad_10.2_2020_15.3_19D50_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-15.3-19D50-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_15.3_19D50_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2022FCSWinter/fullrestores/002-57958/15E9199A-9BB3-4FC3-A6DF-6A7635295280/iPad_Fall_2020_15.3_19D50_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -17857,11 +17787,22 @@
       "version": "15.2.1",
       "version_label": "15.2.1",
       "build": "19C63",
-      "released_at": "2022-01-12T18:00:04Z",
+      "released_at": "2022-01-12T18:00:11Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "15.2.1/19C63.json",
       "firmwares": [
+        {
+          "id": "ipados-release-15.2.1-19C63-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_15.2.1_19C63_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2021FCSWinter/fullrestores/002-51006/B653FC18-D8B8-4C02-ACF5-62F0BB7DE9D0/iPad_Fall_2020_15.2.1_19C63_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-15.2.1-19C63-iPad14,1",
           "name": "iPad mini 6 (WiFi)",
@@ -17913,18 +17854,6 @@
           ],
           "filename": "iPad_10.2_2020_15.2.1_19C63_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2021FCSWinter/fullrestores/002-51810/1887738A-91D5-4121-A090-4E579B991774/iPad_10.2_2020_15.2.1_19C63_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-15.2.1-19C63-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_15.2.1_19C63_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2021FCSWinter/fullrestores/002-51006/B653FC18-D8B8-4C02-ACF5-62F0BB7DE9D0/iPad_Fall_2020_15.2.1_19C63_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -18049,11 +17978,22 @@
       "version": "15.2",
       "version_label": "15.2",
       "build": "19C56",
-      "released_at": "2021-12-13T17:46:05Z",
+      "released_at": "2021-12-13T17:45:57Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "15.2/19C56.json",
       "firmwares": [
+        {
+          "id": "ipados-release-15.2-19C56-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_15.2_19C56_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2021FCSWinter/fullrestores/071-92000/156C0A4D-16BE-4977-BC47-6EAB3EFCFC24/iPad_Fall_2020_15.2_19C56_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-15.2-19C56-iPad14,1",
           "name": "iPad mini 6 (WiFi)",
@@ -18105,18 +18045,6 @@
           ],
           "filename": "iPad_10.2_2020_15.2_19C56_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2021FCSWinter/fullrestores/071-92064/878DBDE0-1038-4A4C-9BC2-A5F161F642A5/iPad_10.2_2020_15.2_19C56_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-15.2-19C56-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_15.2_19C56_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2021FCSWinter/fullrestores/071-92000/156C0A4D-16BE-4977-BC47-6EAB3EFCFC24/iPad_Fall_2020_15.2_19C56_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -18264,11 +18192,22 @@
       "version": "15.1",
       "version_label": "15.1",
       "build": "19B74",
-      "released_at": "2021-10-25T20:29:02Z",
+      "released_at": "2021-10-25T20:29:00Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "15.1/19B74.json",
       "firmwares": [
+        {
+          "id": "ipados-release-15.1-19B74-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_15.1_19B74_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/071-64035/891CF7D1-DF30-4164-96DD-1B5C014CDBDD/iPad_Fall_2020_15.1_19B74_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-15.1-19B74-iPad14,2",
           "name": "iPad mini 6 (Cellular)",
@@ -18319,18 +18258,6 @@
           ],
           "filename": "iPad_10.2_2020_15.1_19B74_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/071-63891/569172D0-2ACA-420F-A318-3B06C001AF11/iPad_10.2_2020_15.1_19B74_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-15.1-19B74-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_15.1_19B74_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/071-64035/891CF7D1-DF30-4164-96DD-1B5C014CDBDD/iPad_Fall_2020_15.1_19B74_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -18455,11 +18382,22 @@
       "version": "15.0.2",
       "version_label": "15.0.2",
       "build": "19A404",
-      "released_at": "2021-10-11T16:43:03Z",
+      "released_at": "2021-10-11T16:43:05Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "15.0.2/19A404.json",
       "firmwares": [
+        {
+          "id": "ipados-release-15.0.2-19A404-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_15.0.2_19A404_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2021FCSFall/fullrestores/002-14054/192A19AB-F542-4C4A-98D3-6FE1861B8A28/iPad_Fall_2020_15.0.2_19A404_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-15.0.2-19A404-iPad14,1",
           "name": "iPad mini 6 (WiFi)",
@@ -18511,18 +18449,6 @@
           ],
           "filename": "iPad_10.2_2020_15.0.2_19A404_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2021FCSFall/fullrestores/002-14131/0E05725D-1CDA-4F2E-95FF-1D0697062963/iPad_10.2_2020_15.0.2_19A404_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-15.0.2-19A404-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_15.0.2_19A404_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2021FCSFall/fullrestores/002-14054/192A19AB-F542-4C4A-98D3-6FE1861B8A28/iPad_Fall_2020_15.0.2_19A404_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -18647,11 +18573,22 @@
       "version": "15.0.1",
       "version_label": "15.0.1",
       "build": "19A348",
-      "released_at": "2021-10-01T18:54:10Z",
+      "released_at": "2021-10-01T18:54:13Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "15.0.1/19A348.json",
       "firmwares": [
+        {
+          "id": "ipados-release-15.0.1-19A348-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_15.0.1_19A348_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/002-09399/11296688-A5F6-40B6-83B6-A7FA08813441/iPad_Fall_2020_15.0.1_19A348_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-15.0.1-19A348-iPad14,1",
           "name": "iPad mini 6 (WiFi)",
@@ -18703,18 +18640,6 @@
           ],
           "filename": "iPad_10.2_2020_15.0.1_19A348_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/002-09205/E0B6BC21-54D5-4823-8F7C-0E3B047AD58B/iPad_10.2_2020_15.0.1_19A348_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-15.0.1-19A348-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_15.0.1_19A348_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/002-09399/11296688-A5F6-40B6-83B6-A7FA08813441/iPad_Fall_2020_15.0.1_19A348_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -18839,11 +18764,22 @@
       "version": "15.0",
       "version_label": "15.0",
       "build": "19A346",
-      "released_at": "2021-09-20T18:33:25Z",
+      "released_at": "2021-09-20T18:33:26Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 13,
       "data": "15.0/19A346.json",
       "firmwares": [
+        {
+          "id": "ipados-release-15.0-19A346-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_15.0_19A346_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/002-03098/A1CAAC1A-44A6-40F1-9ADF-750FBBD2F15A/iPad_Fall_2020_15.0_19A346_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-15.0-19A346-iPad14,1",
           "name": "iPad mini 6 (WiFi)",
@@ -18895,18 +18831,6 @@
           ],
           "filename": "iPad_10.2_2020_15.0_19A346_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/002-03441/3E07B016-3848-415E-85A1-BA56A29867A2/iPad_10.2_2020_15.0_19A346_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-15.0-19A346-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_15.0_19A346_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/002-03098/A1CAAC1A-44A6-40F1-9ADF-750FBBD2F15A/iPad_Fall_2020_15.0_19A346_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -19031,11 +18955,22 @@
       "version": "14.8",
       "version_label": "14.8",
       "build": "18H17",
-      "released_at": "2021-09-13T16:44:00Z",
+      "released_at": "2021-09-13T16:44:05Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 11,
       "data": "14.8/18H17.json",
       "firmwares": [
+        {
+          "id": "ipados-release-14.8-18H17-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_14.8_18H17_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/071-97851/67DCFCDA-5F5C-4FB1-B397-D9DA27949963/iPad_Fall_2020_14.8_18H17_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-14.8-18H17-iPad13,10",
           "name": "iPad Pro (11-inch, WiFi) (3rd generation)",
@@ -19063,18 +18998,6 @@
           ],
           "filename": "iPad_Educational_2020_14.8_18H17_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/071-97844/70312EE5-3903-4F80-8B6D-01FED783EA9D/iPad_Educational_2020_14.8_18H17_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-14.8-18H17-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_14.8_18H17_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/071-97851/67DCFCDA-5F5C-4FB1-B397-D9DA27949963/iPad_Fall_2020_14.8_18H17_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -19199,11 +19122,22 @@
       "version": "14.7.1",
       "version_label": "14.7.1",
       "build": "18G82",
-      "released_at": "2021-07-26T16:43:45Z",
+      "released_at": "2021-07-26T16:43:43Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 11,
       "data": "14.7.1/18G82.json",
       "firmwares": [
+        {
+          "id": "ipados-release-14.7.1-18G82-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_14.7.1_18G82_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2021SummerFCS/fullrestores/071-73635/E88291B7-63B2-42D7-BD75-510AA7B86490/iPad_Fall_2020_14.7.1_18G82_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-14.7.1-18G82-iPad13,10",
           "name": "iPad Pro (11-inch, WiFi) (3rd generation)",
@@ -19231,18 +19165,6 @@
           ],
           "filename": "iPad_Educational_2020_14.7.1_18G82_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2021SummerFCS/fullrestores/071-74193/EEA82CB3-36D0-4593-972E-7A641D1B7D2E/iPad_Educational_2020_14.7.1_18G82_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-14.7.1-18G82-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_14.7.1_18G82_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2021SummerFCS/fullrestores/071-73635/E88291B7-63B2-42D7-BD75-510AA7B86490/iPad_Fall_2020_14.7.1_18G82_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -19373,6 +19295,17 @@
       "data": "14.7/18G69.json",
       "firmwares": [
         {
+          "id": "ipados-release-14.7-18G69-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_14.7_18G69_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2021SummerFCS/fullrestores/071-71170/426627CB-709B-44CE-AD6D-C70023C6117C/iPad_Fall_2020_14.7_18G69_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
+        {
           "id": "ipados-release-14.7-18G69-iPad13,10",
           "name": "iPad Pro (11-inch, WiFi) (3rd generation)",
           "devices": [
@@ -19398,17 +19331,6 @@
           ],
           "filename": "iPad_Educational_2020_14.7_18G69_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2021SummerFCS/fullrestores/071-71145/B997A096-5F0C-4C5E-B926-B4F4DFA2408F/iPad_Educational_2020_14.7_18G69_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-14.7-18G69-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1"
-          ],
-          "filename": "iPad_Fall_2020_14.7_18G69_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2021SummerFCS/fullrestores/071-71170/426627CB-709B-44CE-AD6D-C70023C6117C/iPad_Fall_2020_14.7_18G69_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -19567,11 +19489,22 @@
       "version": "14.6",
       "version_label": "14.6",
       "build": "18F72",
-      "released_at": "2021-05-24T20:58:11Z",
+      "released_at": "2021-05-24T16:48:01Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 11,
       "data": "14.6/18F72.json",
       "firmwares": [
+        {
+          "id": "ipados-release-14.6-18F72-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_14.6_18F72_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2021SpringFCS/fullrestores/071-45334/20FC9D85-2A43-4FC8-B6E2-CD2CEEAC98FC/iPad_Fall_2020_14.6_18F72_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-14.6-18F72-iPad13,10",
           "name": "iPad Pro (11-inch, WiFi) (3rd generation)",
@@ -19599,18 +19532,6 @@
           ],
           "filename": "iPad_Educational_2020_14.6_18F72_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2021SpringFCS/fullrestores/071-45045/3013C514-EF8E-4EE8-B93B-29BDAF5444CC/iPad_Educational_2020_14.6_18F72_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-14.6-18F72-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_14.6_18F72_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2021SpringFCS/fullrestores/071-45334/20FC9D85-2A43-4FC8-B6E2-CD2CEEAC98FC/iPad_Fall_2020_14.6_18F72_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -19735,11 +19656,22 @@
       "version": "14.5.1",
       "version_label": "14.5.1",
       "build": "18E212",
-      "released_at": "2021-05-03T16:41:48Z",
+      "released_at": "2021-05-03T16:41:53Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 12,
       "data": "14.5.1/18E212.json",
       "firmwares": [
+        {
+          "id": "ipados-release-14.5.1-18E212-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_14.5.1_18E212_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2021SpringFCS/fullrestores/071-34389/CE147D9C-1488-430D-9AED-138CD1CB8C0C/iPad_Fall_2020_14.5.1_18E212_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-14.5.1-18E212-iPad13,10",
           "name": "iPad Pro (12.9-inch, WiFi) (5th generation)",
@@ -19777,18 +19709,6 @@
           ],
           "filename": "iPad_Educational_2020_14.5.1_18E212_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2021SpringFCS/fullrestores/071-34117/AA3504FB-ADAB-4F4D-9D2E-1CFD999C21D9/iPad_Educational_2020_14.5.1_18E212_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-14.5.1-18E212-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_14.5.1_18E212_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2021SpringFCS/fullrestores/071-34389/CE147D9C-1488-430D-9AED-138CD1CB8C0C/iPad_Fall_2020_14.5.1_18E212_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -19913,11 +19833,22 @@
       "version": "14.5",
       "version_label": "14.5",
       "build": "18E199",
-      "released_at": "2021-04-26T16:43:25Z",
+      "released_at": "2021-04-26T16:43:14Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 12,
       "data": "14.5/18E199.json",
       "firmwares": [
+        {
+          "id": "ipados-release-14.5-18E199-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_14.5_18E199_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2021SpringFCS/fullrestores/071-17713/281B0BAF-0966-4406-BF9B-FE0B64ED8769/iPad_Fall_2020_14.5_18E199_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-14.5-18E199-iPad13,10",
           "name": "iPad Pro (12.9-inch, WiFi) (5th generation)",
@@ -19955,18 +19886,6 @@
           ],
           "filename": "iPad_Educational_2020_14.5_18E199_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2021SpringFCS/fullrestores/071-17732/5DC250C2-66CF-40F4-9DBA-A025067C497F/iPad_Educational_2020_14.5_18E199_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-14.5-18E199-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_14.5_18E199_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2021SpringFCS/fullrestores/071-17713/281B0BAF-0966-4406-BF9B-FE0B64ED8769/iPad_Fall_2020_14.5_18E199_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -20091,11 +20010,22 @@
       "version": "14.4.2",
       "version_label": "14.4.2",
       "build": "18D70",
-      "released_at": "2021-03-26T16:58:14Z",
+      "released_at": "2021-03-26T16:58:12Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 10,
       "data": "14.4.2/18D70.json",
       "firmwares": [
+        {
+          "id": "ipados-release-14.4.2-18D70-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_14.4.2_18D70_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2021WinterFCS/fullrestores/071-23188/9037A81A-5E7A-4952-B60A-85352A363F51/iPad_Fall_2020_14.4.2_18D70_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-14.4.2-18D70-iPad11,6",
           "name": "iPad 8 (WiFi)",
@@ -20105,18 +20035,6 @@
           ],
           "filename": "iPad_Educational_2020_14.4.2_18D70_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2021WinterFCS/fullrestores/071-22927/FAADDFCC-5211-4389-86CD-0D67BD832EF2/iPad_Educational_2020_14.4.2_18D70_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-14.4.2-18D70-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_14.4.2_18D70_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2021WinterFCS/fullrestores/071-23188/9037A81A-5E7A-4952-B60A-85352A363F51/iPad_Fall_2020_14.4.2_18D70_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -20247,6 +20165,17 @@
       "data": "14.4.1/18D61.json",
       "firmwares": [
         {
+          "id": "ipados-release-14.4.1-18D61-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_14.4.1_18D61_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2021WinterFCS/fullrestores/071-12701/31C0C5AB-2897-4340-9062-82A4BC79F166/iPad_Fall_2020_14.4.1_18D61_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
+        {
           "id": "ipados-release-14.4.1-18D61-iPad11,6",
           "name": "iPad 8 (WiFi)",
           "devices": [
@@ -20255,18 +20184,6 @@
           ],
           "filename": "iPad_Educational_2020_14.4.1_18D61_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2021WinterFCS/fullrestores/071-12427/0C80A0D4-EFDB-438E-B270-531DD905D767/iPad_Educational_2020_14.4.1_18D61_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-14.4.1-18D61-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_14.4.1_18D61_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2021WinterFCS/fullrestores/071-12701/31C0C5AB-2897-4340-9062-82A4BC79F166/iPad_Fall_2020_14.4.1_18D61_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -20391,11 +20308,22 @@
       "version": "14.4",
       "version_label": "14.4",
       "build": "18D52",
-      "released_at": "2021-01-26T18:06:11Z",
+      "released_at": "2021-01-26T18:06:10Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 10,
       "data": "14.4/18D52.json",
       "firmwares": [
+        {
+          "id": "ipados-release-14.4-18D52-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_14.4_18D52_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2021WinterFCS/fullrestores/001-98245/02FE8E4B-8A6D-4EA0-9C1D-F19A62F9D9CE/iPad_Fall_2020_14.4_18D52_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-14.4-18D52-iPad11,6",
           "name": "iPad 8 (WiFi)",
@@ -20405,18 +20333,6 @@
           ],
           "filename": "iPad_Educational_2020_14.4_18D52_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2021WinterFCS/fullrestores/001-98317/0A2882AA-53BE-485C-8363-4BE4E8DCD6FF/iPad_Educational_2020_14.4_18D52_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-14.4-18D52-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_14.4_18D52_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2021WinterFCS/fullrestores/001-98245/02FE8E4B-8A6D-4EA0-9C1D-F19A62F9D9CE/iPad_Fall_2020_14.4_18D52_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -20541,11 +20457,22 @@
       "version": "14.3",
       "version_label": "14.3",
       "build": "18C66",
-      "released_at": "2020-12-14T17:59:51Z",
+      "released_at": "2020-12-14T17:59:53Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 10,
       "data": "14.3/18C66.json",
       "firmwares": [
+        {
+          "id": "ipados-release-14.3-18C66-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_14.3_18C66_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2020WinterFCS/fullrestores/001-87984/F3509785-C339-4987-972D-6B885E7269E4/iPad_Fall_2020_14.3_18C66_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-14.3-18C66-iPad11,6",
           "name": "iPad 8 (WiFi)",
@@ -20555,18 +20482,6 @@
           ],
           "filename": "iPad_Educational_2020_14.3_18C66_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2020WinterFCS/fullrestores/001-87962/064CC5D1-1D7F-4F77-832B-9FBFC17115DC/iPad_Educational_2020_14.3_18C66_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-14.3-18C66-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_14.3_18C66_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2020WinterFCS/fullrestores/001-87984/F3509785-C339-4987-972D-6B885E7269E4/iPad_Fall_2020_14.3_18C66_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -20691,11 +20606,22 @@
       "version": "14.2",
       "version_label": "14.2",
       "build": "18B92",
-      "released_at": "2020-11-05T17:58:30Z",
+      "released_at": "2020-11-05T17:58:24Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 10,
       "data": "14.2/18B92.json",
       "firmwares": [
+        {
+          "id": "ipados-release-14.2-18B92-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_14.2_18B92_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2020FallFCS/fullrestores/001-73498/28141CAE-4EB2-4234-BCD4-96F5F0084AB0/iPad_Fall_2020_14.2_18B92_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-14.2-18B92-iPad11,6",
           "name": "iPad 8 (WiFi)",
@@ -20705,18 +20631,6 @@
           ],
           "filename": "iPad_Educational_2020_14.2_18B92_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2020FallFCS/fullrestores/001-73271/3EAAC2AD-956F-49F2-9CF7-304B5D4E029E/iPad_Educational_2020_14.2_18B92_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-14.2-18B92-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_14.2_18B92_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2020FallFCS/fullrestores/001-73498/28141CAE-4EB2-4234-BCD4-96F5F0084AB0/iPad_Fall_2020_14.2_18B92_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -20841,11 +20755,22 @@
       "version": "14.1",
       "version_label": "14.1",
       "build": "18A8395",
-      "released_at": "2020-10-20T17:15:41Z",
+      "released_at": "2020-10-20T17:08:56Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 12,
       "data": "14.1/18A8395.json",
       "firmwares": [
+        {
+          "id": "ipados-release-14.1-18A8395-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_14.1_18A8395_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2020SummerFCS/fullrestores/001-56133/DE21741A-9261-4606-B444-89CC12C259C4/iPad_Fall_2020_14.1_18A8395_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-14.1-18A8395-iPad11,6",
           "name": "iPad 8 (WiFi)",
@@ -20855,18 +20780,6 @@
           ],
           "filename": "iPad_Educational_2020_14.1_18A8395_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2020SummerFCS/fullrestores/001-56448/046DCFFF-F5E8-4EC4-BAB5-7AE6132D964E/iPad_Educational_2020_14.1_18A8395_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-14.1-18A8395-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1",
-            "iPad13,2"
-          ],
-          "filename": "iPad_Fall_2020_14.1_18A8395_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2020SummerFCS/fullrestores/001-56133/DE21741A-9261-4606-B444-89CC12C259C4/iPad_Fall_2020_14.1_18A8395_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -21011,11 +20924,22 @@
       "version": "14.0.1",
       "version_label": "14.0.1",
       "build": "18A393",
-      "released_at": "2020-09-24T17:51:29Z",
+      "released_at": "2020-09-24T17:51:30Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 12,
       "data": "14.0.1/18A393.json",
       "firmwares": [
+        {
+          "id": "ipados-release-14.0.1-18A393-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_14.0.1_18A393_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2020SummerFCS/fullrestores/001-50324/0390AAF1-B43C-4481-8215-174CF4CA1BDA/iPad_Fall_2020_14.0.1_18A393_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-14.0.1-18A393-iPad11,6",
           "name": "iPad 8 (WiFi)",
@@ -21025,17 +20949,6 @@
           ],
           "filename": "iPad_Educational_2020_14.0.1_18A393_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2020SummerFCS/fullrestores/001-50302/6C573BF2-1913-4B71-BDAE-C91A39A859A3/iPad_Educational_2020_14.0.1_18A393_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-14.0.1-18A393-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1"
-          ],
-          "filename": "iPad_Fall_2020_14.0.1_18A393_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2020SummerFCS/fullrestores/001-50324/0390AAF1-B43C-4481-8215-174CF4CA1BDA/iPad_Fall_2020_14.0.1_18A393_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -21180,11 +21093,22 @@
       "version": "14.0",
       "version_label": "14.0",
       "build": "18A373",
-      "released_at": "2020-09-16T19:40:39Z",
+      "released_at": "2020-09-16T19:40:38Z",
       "signed_firmware_count": 0,
       "total_firmware_count": 12,
       "data": "14.0/18A373.json",
       "firmwares": [
+        {
+          "id": "ipados-release-14.0-18A373-iPad13,1",
+          "name": "iPad Air 4 (WiFi)",
+          "devices": [
+            "iPad13,1"
+          ],
+          "filename": "iPad_Fall_2020_14.0_18A373_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2020SummerFCS/fullrestores/001-46801/1BBA59CA-BFCB-4936-8A98-FCC3511F8DE3/iPad_Fall_2020_14.0_18A373_Restore.ipsw",
+          "sha1": null,
+          "signed": false
+        },
         {
           "id": "ipados-release-14.0-18A373-iPad11,6",
           "name": "iPad 8 (WiFi)",
@@ -21194,17 +21118,6 @@
           ],
           "filename": "iPad_Educational_2020_14.0_18A373_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2020SummerFCS/fullrestores/001-46712/ED3528C6-2034-481F-90D9-58D231CE3B3C/iPad_Educational_2020_14.0_18A373_Restore.ipsw",
-          "sha1": null,
-          "signed": false
-        },
-        {
-          "id": "ipados-release-14.0-18A373-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
-          "devices": [
-            "iPad13,1"
-          ],
-          "filename": "iPad_Fall_2020_14.0_18A373_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2020SummerFCS/fullrestores/001-46801/1BBA59CA-BFCB-4936-8A98-FCC3511F8DE3/iPad_Fall_2020_14.0_18A373_Restore.ipsw",
           "sha1": null,
           "signed": false
         },
@@ -23469,14 +23382,14 @@
       "version": "12.5.8",
       "version_label": "12.5.8",
       "build": "16H88",
-      "released_at": "2026-01-26T18:21:53Z",
+      "released_at": null,
       "signed_firmware_count": 2,
       "total_firmware_count": 2,
       "data": "12.5.8/16H88.json",
       "firmwares": [
         {
           "id": "ipados-release-12.5.8-16H88-iPad4,7",
-          "name": "iPad mini 3 (WiFi)",
+          "name": "iPad4,7",
           "devices": [
             "iPad4,7",
             "iPad4,8",
@@ -23489,7 +23402,7 @@
         },
         {
           "id": "ipados-release-12.5.8-16H88-iPad4,1",
-          "name": "iPad Air (WiFi)",
+          "name": "iPad4,1",
           "devices": [
             "iPad4,1",
             "iPad4,2",
@@ -31589,7 +31502,7 @@
       "version_label": "5.1.1",
       "build": "9B206",
       "released_at": null,
-      "signed_firmware_count": 1,
+      "signed_firmware_count": 0,
       "total_firmware_count": 8,
       "data": "5.1.1/9B206.json",
       "firmwares": [
@@ -31679,7 +31592,7 @@
           "filename": "iPad1,1_5.1.1_9B206_Restore.ipsw",
           "url": "https://secure-appldnld.apple.com/iOS5.1.1/041-4292.02120427.Tkk0d/iPad1,1_5.1.1_9B206_Restore.ipsw",
           "sha1": null,
-          "signed": true
+          "signed": false
         }
       ]
     },
@@ -32360,5 +32273,5 @@
       ]
     }
   ],
-  "generated_at_tokyo": "2026-12-01T08:00:34+09:00"
+  "generated_at_tokyo": "2026-12-01T20:10:31+09:00"
 }

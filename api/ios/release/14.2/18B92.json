@@ -4,29 +4,16 @@
   "version": "14.2",
   "version_label": "14.2",
   "build": "18B92",
-  "released_at": "2020-11-05T17:58:25Z",
+  "released_at": "2020-11-05T17:58:30Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-11-30T23:00:34Z"
+      "checked_at": "2026-12-01T11:10:31Z"
     }
   ],
   "firmwares": [
-    {
-      "name": "iPhone 12 Pro",
-      "devices": [
-        "iPhone13,3"
-      ],
-      "url": "https://updates.cdn-apple.com/2020FallFCS/fullrestores/001-74488/9842544C-8771-476E-88CF-0C03CC957843/iPhone13,3_14.2_18B92_Restore.ipsw",
-      "filename": "iPhone13,3_14.2_18B92_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
-      }
-    },
     {
       "name": "iPhone 12 Pro Max",
       "devices": [
@@ -34,6 +21,32 @@
       ],
       "url": "https://updates.cdn-apple.com/2020FallFCS/fullrestores/001-74367/AF429F67-962D-4051-80C2-5B41CD655702/iPhone13,4_14.2_18B92_Restore.ipsw",
       "filename": "iPhone13,4_14.2_18B92_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-01T11:10:31Z",
+        "unsigned_since": "2026-12-01T11:10:31Z"
+      }
+    },
+    {
+      "name": "iPhone 11",
+      "devices": [
+        "iPhone12,1"
+      ],
+      "url": "https://updates.cdn-apple.com/2020FallFCS/fullrestores/001-74185/3DB75B43-0E6D-4474-9165-8F9386F50DD9/iPhone11,8,iPhone12,1_14.2_18B92_Restore.ipsw",
+      "filename": "iPhone11,8,iPhone12,1_14.2_18B92_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-01T11:10:31Z",
+        "unsigned_since": "2026-12-01T11:10:31Z"
+      }
+    },
+    {
+      "name": "iPhone 12 Pro",
+      "devices": [
+        "iPhone13,3"
+      ],
+      "url": "https://updates.cdn-apple.com/2020FallFCS/fullrestores/001-74488/9842544C-8771-476E-88CF-0C03CC957843/iPhone13,3_14.2_18B92_Restore.ipsw",
+      "filename": "iPhone13,3_14.2_18B92_Restore.ipsw",
       "signing": {
         "status": "unsigned",
         "checked_at": "2026-11-30T23:00:34Z",
@@ -86,20 +99,6 @@
       ],
       "url": "https://updates.cdn-apple.com/2020FallFCS/fullrestores/001-73466/3F6D3B16-D21E-47A2-9F5B-3134756F4F22/iPodtouch_7_14.2_18B92_Restore.ipsw",
       "filename": "iPodtouch_7_14.2_18B92_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
-      }
-    },
-    {
-      "name": "iPhone XR",
-      "devices": [
-        "iPhone11,8",
-        "iPhone12,1"
-      ],
-      "url": "https://updates.cdn-apple.com/2020FallFCS/fullrestores/001-74185/3DB75B43-0E6D-4474-9165-8F9386F50DD9/iPhone11,8,iPhone12,1_14.2_18B92_Restore.ipsw",
-      "filename": "iPhone11,8,iPhone12,1_14.2_18B92_Restore.ipsw",
       "signing": {
         "status": "unsigned",
         "checked_at": "2026-11-30T23:00:34Z",
@@ -210,5 +209,5 @@
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-11-30T23:00:34Z"
+  "last_seen_at": "2026-12-01T11:10:31Z"
 }

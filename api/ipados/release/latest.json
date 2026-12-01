@@ -4,32 +4,10 @@
   "os_key": "ipados",
   "channel": "release",
   "definition": "all currently signed release IPSWs",
-  "generated_at": "2026-11-30T23:00:34Z",
-  "release_count": 9,
-  "firmware_count": 30,
+  "generated_at": "2026-12-01T11:10:31Z",
+  "release_count": 8,
+  "firmware_count": 29,
   "releases": [
-    {
-      "id": "ipados-release-27.2.1-24B8156",
-      "version": "27.2.1",
-      "version_label": "27.2.1",
-      "build": "24B8156",
-      "released_at": "2026-11-09T18:27:07Z",
-      "data": "27.2.1/24B8156.json",
-      "firmwares": [
-        {
-          "id": "ipados-release-27.2.1-24B8156-iPad19,1",
-          "name": "iPad mini (A20 Pro, Cellular)",
-          "devices": [
-            "iPad19,1",
-            "iPad19,2"
-          ],
-          "filename": "iPad19,1,iPad19,2_27.2.1_24B8156_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallFCS/8da0c0d3-af9e-4eed-807e-c5f9edcc6a67/iPad19,1,iPad19,2_27.2.1_24B8156_Restore.ipsw",
-          "sha1": "af123fa0c79c920ee3bc2efb2d93716ee7e5c6ff",
-          "signed": true
-        }
-      ]
-    },
     {
       "id": "ipados-release-27.2.1-24B156",
       "version": "27.2.1",
@@ -40,7 +18,7 @@
       "firmwares": [
         {
           "id": "ipados-release-27.2.1-24B156-iPad12,1",
-          "name": "iPad (WiFi, 9th generation)",
+          "name": "iPad12,1",
           "devices": [
             "iPad12,1",
             "iPad12,2"
@@ -64,7 +42,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad13,10",
-          "name": "iPad Pro (11-inch, WiFi) (3rd generation)",
+          "name": "iPad13,4",
           "devices": [
             "iPad13,10",
             "iPad13,11",
@@ -82,7 +60,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad13,16",
-          "name": "iPad Air 5 (WiFi)",
+          "name": "iPad13,16",
           "devices": [
             "iPad13,16",
             "iPad13,17"
@@ -94,7 +72,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad13,18",
-          "name": "iPad (WiFi, 10th generation)",
+          "name": "iPad13,18",
           "devices": [
             "iPad13,18",
             "iPad13,19"
@@ -106,7 +84,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad14,1",
-          "name": "iPad mini 6 (WiFi)",
+          "name": "iPad14,1",
           "devices": [
             "iPad14,1",
             "iPad14,2"
@@ -118,7 +96,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad14,10",
-          "name": "iPad Air (M2, 11-inch, WiFi)",
+          "name": "iPad14,8",
           "devices": [
             "iPad14,10",
             "iPad14,11",
@@ -132,7 +110,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad14,3",
-          "name": "iPad Pro (11-inch, WiFi) (4th generation)",
+          "name": "iPad14,3",
           "devices": [
             "iPad14,3",
             "iPad14,4",
@@ -146,7 +124,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad15,3",
-          "name": "iPad Air 13-inch (M3, WiFi)",
+          "name": "iPad15,5",
           "devices": [
             "iPad15,3",
             "iPad15,4",
@@ -182,7 +160,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad16,1",
-          "name": "iPad mini (A17 Pro, WiFi)",
+          "name": "iPad16,1",
           "devices": [
             "iPad16,1",
             "iPad16,2"
@@ -194,7 +172,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad16,10",
-          "name": "iPad Air 13-inch (M4, WiFi)",
+          "name": "iPad16,10",
           "devices": [
             "iPad16,10",
             "iPad16,11",
@@ -208,7 +186,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad16,3",
-          "name": "iPad Pro (M4, 11-inch, WiFi)",
+          "name": "iPad16,3",
           "devices": [
             "iPad16,3",
             "iPad16,4",
@@ -222,7 +200,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad17,1",
-          "name": "iPad Pro 11-inch (M5, Cellular)",
+          "name": "iPad17,2",
           "devices": [
             "iPad17,1",
             "iPad17,2",
@@ -236,7 +214,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad8,10",
-          "name": "iPad Pro 4 (11-inch, WiFi)",
+          "name": "iPad8,9",
           "devices": [
             "iPad8,10",
             "iPad8,11",
@@ -251,6 +229,28 @@
       ]
     },
     {
+      "id": "ipados-release-27.2.1-24B8156",
+      "version": "27.2.1",
+      "version_label": "27.2.1",
+      "build": "24B8156",
+      "released_at": null,
+      "data": "27.2.1/24B8156.json",
+      "firmwares": [
+        {
+          "id": "ipados-release-27.2.1-24B8156-iPad19,1",
+          "name": "iPad19,2",
+          "devices": [
+            "iPad19,1",
+            "iPad19,2"
+          ],
+          "filename": "iPad19,1,iPad19,2_27.2.1_24B8156_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallFCS/8da0c0d3-af9e-4eed-807e-c5f9edcc6a67/iPad19,1,iPad19,2_27.2.1_24B8156_Restore.ipsw",
+          "sha1": "af123fa0c79c920ee3bc2efb2d93716ee7e5c6ff",
+          "signed": true
+        }
+      ]
+    },
+    {
       "id": "ipados-release-26.7.3-23H131",
       "version": "26.7.3",
       "version_label": "26.7.3",
@@ -260,7 +260,7 @@
       "firmwares": [
         {
           "id": "ipados-release-26.7.3-23H131-iPad11,1",
-          "name": "iPad mini 5 (WiFi)",
+          "name": "iPad11,1",
           "devices": [
             "iPad11,1",
             "iPad11,2",
@@ -274,7 +274,7 @@
         },
         {
           "id": "ipados-release-26.7.3-23H131-iPad11,6",
-          "name": "iPad 8 (WiFi)",
+          "name": "iPad11,6",
           "devices": [
             "iPad11,6",
             "iPad11,7"
@@ -286,7 +286,7 @@
         },
         {
           "id": "ipados-release-26.7.3-23H131-iPad8,1",
-          "name": "iPad Pro 3 (11-inch, WiFi)",
+          "name": "iPad8,1",
           "devices": [
             "iPad8,1",
             "iPad8,2",
@@ -314,7 +314,7 @@
       "firmwares": [
         {
           "id": "ipados-release-18.7.12-22H390-iPad7,11",
-          "name": "iPad 7 (WiFi)",
+          "name": "iPad7,11",
           "devices": [
             "iPad7,11",
             "iPad7,12"
@@ -336,7 +336,7 @@
       "firmwares": [
         {
           "id": "ipados-release-17.7.11-21H461-iPad7,1",
-          "name": "iPad Pro 2 (12.9-inch, WiFi)",
+          "name": "iPad7,1",
           "devices": [
             "iPad7,1",
             "iPad7,2",
@@ -350,7 +350,7 @@
         },
         {
           "id": "ipados-release-17.7.11-21H461-iPad7,5",
-          "name": "iPad 6 (WiFi)",
+          "name": "iPad7,5",
           "devices": [
             "iPad7,5",
             "iPad7,6"
@@ -372,7 +372,7 @@
       "firmwares": [
         {
           "id": "ipados-release-16.7.16-20H392-iPad6,11",
-          "name": "iPad 5 (WiFi)",
+          "name": "iPad6,11",
           "devices": [
             "iPad6,11",
             "iPad6,12"
@@ -384,7 +384,7 @@
         },
         {
           "id": "ipados-release-16.7.16-20H392-iPad6,3",
-          "name": "iPad Pro 9.7-inch (WiFi)",
+          "name": "iPad6,3",
           "devices": [
             "iPad6,3",
             "iPad6,4"
@@ -396,7 +396,7 @@
         },
         {
           "id": "ipados-release-16.7.16-20H392-iPad6,7",
-          "name": "iPad Pro 12.9-inch (WiFi)",
+          "name": "iPad6,7",
           "devices": [
             "iPad6,7",
             "iPad6,8"
@@ -418,7 +418,7 @@
       "firmwares": [
         {
           "id": "ipados-release-15.8.8-19H422-iPad5,1",
-          "name": "iPad mini 4 (WiFi)",
+          "name": "iPad5,1",
           "devices": [
             "iPad5,1",
             "iPad5,2",
@@ -437,12 +437,12 @@
       "version": "12.5.8",
       "version_label": "12.5.8",
       "build": "16H88",
-      "released_at": "2026-01-26T18:21:53Z",
+      "released_at": null,
       "data": "12.5.8/16H88.json",
       "firmwares": [
         {
           "id": "ipados-release-12.5.8-16H88-iPad4,1",
-          "name": "iPad Air (WiFi)",
+          "name": "iPad4,1",
           "devices": [
             "iPad4,1",
             "iPad4,2",
@@ -458,7 +458,7 @@
         },
         {
           "id": "ipados-release-12.5.8-16H88-iPad4,7",
-          "name": "iPad mini 3 (WiFi)",
+          "name": "iPad4,7",
           "devices": [
             "iPad4,7",
             "iPad4,8",
@@ -470,28 +470,7 @@
           "signed": true
         }
       ]
-    },
-    {
-      "id": "ipados-release-5.1.1-9B206",
-      "version": "5.1.1",
-      "version_label": "5.1.1",
-      "build": "9B206",
-      "released_at": null,
-      "data": "5.1.1/9B206.json",
-      "firmwares": [
-        {
-          "id": "ipados-release-5.1.1-9B206-iPad1,1",
-          "name": "iPad 1",
-          "devices": [
-            "iPad1,1"
-          ],
-          "filename": "iPad1,1_5.1.1_9B206_Restore.ipsw",
-          "url": "https://secure-appldnld.apple.com/iOS5.1.1/041-4292.02120427.Tkk0d/iPad1,1_5.1.1_9B206_Restore.ipsw",
-          "sha1": null,
-          "signed": true
-        }
-      ]
     }
   ],
-  "generated_at_tokyo": "2026-12-01T08:00:34+09:00"
+  "generated_at_tokyo": "2026-12-01T20:10:31+09:00"
 }

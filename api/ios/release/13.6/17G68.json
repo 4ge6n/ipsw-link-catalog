@@ -4,16 +4,29 @@
   "version": "13.6",
   "version_label": "13.6",
   "build": "17G68",
-  "released_at": "2020-07-15T17:05:21Z",
+  "released_at": "2020-07-15T17:05:22Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-11-30T23:00:34Z"
+      "checked_at": "2026-12-01T11:10:31Z"
     }
   ],
   "firmwares": [
+    {
+      "name": "iPhone 11",
+      "devices": [
+        "iPhone12,1"
+      ],
+      "url": "https://updates.cdn-apple.com/2020SummerSeed/fullrestores/061-92863/1B829763-0F78-48B5-9F06-8F18713D4046/iPhone11,8,iPhone12,1_13.6_17G68_Restore.ipsw",
+      "filename": "iPhone11,8,iPhone12,1_13.6_17G68_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-01T11:10:31Z",
+        "unsigned_since": "2026-12-01T11:10:31Z"
+      }
+    },
     {
       "name": "iPhone SE (2nd generation)",
       "devices": [
@@ -34,20 +47,6 @@
       ],
       "url": "https://updates.cdn-apple.com/2020SummerSeed/fullrestores/061-92883/79D66197-2FF8-4670-8A95-B32593AEB74B/iPodtouch_7_13.6_17G68_Restore.ipsw",
       "filename": "iPodtouch_7_13.6_17G68_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
-      }
-    },
-    {
-      "name": "iPhone XR",
-      "devices": [
-        "iPhone11,8",
-        "iPhone12,1"
-      ],
-      "url": "https://updates.cdn-apple.com/2020SummerSeed/fullrestores/061-92863/1B829763-0F78-48B5-9F06-8F18713D4046/iPhone11,8,iPhone12,1_13.6_17G68_Restore.ipsw",
-      "filename": "iPhone11,8,iPhone12,1_13.6_17G68_Restore.ipsw",
       "signing": {
         "status": "unsigned",
         "checked_at": "2026-11-30T23:00:34Z",
@@ -158,5 +157,5 @@
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-11-30T23:00:34Z"
+  "last_seen_at": "2026-12-01T11:10:31Z"
 }

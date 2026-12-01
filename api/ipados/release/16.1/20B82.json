@@ -4,16 +4,29 @@
   "version": "16.1",
   "version_label": "16.1",
   "build": "20B82",
-  "released_at": "2022-10-24T18:25:32Z",
+  "released_at": "2022-10-24T18:25:33Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-11-30T23:00:34Z"
+      "checked_at": "2026-12-01T11:10:31Z"
     }
   ],
   "firmwares": [
+    {
+      "name": "iPad Air 4 (WiFi)",
+      "devices": [
+        "iPad13,1"
+      ],
+      "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/012-93022/880B5B84-0007-4058-973A-7BCD4C4DD222/iPad_Fall_2020_16.1_20B82_Restore.ipsw",
+      "filename": "iPad_Fall_2020_16.1_20B82_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-01T11:10:31Z",
+        "unsigned_since": "2026-12-01T11:10:31Z"
+      }
+    },
     {
       "name": "iPad Pro (11-inch, WiFi) (4th generation)",
       "devices": [
@@ -114,20 +127,6 @@
       ],
       "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/012-92839/8E9B25D7-C036-4CC0-834C-107864A671BF/iPad_10.2_2020_16.1_20B82_Restore.ipsw",
       "filename": "iPad_10.2_2020_16.1_20B82_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
-      }
-    },
-    {
-      "name": "iPad Air 4 (WiFi)",
-      "devices": [
-        "iPad13,1",
-        "iPad13,2"
-      ],
-      "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/012-93022/880B5B84-0007-4058-973A-7BCD4C4DD222/iPad_Fall_2020_16.1_20B82_Restore.ipsw",
-      "filename": "iPad_Fall_2020_16.1_20B82_Restore.ipsw",
       "signing": {
         "status": "unsigned",
         "checked_at": "2026-11-30T23:00:34Z",
@@ -250,5 +249,5 @@
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-11-30T23:00:34Z"
+  "last_seen_at": "2026-12-01T11:10:31Z"
 }

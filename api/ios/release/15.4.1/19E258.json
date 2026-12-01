@@ -4,29 +4,16 @@
   "version": "15.4.1",
   "version_label": "15.4.1",
   "build": "19E258",
-  "released_at": "2022-03-31T16:45:39Z",
+  "released_at": "2022-03-31T16:45:48Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-11-30T23:00:34Z"
+      "checked_at": "2026-12-01T11:10:31Z"
     }
   ],
   "firmwares": [
-    {
-      "name": "iPhone SE (3rd generation)",
-      "devices": [
-        "iPhone14,6"
-      ],
-      "url": "https://updates.cdn-apple.com/2022FCSWinter/fullrestores/002-80386/FF21DDF1-C474-4716-AA66-44626B1EB4B9/iPhone14,6_15.4.1_19E258_Restore.ipsw",
-      "filename": "iPhone14,6_15.4.1_19E258_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
-      }
-    },
     {
       "name": "iPhone 13",
       "devices": [
@@ -36,8 +23,8 @@
       "filename": "iPhone14,5_15.4.1_19E258_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:10:31Z",
+        "unsigned_since": "2026-12-01T11:10:31Z"
       }
     },
     {
@@ -49,8 +36,8 @@
       "filename": "iPhone14,4_15.4.1_19E258_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:10:31Z",
+        "unsigned_since": "2026-12-01T11:10:31Z"
       }
     },
     {
@@ -62,8 +49,8 @@
       "filename": "iPhone14,3_15.4.1_19E258_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:10:31Z",
+        "unsigned_since": "2026-12-01T11:10:31Z"
       }
     },
     {
@@ -75,8 +62,8 @@
       "filename": "iPhone14,2_15.4.1_19E258_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
+        "checked_at": "2026-12-01T11:10:31Z",
+        "unsigned_since": "2026-12-01T11:10:31Z"
       }
     },
     {
@@ -86,6 +73,32 @@
       ],
       "url": "https://updates.cdn-apple.com/2022FCSWinter/fullrestores/002-81423/A9EF2D8F-307D-4AB3-9EBE-3BFA388D9A5E/iPhone13,4_15.4.1_19E258_Restore.ipsw",
       "filename": "iPhone13,4_15.4.1_19E258_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-01T11:10:31Z",
+        "unsigned_since": "2026-12-01T11:10:31Z"
+      }
+    },
+    {
+      "name": "iPhone 11",
+      "devices": [
+        "iPhone12,1"
+      ],
+      "url": "https://updates.cdn-apple.com/2022FCSWinter/fullrestores/002-80915/E0527FE7-4C2B-4852-A1AD-004FED281215/iPhone11,8,iPhone12,1_15.4.1_19E258_Restore.ipsw",
+      "filename": "iPhone11,8,iPhone12,1_15.4.1_19E258_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-01T11:10:31Z",
+        "unsigned_since": "2026-12-01T11:10:31Z"
+      }
+    },
+    {
+      "name": "iPhone SE (3rd generation)",
+      "devices": [
+        "iPhone14,6"
+      ],
+      "url": "https://updates.cdn-apple.com/2022FCSWinter/fullrestores/002-80386/FF21DDF1-C474-4716-AA66-44626B1EB4B9/iPhone14,6_15.4.1_19E258_Restore.ipsw",
+      "filename": "iPhone14,6_15.4.1_19E258_Restore.ipsw",
       "signing": {
         "status": "unsigned",
         "checked_at": "2026-11-30T23:00:34Z",
@@ -139,20 +152,6 @@
       ],
       "url": "https://updates.cdn-apple.com/2022FCSWinter/fullrestores/002-80441/D5CD76BD-0117-437A-AFBC-4D2895807C04/iPodtouch_7_15.4.1_19E258_Restore.ipsw",
       "filename": "iPodtouch_7_15.4.1_19E258_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
-      }
-    },
-    {
-      "name": "iPhone XR",
-      "devices": [
-        "iPhone11,8",
-        "iPhone12,1"
-      ],
-      "url": "https://updates.cdn-apple.com/2022FCSWinter/fullrestores/002-80915/E0527FE7-4C2B-4852-A1AD-004FED281215/iPhone11,8,iPhone12,1_15.4.1_19E258_Restore.ipsw",
-      "filename": "iPhone11,8,iPhone12,1_15.4.1_19E258_Restore.ipsw",
       "signing": {
         "status": "unsigned",
         "checked_at": "2026-11-30T23:00:34Z",
@@ -263,5 +262,5 @@
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-11-30T23:00:34Z"
+  "last_seen_at": "2026-12-01T11:10:31Z"
 }

@@ -4,16 +4,29 @@
   "version": "15.0.2",
   "version_label": "15.0.2",
   "build": "19A404",
-  "released_at": "2021-10-11T16:43:03Z",
+  "released_at": "2021-10-11T16:43:05Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-11-30T23:00:34Z"
+      "checked_at": "2026-12-01T11:10:31Z"
     }
   ],
   "firmwares": [
+    {
+      "name": "iPad Air 4 (WiFi)",
+      "devices": [
+        "iPad13,1"
+      ],
+      "url": "https://updates.cdn-apple.com/2021FCSFall/fullrestores/002-14054/192A19AB-F542-4C4A-98D3-6FE1861B8A28/iPad_Fall_2020_15.0.2_19A404_Restore.ipsw",
+      "filename": "iPad_Fall_2020_15.0.2_19A404_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-01T11:10:31Z",
+        "unsigned_since": "2026-12-01T11:10:31Z"
+      }
+    },
     {
       "name": "iPad mini 6 (WiFi)",
       "devices": [
@@ -70,20 +83,6 @@
       ],
       "url": "https://updates.cdn-apple.com/2021FCSFall/fullrestores/002-14131/0E05725D-1CDA-4F2E-95FF-1D0697062963/iPad_10.2_2020_15.0.2_19A404_Restore.ipsw",
       "filename": "iPad_10.2_2020_15.0.2_19A404_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
-      }
-    },
-    {
-      "name": "iPad Air 4 (WiFi)",
-      "devices": [
-        "iPad13,1",
-        "iPad13,2"
-      ],
-      "url": "https://updates.cdn-apple.com/2021FCSFall/fullrestores/002-14054/192A19AB-F542-4C4A-98D3-6FE1861B8A28/iPad_Fall_2020_15.0.2_19A404_Restore.ipsw",
-      "filename": "iPad_Fall_2020_15.0.2_19A404_Restore.ipsw",
       "signing": {
         "status": "unsigned",
         "checked_at": "2026-11-30T23:00:34Z",
@@ -222,5 +221,5 @@
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-11-30T23:00:34Z"
+  "last_seen_at": "2026-12-01T11:10:31Z"
 }

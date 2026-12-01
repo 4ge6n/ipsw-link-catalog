@@ -4,16 +4,29 @@
   "version": "15.7",
   "version_label": "15.7",
   "build": "19H12",
-  "released_at": "2022-09-12T17:38:24Z",
+  "released_at": "2022-09-12T17:38:23Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-11-30T23:00:34Z"
+      "checked_at": "2026-12-01T11:10:31Z"
     }
   ],
   "firmwares": [
+    {
+      "name": "iPad Air 4 (WiFi)",
+      "devices": [
+        "iPad13,1"
+      ],
+      "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/012-38899/2630B75A-D083-4518-AC41-6ADA2C7FD42A/iPad_Fall_2020_15.7_19H12_Restore.ipsw",
+      "filename": "iPad_Fall_2020_15.7_19H12_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-01T11:10:31Z",
+        "unsigned_since": "2026-12-01T11:10:31Z"
+      }
+    },
     {
       "name": "iPad Air 5 (Cellular)",
       "devices": [
@@ -84,20 +97,6 @@
       ],
       "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/012-39017/9AB64EB2-F037-4AB0-9C91-76071F0B8712/iPad_10.2_2020_15.7_19H12_Restore.ipsw",
       "filename": "iPad_10.2_2020_15.7_19H12_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
-      }
-    },
-    {
-      "name": "iPad Air 4 (WiFi)",
-      "devices": [
-        "iPad13,1",
-        "iPad13,2"
-      ],
-      "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/012-38899/2630B75A-D083-4518-AC41-6ADA2C7FD42A/iPad_Fall_2020_15.7_19H12_Restore.ipsw",
-      "filename": "iPad_Fall_2020_15.7_19H12_Restore.ipsw",
       "signing": {
         "status": "unsigned",
         "checked_at": "2026-11-30T23:00:34Z",
@@ -236,5 +235,5 @@
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-11-30T23:00:34Z"
+  "last_seen_at": "2026-12-01T11:10:31Z"
 }

@@ -4,16 +4,29 @@
   "version": "18.0",
   "version_label": "18.0",
   "build": "22A3354",
-  "released_at": "2024-09-16T17:18:00Z",
+  "released_at": "2024-09-16T17:18:50Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-11-30T23:00:34Z"
+      "checked_at": "2026-12-01T11:10:31Z"
     }
   ],
   "firmwares": [
+    {
+      "name": "iPad Air 4 (WiFi)",
+      "devices": [
+        "iPad13,1"
+      ],
+      "url": "https://updates.cdn-apple.com/2024FallFCS/fullrestores/062-77842/895905A1-B56F-4FE9-BBF9-DD1FD919A245/iPad_Fall_2020_18.0_22A3354_Restore.ipsw",
+      "filename": "iPad_Fall_2020_18.0_22A3354_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-01T11:10:31Z",
+        "unsigned_since": "2026-12-01T11:10:31Z"
+      }
+    },
     {
       "name": "iPad Air (M2, 13-inch, WiFi)",
       "devices": [
@@ -153,20 +166,6 @@
       }
     },
     {
-      "name": "iPad Air 4 (WiFi)",
-      "devices": [
-        "iPad13,1",
-        "iPad13,2"
-      ],
-      "url": "https://updates.cdn-apple.com/2024FallFCS/fullrestores/062-77842/895905A1-B56F-4FE9-BBF9-DD1FD919A245/iPad_Fall_2020_18.0_22A3354_Restore.ipsw",
-      "filename": "iPad_Fall_2020_18.0_22A3354_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
-      }
-    },
-    {
       "name": "iPad 7 (Cellular)",
       "devices": [
         "iPad7,11",
@@ -222,5 +221,5 @@
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-11-30T23:00:34Z"
+  "last_seen_at": "2026-12-01T11:10:31Z"
 }

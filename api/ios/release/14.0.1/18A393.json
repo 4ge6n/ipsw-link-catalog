@@ -4,16 +4,29 @@
   "version": "14.0.1",
   "version_label": "14.0.1",
   "build": "18A393",
-  "released_at": "2020-09-24T17:51:34Z",
+  "released_at": "2020-09-24T17:51:33Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-11-30T23:00:34Z"
+      "checked_at": "2026-12-01T11:10:31Z"
     }
   ],
   "firmwares": [
+    {
+      "name": "iPhone 11",
+      "devices": [
+        "iPhone12,1"
+      ],
+      "url": "https://updates.cdn-apple.com/2020SummerFCS/fullrestores/001-50350/47AFD236-5738-494D-8988-83FC333DD0B0/iPhone11,8,iPhone12,1_14.0.1_18A393_Restore.ipsw",
+      "filename": "iPhone11,8,iPhone12,1_14.0.1_18A393_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-01T11:10:31Z",
+        "unsigned_since": "2026-12-01T11:10:31Z"
+      }
+    },
     {
       "name": "iPhone SE (2nd generation)",
       "devices": [
@@ -34,20 +47,6 @@
       ],
       "url": "https://updates.cdn-apple.com/2020SummerFCS/fullrestores/001-50356/E12BC1F2-AE4D-44EC-A091-2ED6A807F5B1/iPodtouch_7_14.0.1_18A393_Restore.ipsw",
       "filename": "iPodtouch_7_14.0.1_18A393_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-11-30T23:00:34Z",
-        "unsigned_since": "2026-11-30T23:00:34Z"
-      }
-    },
-    {
-      "name": "iPhone XR",
-      "devices": [
-        "iPhone11,8",
-        "iPhone12,1"
-      ],
-      "url": "https://updates.cdn-apple.com/2020SummerFCS/fullrestores/001-50350/47AFD236-5738-494D-8988-83FC333DD0B0/iPhone11,8,iPhone12,1_14.0.1_18A393_Restore.ipsw",
-      "filename": "iPhone11,8,iPhone12,1_14.0.1_18A393_Restore.ipsw",
       "signing": {
         "status": "unsigned",
         "checked_at": "2026-11-30T23:00:34Z",
@@ -158,5 +157,5 @@
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-11-30T23:00:34Z"
+  "last_seen_at": "2026-12-01T11:10:31Z"
 }
