@@ -10,7 +10,7 @@
   "sources": [
     {
       "name": "ipswbeta.dev",
-      "checked_at": "2026-12-02T19:05:14Z"
+      "checked_at": "2026-12-02T19:10:36Z"
     }
   ],
   "firmwares": [
@@ -127,6 +127,19 @@
       ],
       "url": "https://updates.cdn-apple.com/2026FallFCS/169920ae-b3e9-4a9b-aeba-6612689c561d/iPhone17,3_27.2_24B115_Restore.ipsw",
       "filename": "iPhone17,3_27.2_24B115_Restore.ipsw",
+      "signing": {
+        "status": "unknown",
+        "checked_at": "2026-10-19T20:28:12Z",
+        "unsigned_since": null
+      }
+    },
+    {
+      "name": "iPhone 16 Pro Max",
+      "devices": [
+        "iPhone17,2"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/bb50835d-2c30-4f97-a8fd-965cfee3296f/iPhone17,2_27.2_24B115_Restore.ipsw",
+      "filename": "iPhone17,2_27.2_24B115_Restore.ipsw",
       "signing": {
         "status": "unknown",
         "checked_at": "2026-10-19T20:28:12Z",
@@ -394,21 +407,8 @@
         "checked_at": "2026-10-19T20:28:12Z",
         "unsigned_since": null
       }
-    },
-    {
-      "name": "iPhone 16 Pro Max",
-      "devices": [
-        "iPhone17,2"
-      ],
-      "url": "https://updates.cdn-apple.com/2026FallFCS/bb50835d-2c30-4f97-a8fd-965cfee3296f/iPhone17,2_27.2_24B115_Restore.ipsw",
-      "filename": "iPhone17,2_27.2_24B115_Restore.ipsw",
-      "signing": {
-        "status": "unknown",
-        "checked_at": "2026-10-19T20:28:12Z",
-        "unsigned_since": null
-      }
     }
   ],
   "first_seen_at": "2026-10-19T20:28:12Z",
-  "last_seen_at": "2026-12-02T19:05:14Z"
+  "last_seen_at": "2026-12-02T19:10:36Z"
 }
