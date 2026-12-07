@@ -5,8 +5,8 @@ Stable JSON indexes of Apple restore-image URLs. IPSW files are never stored in 
 <!-- AUTO-GENERATED:START -->
 ## Catalog status
 
-Last successful update (UTC): `2026-12-07T18:30:36Z`
-Last successful update (Asia/Tokyo): `2026-12-08T03:30:36+09:00`
+Last successful update (UTC): `2026-12-07T21:00:36Z`
+Last successful update (Asia/Tokyo): `2026-12-08T06:00:36+09:00`
 
 ### Endpoints
 
