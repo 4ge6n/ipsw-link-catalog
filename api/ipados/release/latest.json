@@ -4,38 +4,16 @@
   "os_key": "ipados",
   "channel": "release",
   "definition": "all currently signed release IPSWs",
-  "generated_at": "2026-12-08T00:01:11Z",
+  "generated_at": "2026-12-08T22:00:36Z",
   "release_count": 9,
   "firmware_count": 30,
   "releases": [
-    {
-      "id": "ipados-release-27.2.1-24B8156",
-      "version": "27.2.1",
-      "version_label": "27.2.1",
-      "build": "24B8156",
-      "released_at": "2026-11-09T18:27:07Z",
-      "data": "27.2.1/24B8156.json",
-      "firmwares": [
-        {
-          "id": "ipados-release-27.2.1-24B8156-iPad19,1",
-          "name": "iPad mini (A20 Pro, Cellular)",
-          "devices": [
-            "iPad19,1",
-            "iPad19,2"
-          ],
-          "filename": "iPad19,1,iPad19,2_27.2.1_24B8156_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallFCS/8da0c0d3-af9e-4eed-807e-c5f9edcc6a67/iPad19,1,iPad19,2_27.2.1_24B8156_Restore.ipsw",
-          "sha1": "af123fa0c79c920ee3bc2efb2d93716ee7e5c6ff",
-          "signed": true
-        }
-      ]
-    },
     {
       "id": "ipados-release-27.2.1-24B156",
       "version": "27.2.1",
       "version_label": "27.2.1",
       "build": "24B156",
-      "released_at": "2026-11-09T18:00:00Z",
+      "released_at": "2026-11-09T18:27:47Z",
       "data": "27.2.1/24B156.json",
       "firmwares": [
         {
@@ -251,11 +229,33 @@
       ]
     },
     {
+      "id": "ipados-release-27.2.1-24B8156",
+      "version": "27.2.1",
+      "version_label": "27.2.1",
+      "build": "24B8156",
+      "released_at": "2026-11-09T18:27:07Z",
+      "data": "27.2.1/24B8156.json",
+      "firmwares": [
+        {
+          "id": "ipados-release-27.2.1-24B8156-iPad19,1",
+          "name": "iPad mini (A20 Pro, Cellular)",
+          "devices": [
+            "iPad19,1",
+            "iPad19,2"
+          ],
+          "filename": "iPad19,1,iPad19,2_27.2.1_24B8156_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallFCS/8da0c0d3-af9e-4eed-807e-c5f9edcc6a67/iPad19,1,iPad19,2_27.2.1_24B8156_Restore.ipsw",
+          "sha1": "af123fa0c79c920ee3bc2efb2d93716ee7e5c6ff",
+          "signed": true
+        }
+      ]
+    },
+    {
       "id": "ipados-release-26.7.3-23H131",
       "version": "26.7.3",
       "version_label": "26.7.3",
       "build": "23H131",
-      "released_at": "2026-11-09T18:00:00Z",
+      "released_at": "2026-11-09T18:28:01Z",
       "data": "26.7.3/23H131.json",
       "firmwares": [
         {
@@ -309,7 +309,7 @@
       "version": "18.7.12",
       "version_label": "18.7.12",
       "build": "22H390",
-      "released_at": "2026-11-09T18:00:00Z",
+      "released_at": "2026-11-09T18:27:56Z",
       "data": "18.7.12/22H390.json",
       "firmwares": [
         {
@@ -331,7 +331,7 @@
       "version": "17.7.11",
       "version_label": "17.7.11",
       "build": "21H461",
-      "released_at": "2026-05-11T17:00:00Z",
+      "released_at": "2026-05-11T17:47:39Z",
       "data": "17.7.11/21H461.json",
       "firmwares": [
         {
@@ -367,7 +367,7 @@
       "version": "16.7.16",
       "version_label": "16.7.16",
       "build": "20H392",
-      "released_at": "2026-05-11T17:00:00Z",
+      "released_at": "2026-05-11T17:47:23Z",
       "data": "16.7.16/20H392.json",
       "firmwares": [
         {
@@ -413,7 +413,7 @@
       "version": "15.8.8",
       "version_label": "15.8.8",
       "build": "19H422",
-      "released_at": "2026-05-11T17:00:00Z",
+      "released_at": "2026-05-11T17:47:35Z",
       "data": "15.8.8/19H422.json",
       "firmwares": [
         {
@@ -493,5 +493,5 @@
       ]
     }
   ],
-  "generated_at_tokyo": "2026-12-08T09:01:11+09:00"
+  "generated_at_tokyo": "2026-12-09T07:00:36+09:00"
 }
