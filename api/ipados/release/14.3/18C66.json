@@ -4,16 +4,29 @@
   "version": "14.3",
   "version_label": "14.3",
   "build": "18C66",
-  "released_at": "2020-12-14T17:59:51Z",
+  "released_at": "2020-12-14T17:59:55Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-08T23:10:41Z"
+      "checked_at": "2026-12-09T19:35:36Z"
     }
   ],
   "firmwares": [
+    {
+      "name": "iPad Air 4 (Cellular)",
+      "devices": [
+        "iPad13,2"
+      ],
+      "url": "https://updates.cdn-apple.com/2020WinterFCS/fullrestores/001-87984/F3509785-C339-4987-972D-6B885E7269E4/iPad_Fall_2020_14.3_18C66_Restore.ipsw",
+      "filename": "iPad_Fall_2020_14.3_18C66_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
+      }
+    },
     {
       "name": "iPad 8 (WiFi)",
       "devices": [
@@ -24,22 +37,8 @@
       "filename": "iPad_Educational_2020_14.3_18C66_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
-      }
-    },
-    {
-      "name": "iPad Air 4 (WiFi)",
-      "devices": [
-        "iPad13,1",
-        "iPad13,2"
-      ],
-      "url": "https://updates.cdn-apple.com/2020WinterFCS/fullrestores/001-87984/F3509785-C339-4987-972D-6B885E7269E4/iPad_Fall_2020_14.3_18C66_Restore.ipsw",
-      "filename": "iPad_Fall_2020_14.3_18C66_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
@@ -52,8 +51,8 @@
       "filename": "iPad_Educational_14.3_18C66_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
@@ -61,30 +60,26 @@
       "devices": [
         "iPad11,1",
         "iPad11,2",
-        "iPad11,3",
         "iPad11,4"
       ],
       "url": "https://updates.cdn-apple.com/2020WinterFCS/fullrestores/001-87333/AE787F27-4B5F-4221-895D-F60093CE97A6/iPad_Spring_2019_14.3_18C66_Restore.ipsw",
       "filename": "iPad_Spring_2019_14.3_18C66_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
       "name": "iPad Pro 3 (12.9-inch, WiFi, 1TB Model)",
       "devices": [
         "iPad8,1",
-        "iPad8,10",
         "iPad8,11",
         "iPad8,12",
         "iPad8,2",
-        "iPad8,3",
         "iPad8,4",
         "iPad8,5",
         "iPad8,6",
-        "iPad8,7",
         "iPad8,8",
         "iPad8,9"
       ],
@@ -92,8 +87,8 @@
       "filename": "iPad_Pro_A12X_A12Z_14.3_18C66_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
@@ -108,8 +103,8 @@
       "filename": "iPad_Pro_HFR_14.3_18C66_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
@@ -124,22 +119,21 @@
       "filename": "iPad_64bit_TouchID_ASTC_14.3_18C66_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
-      "name": "iPad Pro 9.7-inch (Cellular)",
+      "name": "iPad Pro 9.7-inch (WiFi)",
       "devices": [
-        "iPad6,3",
-        "iPad6,4"
+        "iPad6,3"
       ],
       "url": "https://updates.cdn-apple.com/2020WinterFCS/fullrestores/001-87505/2088F916-8BFF-4BB2-8E9F-73B1262CFADF/iPadPro_9.7_14.3_18C66_Restore.ipsw",
       "filename": "iPadPro_9.7_14.3_18C66_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
@@ -152,15 +146,14 @@
       "filename": "iPadPro_12.9_14.3_18C66_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
       "name": "iPad Air 2 (WiFi)",
       "devices": [
         "iPad5,1",
-        "iPad5,2",
         "iPad5,3",
         "iPad5,4"
       ],
@@ -168,11 +161,11 @@
       "filename": "iPad_64bit_TouchID_14.3_18C66_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-08T23:10:41Z"
+  "last_seen_at": "2026-12-09T19:35:36Z"
 }

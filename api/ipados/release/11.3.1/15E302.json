@@ -4,28 +4,27 @@
   "version": "11.3.1",
   "version_label": "11.3.1",
   "build": "15E302",
-  "released_at": "2018-04-24T17:15:35Z",
+  "released_at": "2018-04-24T17:13:36Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-08T23:10:41Z"
+      "checked_at": "2026-12-09T19:35:36Z"
     }
   ],
   "firmwares": [
     {
-      "name": "iPad Pro 9.7-inch (Cellular)",
+      "name": "iPad Pro 9.7-inch (WiFi)",
       "devices": [
-        "iPad6,3",
-        "iPad6,4"
+        "iPad6,3"
       ],
       "url": "https://updates.cdn-apple.com/2018/ios/091-78186-20180419-8888E926-4023-11E8-B1F4-4AA7FBE594B0/iPadPro_9.7_11.3.1_15E302_Restore.ipsw",
       "filename": "iPadPro_9.7_11.3.1_15E302_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
@@ -38,18 +37,16 @@
       "filename": "iPadPro_12.9_11.3.1_15E302_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
       "name": "iPad mini 3 (WiFi)",
       "devices": [
         "iPad4,7",
-        "iPad4,8",
         "iPad4,9",
         "iPad5,1",
-        "iPad5,2",
         "iPad5,3",
         "iPad5,4"
       ],
@@ -57,8 +54,8 @@
       "filename": "iPad_64bit_TouchID_11.3.1_15E302_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
@@ -75,11 +72,11 @@
       "filename": "iPad_64bit_11.3.1_15E302_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-08T23:10:41Z"
+  "last_seen_at": "2026-12-09T19:35:36Z"
 }

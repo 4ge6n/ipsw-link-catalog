@@ -4,9 +4,9 @@
   "os_key": "ipados",
   "channel": "release",
   "definition": "all currently signed release IPSWs",
-  "generated_at": "2026-12-08T23:10:41Z",
-  "release_count": 9,
-  "firmware_count": 30,
+  "generated_at": "2026-12-09T19:35:36Z",
+  "release_count": 8,
+  "firmware_count": 29,
   "releases": [
     {
       "id": "ipados-release-27.2.1-24B8156",
@@ -52,7 +52,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad13,1",
-          "name": "iPad Air 4 (WiFi)",
+          "name": "iPad13,1",
           "devices": [
             "iPad13,1",
             "iPad13,2"
@@ -64,7 +64,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad13,10",
-          "name": "iPad Pro (11-inch, WiFi) (3rd generation)",
+          "name": "iPad13,4",
           "devices": [
             "iPad13,10",
             "iPad13,11",
@@ -82,7 +82,7 @@
         },
         {
           "id": "ipados-release-27.2.1-24B156-iPad13,16",
-          "name": "iPad Air 5 (WiFi)",
+          "name": "iPad13,16",
           "devices": [
             "iPad13,16",
             "iPad13,17"
@@ -470,28 +470,7 @@
           "signed": true
         }
       ]
-    },
-    {
-      "id": "ipados-release-5.1.1-9B206",
-      "version": "5.1.1",
-      "version_label": "5.1.1",
-      "build": "9B206",
-      "released_at": null,
-      "data": "5.1.1/9B206.json",
-      "firmwares": [
-        {
-          "id": "ipados-release-5.1.1-9B206-iPad1,1",
-          "name": "iPad 1",
-          "devices": [
-            "iPad1,1"
-          ],
-          "filename": "iPad1,1_5.1.1_9B206_Restore.ipsw",
-          "url": "https://secure-appldnld.apple.com/iOS5.1.1/041-4292.02120427.Tkk0d/iPad1,1_5.1.1_9B206_Restore.ipsw",
-          "sha1": null,
-          "signed": true
-        }
-      ]
     }
   ],
-  "generated_at_tokyo": "2026-12-09T08:10:41+09:00"
+  "generated_at_tokyo": "2026-12-10T04:35:36+09:00"
 }

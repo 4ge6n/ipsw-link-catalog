@@ -4,16 +4,16 @@
   "os_key": "tvos",
   "channel": "release",
   "definition": "all currently signed release IPSWs",
-  "generated_at": "2026-12-08T23:10:41Z",
-  "release_count": 2,
-  "firmware_count": 3,
+  "generated_at": "2026-12-09T19:35:36Z",
+  "release_count": 1,
+  "firmware_count": 1,
   "releases": [
     {
       "id": "tvos-release-26.6.1-23L781",
       "version": "26.6.1",
       "version_label": "26.6.1",
       "build": "23L781",
-      "released_at": "2026-10-26T18:33:14Z",
+      "released_at": null,
       "data": "26.6.1/23L781.json",
       "firmwares": [
         {
@@ -28,39 +28,7 @@
           "signed": true
         }
       ]
-    },
-    {
-      "id": "tvos-release-6.1.4-10B809",
-      "version": "6.1.4",
-      "version_label": "6.1.4",
-      "build": "10B809",
-      "released_at": null,
-      "data": "6.1.4/10B809.json",
-      "firmwares": [
-        {
-          "id": "tvos-release-6.1.4-10B809-AppleTV2,1",
-          "name": "Apple TV 2G",
-          "devices": [
-            "AppleTV2,1"
-          ],
-          "filename": "AppleTV2,1_5.3_10B809_Restore.ipsw",
-          "url": "https://secure-appldnld.apple.com/AppleTV/091-5256.20130618.MagBg/AppleTV2,1_5.3_10B809_Restore.ipsw",
-          "sha1": null,
-          "signed": true
-        },
-        {
-          "id": "tvos-release-6.1.4-10B809-AppleTV3,1",
-          "name": "Apple TV 3",
-          "devices": [
-            "AppleTV3,1"
-          ],
-          "filename": "AppleTV3,1_5.3_10B809_Restore.ipsw",
-          "url": "https://secure-appldnld.apple.com/AppleTV/091-5257.20130618.Eu5uy/AppleTV3,1_5.3_10B809_Restore.ipsw",
-          "sha1": null,
-          "signed": true
-        }
-      ]
     }
   ],
-  "generated_at_tokyo": "2026-12-09T08:10:41+09:00"
+  "generated_at_tokyo": "2026-12-10T04:35:36+09:00"
 }

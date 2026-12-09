@@ -10,7 +10,7 @@
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-08T23:10:41Z"
+      "checked_at": "2026-12-09T19:35:36Z"
     }
   ],
   "firmwares": [
@@ -23,8 +23,8 @@
       "filename": "iPhone3,2_6.0_10A403_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
@@ -36,8 +36,8 @@
       "filename": "iPod4,1_6.0_10A403_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
@@ -49,8 +49,34 @@
       "filename": "iPhone4,1_6.0_10A403_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
+      }
+    },
+    {
+      "name": "iPhone 4 (GSM)",
+      "devices": [
+        "iPhone3,1"
+      ],
+      "url": "https://secure-appldnld.apple.com/iOS6/Restore/041-7175.20120919.wvv7Y/iPhone3,1_6.0_10A403_Restore.ipsw",
+      "filename": "iPhone3,1_6.0_10A403_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
+      }
+    },
+    {
+      "name": "iPhone 3GS",
+      "devices": [
+        "iPhone2,1"
+      ],
+      "url": "https://secure-appldnld.apple.com/iOS6/Restore/041-7173.20120919.sDDMh/iPhone2,1_6.0_10A403_Restore.ipsw",
+      "filename": "iPhone2,1_6.0_10A403_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
@@ -65,34 +91,8 @@
         "checked_at": "2026-12-08T23:10:41Z",
         "unsigned_since": "2026-12-08T23:10:41Z"
       }
-    },
-    {
-      "name": "iPhone 4 (GSM)",
-      "devices": [
-        "iPhone3,1"
-      ],
-      "url": "https://secure-appldnld.apple.com/iOS6/Restore/041-7175.20120919.wvv7Y/iPhone3,1_6.0_10A403_Restore.ipsw",
-      "filename": "iPhone3,1_6.0_10A403_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
-      }
-    },
-    {
-      "name": "iPhone 3GS",
-      "devices": [
-        "iPhone2,1"
-      ],
-      "url": "https://secure-appldnld.apple.com/iOS6/Restore/041-7173.20120919.sDDMh/iPhone2,1_6.0_10A403_Restore.ipsw",
-      "filename": "iPhone2,1_6.0_10A403_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
-      }
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-08T23:10:41Z"
+  "last_seen_at": "2026-12-09T19:35:36Z"
 }

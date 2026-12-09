@@ -10,7 +10,7 @@
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-08T23:10:41Z"
+      "checked_at": "2026-12-09T19:35:36Z"
     }
   ],
   "firmwares": [
@@ -23,8 +23,8 @@
       "filename": "iPhone11,2_12.1_16B92_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
@@ -37,29 +37,40 @@
       "filename": "iPhone11,4,iPhone11,6_12.1_16B92_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
       "name": "iPhone X (Global)",
       "devices": [
-        "iPhone10,3",
-        "iPhone10,6"
+        "iPhone10,3"
       ],
       "url": "https://updates.cdn-apple.com/2018FallFCS/fullrestores/091-91331/96325EEC-D4BE-11E8-9E1E-8FD6F87D2783/iPhone10,3,iPhone10,6_12.1_16B92_Restore.ipsw",
       "filename": "iPhone10,3,iPhone10,6_12.1_16B92_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
+      }
+    },
+    {
+      "name": "iPhone 7 (GSM)",
+      "devices": [
+        "iPhone9,3"
+      ],
+      "url": "https://updates.cdn-apple.com/2018FallFCS/fullrestores/091-90947/963132D8-D4BE-11E8-9A5F-865A3C4740FA/iPhone_4.7_P3_12.1_16B92_Restore.ipsw",
+      "filename": "iPhone_4.7_P3_12.1_16B92_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
       "name": "iPhone 7 Plus (Global)",
       "devices": [
         "iPhone10,2",
-        "iPhone10,5",
         "iPhone9,2",
         "iPhone9,4"
       ],
@@ -67,24 +78,21 @@
       "filename": "iPhone_5.5_P3_12.1_16B92_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
-      "name": "iPhone 7 (Global)",
+      "name": "iPhone 6s Plus",
       "devices": [
-        "iPhone10,1",
-        "iPhone10,4",
-        "iPhone9,1",
-        "iPhone9,3"
+        "iPhone8,2"
       ],
-      "url": "https://updates.cdn-apple.com/2018FallFCS/fullrestores/091-90947/963132D8-D4BE-11E8-9A5F-865A3C4740FA/iPhone_4.7_P3_12.1_16B92_Restore.ipsw",
-      "filename": "iPhone_4.7_P3_12.1_16B92_Restore.ipsw",
+      "url": "https://updates.cdn-apple.com/2018FallFCS/fullrestores/091-91479/964118EC-D4BE-11E8-BC75-A45C715A3354/iPhone_5.5_12.1_16B92_Restore.ipsw",
+      "filename": "iPhone_5.5_12.1_16B92_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
@@ -96,8 +104,8 @@
       "filename": "iPodtouch_12.1_16B92_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
@@ -110,22 +118,8 @@
       "filename": "iPhone_4.7_12.1_16B92_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
-      }
-    },
-    {
-      "name": "iPhone 6+",
-      "devices": [
-        "iPhone7,1",
-        "iPhone8,2"
-      ],
-      "url": "https://updates.cdn-apple.com/2018FallFCS/fullrestores/091-91479/964118EC-D4BE-11E8-BC75-A45C715A3354/iPhone_5.5_12.1_16B92_Restore.ipsw",
-      "filename": "iPhone_5.5_12.1_16B92_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     },
     {
@@ -139,11 +133,11 @@
       "filename": "iPhone_4.0_64bit_12.1_16B92_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T19:35:36Z",
+        "unsigned_since": "2026-12-09T19:35:36Z"
       }
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-08T23:10:41Z"
+  "last_seen_at": "2026-12-09T19:35:36Z"
 }
