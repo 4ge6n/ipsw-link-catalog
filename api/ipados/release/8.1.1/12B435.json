@@ -10,7 +10,7 @@
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:35:36Z"
+      "checked_at": "2026-12-09T19:50:36Z"
     }
   ],
   "firmwares": [
@@ -23,8 +23,8 @@
       "filename": "iPad3,6_8.1.1_12B435_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
@@ -36,8 +36,8 @@
       "filename": "iPad3,5_8.1.1_12B435_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
@@ -49,8 +49,34 @@
       "filename": "iPad3,4_8.1.1_12B435_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPad 3 (GSM)",
+      "devices": [
+        "iPad3,3"
+      ],
+      "url": "https://secure-appldnld.apple.com/iOS8.1.1/031-09999.20141117.EL2Tn/iPad3,3_8.1.1_12B435_Restore.ipsw",
+      "filename": "iPad3,3_8.1.1_12B435_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPad 3 (CDMA)",
+      "devices": [
+        "iPad3,2"
+      ],
+      "url": "https://secure-appldnld.apple.com/iOS8.1.1/031-09863.20141117.QEtTT/iPad3,2_8.1.1_12B435_Restore.ipsw",
+      "filename": "iPad3,2_8.1.1_12B435_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
@@ -86,32 +112,6 @@
       ],
       "url": "https://secure-appldnld.apple.com/iOS8.1.1/031-09847.20141117.Wmo23/iPad2,5_8.1.1_12B435_Restore.ipsw",
       "filename": "iPad2,5_8.1.1_12B435_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
-      "name": "iPad 3 (GSM)",
-      "devices": [
-        "iPad3,3"
-      ],
-      "url": "https://secure-appldnld.apple.com/iOS8.1.1/031-09999.20141117.EL2Tn/iPad3,3_8.1.1_12B435_Restore.ipsw",
-      "filename": "iPad3,3_8.1.1_12B435_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
-      "name": "iPad 3 (CDMA)",
-      "devices": [
-        "iPad3,2"
-      ],
-      "url": "https://secure-appldnld.apple.com/iOS8.1.1/031-09863.20141117.QEtTT/iPad3,2_8.1.1_12B435_Restore.ipsw",
-      "filename": "iPad3,2_8.1.1_12B435_Restore.ipsw",
       "signing": {
         "status": "unsigned",
         "checked_at": "2026-12-09T19:35:36Z",
@@ -185,5 +185,5 @@
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-09T19:35:36Z"
+  "last_seen_at": "2026-12-09T19:50:36Z"
 }

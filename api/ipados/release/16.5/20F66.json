@@ -10,7 +10,7 @@
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:35:36Z"
+      "checked_at": "2026-12-09T19:50:36Z"
     }
   ],
   "firmwares": [
@@ -19,15 +19,102 @@
       "devices": [
         "iPad14,3",
         "iPad14,4",
-        "iPad14,5",
         "iPad14,6"
       ],
       "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85498/2CAAD64A-DA8B-4017-8B3E-5971793AF415/iPad14,3,iPad14,4,iPad14,5,iPad14,6_16.5_20F66_Restore.ipsw",
       "filename": "iPad14,3,iPad14,4,iPad14,5,iPad14,6_16.5_20F66_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPad Pro (12.9-inch, Cellular) (5th generation)",
+      "devices": [
+        "iPad13,11"
+      ],
+      "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85049/E7F630DF-EE6F-49E0-AFCA-2246F0D78041/iPad_Pro_Spring_2021_16.5_20F66_Restore.ipsw",
+      "filename": "iPad_Pro_Spring_2021_16.5_20F66_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPad 7 (Cellular)",
+      "devices": [
+        "iPad7,12"
+      ],
+      "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85073/CCE27BB2-DF15-4DA8-80E0-C9B885DBA725/iPad_10.2_16.5_20F66_Restore.ipsw",
+      "filename": "iPad_10.2_16.5_20F66_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPad mini 5 (Cellular)",
+      "devices": [
+        "iPad11,2"
+      ],
+      "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85323/1C25C1EC-DE75-42D0-BC1E-E8E105336E96/iPad_Spring_2019_16.5_20F66_Restore.ipsw",
+      "filename": "iPad_Spring_2019_16.5_20F66_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPad Pro 3 (12.9-inch, WiFi, 1TB Model)",
+      "devices": [
+        "iPad8,1",
+        "iPad8,11",
+        "iPad8,12",
+        "iPad8,2",
+        "iPad8,4",
+        "iPad8,6",
+        "iPad8,8"
+      ],
+      "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85616/3FE087AF-4283-476F-B90C-98352C543C97/iPad_Pro_A12X_A12Z_16.5_20F66_Restore.ipsw",
+      "filename": "iPad_Pro_A12X_A12Z_16.5_20F66_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPad Pro 2 (12.9-inch, Cellular)",
+      "devices": [
+        "iPad7,1",
+        "iPad7,2",
+        "iPad7,3",
+        "iPad7,4"
+      ],
+      "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85273/20D959A6-6A24-4E16-886F-90178C266CF9/iPad_Pro_HFR_16.5_20F66_Restore.ipsw",
+      "filename": "iPad_Pro_HFR_16.5_20F66_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPad 5 (Cellular)",
+      "devices": [
+        "iPad6,12",
+        "iPad7,6"
+      ],
+      "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85178/78BCB6E3-2808-4BB6-A86C-2EFB9A4826F0/iPad_64bit_TouchID_ASTC_16.5_20F66_Restore.ipsw",
+      "filename": "iPad_64bit_TouchID_ASTC_16.5_20F66_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
@@ -85,23 +172,6 @@
       }
     },
     {
-      "name": "iPad Pro (11-inch, Cellular) (3rd generation)",
-      "devices": [
-        "iPad13,11",
-        "iPad13,5",
-        "iPad13,7",
-        "iPad13,8",
-        "iPad13,9"
-      ],
-      "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85049/E7F630DF-EE6F-49E0-AFCA-2246F0D78041/iPad_Pro_Spring_2021_16.5_20F66_Restore.ipsw",
-      "filename": "iPad_Pro_Spring_2021_16.5_20F66_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
       "name": "iPad Air 4 (Cellular)",
       "devices": [
         "iPad13,2"
@@ -122,88 +192,6 @@
       ],
       "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-84955/9714295D-6AED-4024-A539-8BF13769F3F9/iPad_10.2_2020_16.5_20F66_Restore.ipsw",
       "filename": "iPad_10.2_2020_16.5_20F66_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
-      "name": "iPad 7 (Cellular)",
-      "devices": [
-        "iPad7,11",
-        "iPad7,12"
-      ],
-      "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85073/CCE27BB2-DF15-4DA8-80E0-C9B885DBA725/iPad_10.2_16.5_20F66_Restore.ipsw",
-      "filename": "iPad_10.2_16.5_20F66_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
-      "name": "iPad mini 5 (WiFi)",
-      "devices": [
-        "iPad11,1",
-        "iPad11,2",
-        "iPad11,4"
-      ],
-      "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85323/1C25C1EC-DE75-42D0-BC1E-E8E105336E96/iPad_Spring_2019_16.5_20F66_Restore.ipsw",
-      "filename": "iPad_Spring_2019_16.5_20F66_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
-      "name": "iPad Pro 3 (12.9-inch, WiFi, 1TB Model)",
-      "devices": [
-        "iPad8,1",
-        "iPad8,11",
-        "iPad8,12",
-        "iPad8,2",
-        "iPad8,4",
-        "iPad8,5",
-        "iPad8,6",
-        "iPad8,8",
-        "iPad8,9"
-      ],
-      "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85616/3FE087AF-4283-476F-B90C-98352C543C97/iPad_Pro_A12X_A12Z_16.5_20F66_Restore.ipsw",
-      "filename": "iPad_Pro_A12X_A12Z_16.5_20F66_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
-      "name": "iPad Pro 2 (12.9-inch, Cellular)",
-      "devices": [
-        "iPad7,1",
-        "iPad7,2",
-        "iPad7,3",
-        "iPad7,4"
-      ],
-      "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85273/20D959A6-6A24-4E16-886F-90178C266CF9/iPad_Pro_HFR_16.5_20F66_Restore.ipsw",
-      "filename": "iPad_Pro_HFR_16.5_20F66_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
-      "name": "iPad 5 (WiFi)",
-      "devices": [
-        "iPad6,11",
-        "iPad6,12",
-        "iPad7,5",
-        "iPad7,6"
-      ],
-      "url": "https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85178/78BCB6E3-2808-4BB6-A86C-2EFB9A4826F0/iPad_64bit_TouchID_ASTC_16.5_20F66_Restore.ipsw",
-      "filename": "iPad_64bit_TouchID_ASTC_16.5_20F66_Restore.ipsw",
       "signing": {
         "status": "unsigned",
         "checked_at": "2026-12-09T19:35:36Z",
@@ -239,5 +227,5 @@
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-09T19:35:36Z"
+  "last_seen_at": "2026-12-09T19:50:36Z"
 }

@@ -10,23 +10,10 @@
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:35:36Z"
+      "checked_at": "2026-12-09T19:50:36Z"
     }
   ],
   "firmwares": [
-    {
-      "name": "iPhone 4 (GSM / 2012)",
-      "devices": [
-        "iPhone3,2"
-      ],
-      "url": "https://secure-appldnld.apple.com/iOS6.1/091-0692.20130128.R3lr4/iPhone3,2_6.1_10B144_Restore.ipsw",
-      "filename": "iPhone3,2_6.1_10B144_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
     {
       "name": "iPod touch 4",
       "devices": [
@@ -34,6 +21,19 @@
       ],
       "url": "https://secure-appldnld.apple.com/iOS6.1/091-0688.20130128.omwy3/iPod4,1_6.1_10B144_Restore.ipsw",
       "filename": "iPod4,1_6.1_10B144_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPhone 4 (GSM / 2012)",
+      "devices": [
+        "iPhone3,2"
+      ],
+      "url": "https://secure-appldnld.apple.com/iOS6.1/091-0692.20130128.R3lr4/iPhone3,2_6.1_10B144_Restore.ipsw",
+      "filename": "iPhone3,2_6.1_10B144_Restore.ipsw",
       "signing": {
         "status": "unsigned",
         "checked_at": "2026-12-09T19:35:36Z",
@@ -55,5 +55,5 @@
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-09T19:35:36Z"
+  "last_seen_at": "2026-12-09T19:50:36Z"
 }

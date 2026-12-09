@@ -10,7 +10,7 @@
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:35:36Z"
+      "checked_at": "2026-12-09T19:50:36Z"
     }
   ],
   "firmwares": [
@@ -23,8 +23,8 @@
       "filename": "iPod4,1_4.3.1_8G4_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
@@ -36,8 +36,21 @@
       "filename": "iPod3,1_4.3.1_8G4_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPhone 3GS",
+      "devices": [
+        "iPhone2,1"
+      ],
+      "url": "https://secure-appldnld.apple.com/iPhone4/041-0549.20110325.ZxP8u/iPhone2,1_4.3.1_8G4_Restore.ipsw",
+      "filename": "iPhone2,1_4.3.1_8G4_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
@@ -52,21 +65,8 @@
         "checked_at": "2026-12-09T19:35:36Z",
         "unsigned_since": "2026-12-09T19:35:36Z"
       }
-    },
-    {
-      "name": "iPhone 3GS",
-      "devices": [
-        "iPhone2,1"
-      ],
-      "url": "https://secure-appldnld.apple.com/iPhone4/041-0549.20110325.ZxP8u/iPhone2,1_4.3.1_8G4_Restore.ipsw",
-      "filename": "iPhone2,1_4.3.1_8G4_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-09T19:35:36Z"
+  "last_seen_at": "2026-12-09T19:50:36Z"
 }

@@ -4,28 +4,27 @@
   "version": "17.7.8",
   "version_label": "17.7.8",
   "build": "21H440",
-  "released_at": "2025-05-19T17:07:32Z",
+  "released_at": "2025-05-19T17:07:31Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:35:36Z"
+      "checked_at": "2026-12-09T19:50:36Z"
     }
   ],
   "firmwares": [
     {
-      "name": "iPad 6 (WiFi)",
+      "name": "iPad 6 (Cellular)",
       "devices": [
-        "iPad7,5",
         "iPad7,6"
       ],
       "url": "https://updates.cdn-apple.com/2025SpringFCS/fullrestores/082-53165/70E3BE3A-3C25-43A0-A8D9-8271C1AA802B/iPad_64bit_TouchID_ASTC_17.7.8_21H440_Restore.ipsw",
       "filename": "iPad_64bit_TouchID_ASTC_17.7.8_21H440_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
@@ -40,11 +39,11 @@
       "filename": "iPad_Pro_HFR_17.7.8_21H440_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-09T19:35:36Z"
+  "last_seen_at": "2026-12-09T19:50:36Z"
 }

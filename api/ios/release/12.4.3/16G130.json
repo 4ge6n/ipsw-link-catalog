@@ -4,16 +4,29 @@
   "version": "12.4.3",
   "version_label": "12.4.3",
   "build": "16G130",
-  "released_at": "2019-10-28T17:02:19Z",
+  "released_at": "2019-10-28T17:02:20Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:35:36Z"
+      "checked_at": "2026-12-09T19:50:36Z"
     }
   ],
   "firmwares": [
+    {
+      "name": "iPhone 5s (Global)",
+      "devices": [
+        "iPhone6,2"
+      ],
+      "url": "https://updates.cdn-apple.com/2019FallFCS/fullrestores/061-32377/2091C382-F0CC-11E9-8000-75BD38B10759/iPhone_4.0_64bit_12.4.3_16G130_Restore.ipsw",
+      "filename": "iPhone_4.0_64bit_12.4.3_16G130_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
     {
       "name": "iPod touch (6th generation)",
       "devices": [
@@ -41,20 +54,6 @@
       }
     },
     {
-      "name": "iPhone 5s (Global)",
-      "devices": [
-        "iPhone6,1",
-        "iPhone6,2"
-      ],
-      "url": "https://updates.cdn-apple.com/2019FallFCS/fullrestores/061-32377/2091C382-F0CC-11E9-8000-75BD38B10759/iPhone_4.0_64bit_12.4.3_16G130_Restore.ipsw",
-      "filename": "iPhone_4.0_64bit_12.4.3_16G130_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
       "name": "iPhone 6 Plus",
       "devices": [
         "iPhone7,1"
@@ -69,5 +68,5 @@
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-09T19:35:36Z"
+  "last_seen_at": "2026-12-09T19:50:36Z"
 }

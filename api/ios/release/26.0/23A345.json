@@ -4,16 +4,29 @@
   "version": "26.0",
   "version_label": "26.0",
   "build": "23A345",
-  "released_at": "2025-09-18T17:54:35Z",
+  "released_at": "2025-09-18T17:54:37Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:35:36Z"
+      "checked_at": "2026-12-09T19:50:36Z"
     }
   ],
   "firmwares": [
+    {
+      "name": "iPhone 17 Pro",
+      "devices": [
+        "iPhone18,1"
+      ],
+      "url": "https://updates.cdn-apple.com/2025FallFCS/fullrestores/093-45797/04671623-D2C1-4851-B2B4-19E96540E7D9/iPhone18,1_26.0_23A345_Restore.ipsw",
+      "filename": "iPhone18,1_26.0_23A345_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
     {
       "name": "iPhone 17 Pro Max",
       "devices": [
@@ -26,21 +39,8 @@
         "checked_at": "2026-12-09T19:35:36Z",
         "unsigned_since": "2026-12-09T19:35:36Z"
       }
-    },
-    {
-      "name": "iPhone 17 Pro",
-      "devices": [
-        "iPhone18,1"
-      ],
-      "url": "https://updates.cdn-apple.com/2025FallFCS/fullrestores/093-45797/04671623-D2C1-4851-B2B4-19E96540E7D9/iPhone18,1_26.0_23A345_Restore.ipsw",
-      "filename": "iPhone18,1_26.0_23A345_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-09T19:35:36Z"
+  "last_seen_at": "2026-12-09T19:50:36Z"
 }

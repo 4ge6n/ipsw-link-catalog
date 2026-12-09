@@ -10,7 +10,7 @@
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:35:36Z"
+      "checked_at": "2026-12-09T19:50:36Z"
     }
   ],
   "firmwares": [
@@ -23,8 +23,8 @@
       "filename": "iPodtouch_7_12.4_16G77_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
@@ -36,8 +36,8 @@
       "filename": "iPhone11,8_12.4_16G77_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
@@ -49,8 +49,8 @@
       "filename": "iPhone11,2_12.4_16G77_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
@@ -63,8 +63,8 @@
       "filename": "iPhone11,4,iPhone11,6_12.4_16G77_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
@@ -76,8 +76,21 @@
       "filename": "iPhone10,3,iPhone10,6_12.4_16G77_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPhone 8 Plus (Global)",
+      "devices": [
+        "iPhone10,2"
+      ],
+      "url": "https://updates.cdn-apple.com/2019SummerFCS/fullrestores/041-86573/9E09E0E2-A743-11E9-8F3D-C9F03E28284A/iPhone_5.5_P3_12.4_16G77_Restore.ipsw",
+      "filename": "iPhone_5.5_P3_12.4_16G77_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
@@ -89,23 +102,21 @@
       "filename": "iPhone_4.7_P3_12.4_16G77_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
-      "name": "iPhone 7 Plus (Global)",
+      "name": "iPhone 5s (Global)",
       "devices": [
-        "iPhone10,2",
-        "iPhone9,2",
-        "iPhone9,4"
+        "iPhone6,2"
       ],
-      "url": "https://updates.cdn-apple.com/2019SummerFCS/fullrestores/041-86573/9E09E0E2-A743-11E9-8F3D-C9F03E28284A/iPhone_5.5_P3_12.4_16G77_Restore.ipsw",
-      "filename": "iPhone_5.5_P3_12.4_16G77_Restore.ipsw",
+      "url": "https://updates.cdn-apple.com/2019SummerFCS/fullrestores/041-86553/9E218350-A743-11E9-9805-B896964EA79A/iPhone_4.0_64bit_12.4_16G77_Restore.ipsw",
+      "filename": "iPhone_4.0_64bit_12.4_16G77_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
@@ -147,23 +158,8 @@
         "checked_at": "2026-12-09T19:35:36Z",
         "unsigned_since": "2026-12-09T19:35:36Z"
       }
-    },
-    {
-      "name": "iPhone 5s (Global)",
-      "devices": [
-        "iPhone6,1",
-        "iPhone6,2",
-        "iPhone8,4"
-      ],
-      "url": "https://updates.cdn-apple.com/2019SummerFCS/fullrestores/041-86553/9E218350-A743-11E9-9805-B896964EA79A/iPhone_4.0_64bit_12.4_16G77_Restore.ipsw",
-      "filename": "iPhone_4.0_64bit_12.4_16G77_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-09T19:35:36Z"
+  "last_seen_at": "2026-12-09T19:50:36Z"
 }

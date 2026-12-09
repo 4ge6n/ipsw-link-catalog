@@ -4,16 +4,50 @@
   "version": "11.3.1",
   "version_label": "11.3.1",
   "build": "15E302",
-  "released_at": "2018-04-24T17:13:36Z",
+  "released_at": "2018-04-24T17:05:09Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:35:36Z"
+      "checked_at": "2026-12-09T19:50:36Z"
     }
   ],
   "firmwares": [
+    {
+      "name": "iPad mini 3 (WiFi)",
+      "devices": [
+        "iPad4,7",
+        "iPad4,9",
+        "iPad5,1",
+        "iPad5,4"
+      ],
+      "url": "https://updates.cdn-apple.com/2018/ios/091-77953-20180419-8889EE48-4023-11E8-9D5B-3AA7FBE594B0/iPad_64bit_TouchID_11.3.1_15E302_Restore.ipsw",
+      "filename": "iPad_64bit_TouchID_11.3.1_15E302_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPad mini 2 (WiFi)",
+      "devices": [
+        "iPad4,1",
+        "iPad4,2",
+        "iPad4,3",
+        "iPad4,4",
+        "iPad4,5",
+        "iPad4,6"
+      ],
+      "url": "https://updates.cdn-apple.com/2018/ios/091-77971-20180419-888DCA5E-4023-11E8-B57C-3BA7FBE594B0/iPad_64bit_11.3.1_15E302_Restore.ipsw",
+      "filename": "iPad_64bit_11.3.1_15E302_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
     {
       "name": "iPad Pro 9.7-inch (WiFi)",
       "devices": [
@@ -40,43 +74,8 @@
         "checked_at": "2026-12-09T19:35:36Z",
         "unsigned_since": "2026-12-09T19:35:36Z"
       }
-    },
-    {
-      "name": "iPad mini 3 (WiFi)",
-      "devices": [
-        "iPad4,7",
-        "iPad4,9",
-        "iPad5,1",
-        "iPad5,3",
-        "iPad5,4"
-      ],
-      "url": "https://updates.cdn-apple.com/2018/ios/091-77953-20180419-8889EE48-4023-11E8-9D5B-3AA7FBE594B0/iPad_64bit_TouchID_11.3.1_15E302_Restore.ipsw",
-      "filename": "iPad_64bit_TouchID_11.3.1_15E302_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
-      "name": "iPad mini 2 (WiFi)",
-      "devices": [
-        "iPad4,1",
-        "iPad4,2",
-        "iPad4,3",
-        "iPad4,4",
-        "iPad4,5",
-        "iPad4,6"
-      ],
-      "url": "https://updates.cdn-apple.com/2018/ios/091-77971-20180419-888DCA5E-4023-11E8-B57C-3BA7FBE594B0/iPad_64bit_11.3.1_15E302_Restore.ipsw",
-      "filename": "iPad_64bit_11.3.1_15E302_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-09T19:35:36Z"
+  "last_seen_at": "2026-12-09T19:50:36Z"
 }

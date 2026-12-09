@@ -4,29 +4,27 @@
   "version": "12.3.1",
   "version_label": "12.3.1",
   "build": "16F203",
-  "released_at": "2019-05-24T17:01:38Z",
+  "released_at": "2019-05-24T17:02:33Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:35:36Z"
+      "checked_at": "2026-12-09T19:50:36Z"
     }
   ],
   "firmwares": [
     {
-      "name": "iPad mini 5 (WiFi)",
+      "name": "iPad mini 5 (Cellular)",
       "devices": [
-        "iPad11,1",
-        "iPad11,2",
-        "iPad11,4"
+        "iPad11,2"
       ],
       "url": "https://updates.cdn-apple.com/2019SpringFCS/fullrestores/041-68546/CC3FE7CC-7C96-11E9-B6F9-40F06256CCDB/iPad_Spring_2019_12.3.1_16F203_Restore.ipsw",
       "filename": "iPad_Spring_2019_12.3.1_16F203_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
@@ -35,7 +33,6 @@
         "iPad8,1",
         "iPad8,2",
         "iPad8,4",
-        "iPad8,5",
         "iPad8,6",
         "iPad8,8"
       ],
@@ -43,8 +40,8 @@
       "filename": "iPad_Fall_2018_12.3.1_16F203_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
@@ -59,24 +56,56 @@
       "filename": "iPad_Pro_HFR_12.3.1_16F203_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
-      "name": "iPad 5 (WiFi)",
+      "name": "iPad 5 (Cellular)",
       "devices": [
-        "iPad6,11",
         "iPad6,12",
-        "iPad7,5",
         "iPad7,6"
       ],
       "url": "https://updates.cdn-apple.com/2019SpringFCS/fullrestores/041-68415/CC5820B2-7C96-11E9-9717-45F06256CCDB/iPad_64bit_TouchID_ASTC_12.3.1_16F203_Restore.ipsw",
       "filename": "iPad_64bit_TouchID_ASTC_12.3.1_16F203_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPad mini 3 (WiFi)",
+      "devices": [
+        "iPad4,7",
+        "iPad4,9",
+        "iPad5,1",
+        "iPad5,4"
+      ],
+      "url": "https://updates.cdn-apple.com/2019SpringFCS/fullrestores/041-68596/CC2A4DEA-7C96-11E9-B46A-47F06256CCDB/iPad_64bit_TouchID_12.3.1_16F203_Restore.ipsw",
+      "filename": "iPad_64bit_TouchID_12.3.1_16F203_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPad mini 2 (WiFi)",
+      "devices": [
+        "iPad4,1",
+        "iPad4,2",
+        "iPad4,3",
+        "iPad4,4",
+        "iPad4,5",
+        "iPad4,6"
+      ],
+      "url": "https://updates.cdn-apple.com/2019SpringFCS/fullrestores/041-68979/CC4D0182-7C96-11E9-858F-43F06256CCDB/iPad_64bit_12.3.1_16F203_Restore.ipsw",
+      "filename": "iPad_64bit_12.3.1_16F203_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
@@ -105,43 +134,8 @@
         "checked_at": "2026-12-09T19:35:36Z",
         "unsigned_since": "2026-12-09T19:35:36Z"
       }
-    },
-    {
-      "name": "iPad mini 3 (WiFi)",
-      "devices": [
-        "iPad4,7",
-        "iPad4,9",
-        "iPad5,1",
-        "iPad5,3",
-        "iPad5,4"
-      ],
-      "url": "https://updates.cdn-apple.com/2019SpringFCS/fullrestores/041-68596/CC2A4DEA-7C96-11E9-B46A-47F06256CCDB/iPad_64bit_TouchID_12.3.1_16F203_Restore.ipsw",
-      "filename": "iPad_64bit_TouchID_12.3.1_16F203_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
-      "name": "iPad mini 2 (WiFi)",
-      "devices": [
-        "iPad4,1",
-        "iPad4,2",
-        "iPad4,3",
-        "iPad4,4",
-        "iPad4,5",
-        "iPad4,6"
-      ],
-      "url": "https://updates.cdn-apple.com/2019SpringFCS/fullrestores/041-68979/CC4D0182-7C96-11E9-858F-43F06256CCDB/iPad_64bit_12.3.1_16F203_Restore.ipsw",
-      "filename": "iPad_64bit_12.3.1_16F203_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-09T19:35:36Z"
+  "last_seen_at": "2026-12-09T19:50:36Z"
 }

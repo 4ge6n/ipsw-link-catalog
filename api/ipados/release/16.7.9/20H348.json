@@ -4,28 +4,27 @@
   "version": "16.7.9",
   "version_label": "16.7.9",
   "build": "20H348",
-  "released_at": "2024-07-29T20:41:08Z",
+  "released_at": "2024-07-29T20:41:07Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:35:36Z"
+      "checked_at": "2026-12-09T19:50:36Z"
     }
   ],
   "firmwares": [
     {
-      "name": "iPad 5 (WiFi)",
+      "name": "iPad 5 (Cellular)",
       "devices": [
-        "iPad6,11",
         "iPad6,12"
       ],
       "url": "https://updates.cdn-apple.com/2024SpringFCS/fullrestores/052-96729/62176B9A-83EF-4B15-A906-3DE02E0CE0F2/iPad_64bit_TouchID_ASTC_16.7.9_20H348_Restore.ipsw",
       "filename": "iPad_64bit_TouchID_ASTC_16.7.9_20H348_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     },
     {
@@ -57,5 +56,5 @@
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-09T19:35:36Z"
+  "last_seen_at": "2026-12-09T19:50:36Z"
 }

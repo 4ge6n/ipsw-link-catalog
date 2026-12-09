@@ -4,16 +4,29 @@
   "version": "17.0.2",
   "version_label": "17.0.2",
   "build": "21A350",
-  "released_at": "2023-09-21T18:18:47Z",
+  "released_at": "2023-09-21T18:18:49Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:35:36Z"
+      "checked_at": "2026-12-09T19:50:36Z"
     }
   ],
   "firmwares": [
+    {
+      "name": "iPhone 15 Plus",
+      "devices": [
+        "iPhone15,5"
+      ],
+      "url": "https://updates.cdn-apple.com/2023SummerFCS/fullrestores/042-61880/A4BAED53-3B37-42C6-B877-FC80D9EA2A34/iPhone15,5_17.0.2_21A350_Restore.ipsw",
+      "filename": "iPhone15,5_17.0.2_21A350_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
     {
       "name": "iPhone 15 Pro Max",
       "devices": [
@@ -41,19 +54,6 @@
       }
     },
     {
-      "name": "iPhone 15 Plus",
-      "devices": [
-        "iPhone15,5"
-      ],
-      "url": "https://updates.cdn-apple.com/2023SummerFCS/fullrestores/042-61880/A4BAED53-3B37-42C6-B877-FC80D9EA2A34/iPhone15,5_17.0.2_21A350_Restore.ipsw",
-      "filename": "iPhone15,5_17.0.2_21A350_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
       "name": "iPhone 15",
       "devices": [
         "iPhone15,4"
@@ -68,5 +68,5 @@
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-09T19:35:36Z"
+  "last_seen_at": "2026-12-09T19:50:36Z"
 }

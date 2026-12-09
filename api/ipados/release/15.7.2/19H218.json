@@ -4,32 +4,31 @@
   "version": "15.7.2",
   "version_label": "15.7.2",
   "build": "19H218",
-  "released_at": "2022-12-13T18:45:13Z",
+  "released_at": "2022-12-13T18:45:14Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:35:36Z"
+      "checked_at": "2026-12-09T19:50:36Z"
     }
   ],
   "firmwares": [
     {
-      "name": "iPad Air 2 (WiFi)",
+      "name": "iPad Air 2 (Cellular)",
       "devices": [
         "iPad5,1",
-        "iPad5,3",
         "iPad5,4"
       ],
       "url": "https://updates.cdn-apple.com/2022FallFCS/fullrestores/012-91738/9BE0A8A9-C322-4A55-98DE-FD4E373D0C36/iPad_64bit_TouchID_15.7.2_19H218_Restore.ipsw",
       "filename": "iPad_64bit_TouchID_15.7.2_19H218_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
       }
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-09T19:35:36Z"
+  "last_seen_at": "2026-12-09T19:50:36Z"
 }

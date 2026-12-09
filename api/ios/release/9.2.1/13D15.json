@@ -10,10 +10,88 @@
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:35:36Z"
+      "checked_at": "2026-12-09T19:50:36Z"
     }
   ],
   "firmwares": [
+    {
+      "name": "iPhone 5c (Global)",
+      "devices": [
+        "iPhone5,4"
+      ],
+      "url": "https://secure-appldnld.apple.com/ios9.2.1/031-47703-20160119-63A26E40-B969-11E5-9A29-464C8FD31F8F/iPhone5,4_9.2.1_13D15_Restore.ipsw",
+      "filename": "iPhone5,4_9.2.1_13D15_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPhone 5c (GSM)",
+      "devices": [
+        "iPhone5,3"
+      ],
+      "url": "https://secure-appldnld.apple.com/ios9.2.1/031-47685-20160119-5D8F6A9E-B969-11E5-8DC2-1F4C8FD31F8F/iPhone5,3_9.2.1_13D15_Restore.ipsw",
+      "filename": "iPhone5,3_9.2.1_13D15_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPhone 5 (Global)",
+      "devices": [
+        "iPhone5,2"
+      ],
+      "url": "https://secure-appldnld.apple.com/ios9.2.1/031-47542-20160119-8C404FEE-B968-11E5-B6D1-D94A8FD31F8F/iPhone5,2_9.2.1_13D15_Restore.ipsw",
+      "filename": "iPhone5,2_9.2.1_13D15_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPhone 5 (GSM)",
+      "devices": [
+        "iPhone5,1"
+      ],
+      "url": "https://secure-appldnld.apple.com/ios9.2.1/031-47630-20160119-8C41ADF8-B968-11E5-B57E-D84A8FD31F8F/iPhone5,1_9.2.1_13D15_Restore.ipsw",
+      "filename": "iPhone5,1_9.2.1_13D15_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPod touch 5",
+      "devices": [
+        "iPod5,1"
+      ],
+      "url": "https://secure-appldnld.apple.com/ios9.2.1/031-47645-20160119-B1566966-B969-11E5-B58C-B54D8FD31F8F/iPod5,1_9.2.1_13D15_Restore.ipsw",
+      "filename": "iPod5,1_9.2.1_13D15_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
+    {
+      "name": "iPhone 4s",
+      "devices": [
+        "iPhone4,1"
+      ],
+      "url": "https://secure-appldnld.apple.com/ios9.2.1/031-47705-20160119-BEDB39CC-B969-11E5-BFC2-154E8FD31F8F/iPhone4,1_9.2.1_13D15_Restore.ipsw",
+      "filename": "iPhone4,1_9.2.1_13D15_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T19:50:36Z",
+        "unsigned_since": "2026-12-09T19:50:36Z"
+      }
+    },
     {
       "name": "iPod touch (6th generation)",
       "devices": [
@@ -26,86 +104,8 @@
         "checked_at": "2026-12-09T19:35:36Z",
         "unsigned_since": "2026-12-09T19:35:36Z"
       }
-    },
-    {
-      "name": "iPhone 5c (Global)",
-      "devices": [
-        "iPhone5,4"
-      ],
-      "url": "https://secure-appldnld.apple.com/ios9.2.1/031-47703-20160119-63A26E40-B969-11E5-9A29-464C8FD31F8F/iPhone5,4_9.2.1_13D15_Restore.ipsw",
-      "filename": "iPhone5,4_9.2.1_13D15_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
-      "name": "iPhone 5c (GSM)",
-      "devices": [
-        "iPhone5,3"
-      ],
-      "url": "https://secure-appldnld.apple.com/ios9.2.1/031-47685-20160119-5D8F6A9E-B969-11E5-8DC2-1F4C8FD31F8F/iPhone5,3_9.2.1_13D15_Restore.ipsw",
-      "filename": "iPhone5,3_9.2.1_13D15_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
-      "name": "iPhone 5 (Global)",
-      "devices": [
-        "iPhone5,2"
-      ],
-      "url": "https://secure-appldnld.apple.com/ios9.2.1/031-47542-20160119-8C404FEE-B968-11E5-B6D1-D94A8FD31F8F/iPhone5,2_9.2.1_13D15_Restore.ipsw",
-      "filename": "iPhone5,2_9.2.1_13D15_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
-      "name": "iPhone 5 (GSM)",
-      "devices": [
-        "iPhone5,1"
-      ],
-      "url": "https://secure-appldnld.apple.com/ios9.2.1/031-47630-20160119-8C41ADF8-B968-11E5-B57E-D84A8FD31F8F/iPhone5,1_9.2.1_13D15_Restore.ipsw",
-      "filename": "iPhone5,1_9.2.1_13D15_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
-      "name": "iPod touch 5",
-      "devices": [
-        "iPod5,1"
-      ],
-      "url": "https://secure-appldnld.apple.com/ios9.2.1/031-47645-20160119-B1566966-B969-11E5-B58C-B54D8FD31F8F/iPod5,1_9.2.1_13D15_Restore.ipsw",
-      "filename": "iPod5,1_9.2.1_13D15_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
-      "name": "iPhone 4s",
-      "devices": [
-        "iPhone4,1"
-      ],
-      "url": "https://secure-appldnld.apple.com/ios9.2.1/031-47705-20160119-BEDB39CC-B969-11E5-BFC2-154E8FD31F8F/iPhone4,1_9.2.1_13D15_Restore.ipsw",
-      "filename": "iPhone4,1_9.2.1_13D15_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-09T19:35:36Z"
+  "last_seen_at": "2026-12-09T19:50:36Z"
 }
