@@ -4,30 +4,31 @@
   "version": "27.2",
   "version_label": "27.2",
   "build": "26B7124",
-  "released_at": "2026-11-05T19:14:55Z",
+  "released_at": "2026-11-05T19:14:53Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:50:36Z"
+      "checked_at": "2026-12-09T20:20:36Z"
     }
   ],
   "firmwares": [
     {
-      "name": "MacBook Pro (14-inch, M6)",
+      "name": "iMac (24-inch, M6)",
       "devices": [
-        "Mac18,1"
+        "Mac18,1",
+        "Mac18,2"
       ],
       "url": "https://updates.cdn-apple.com/2026FallFCS/04f50f4e-1485-4efb-bd81-f3d743fdff4a/UniversalMac_27.2_26B7124_Restore.ipsw",
       "filename": "UniversalMac_27.2_26B7124_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-09T19:50:36Z",
+        "checked_at": "2026-12-09T20:20:36Z",
         "unsigned_since": null
       }
     }
   ],
   "first_seen_at": "2026-11-05T19:25:36Z",
-  "last_seen_at": "2026-12-09T19:50:36Z"
+  "last_seen_at": "2026-12-09T20:20:36Z"
 }

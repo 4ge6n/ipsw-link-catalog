@@ -10,7 +10,7 @@
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:50:36Z"
+      "checked_at": "2026-12-09T20:20:36Z"
     }
   ],
   "firmwares": [
@@ -23,8 +23,21 @@
       "filename": "iPhone14,5_15.1_19B74_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
+      }
+    },
+    {
+      "name": "iPhone 13 mini",
+      "devices": [
+        "iPhone14,4"
+      ],
+      "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/071-63941/2462C74F-BBFF-485D-8DB1-B50C8053B1B5/iPhone14,4_15.1_19B74_Restore.ipsw",
+      "filename": "iPhone14,4_15.1_19B74_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
@@ -36,8 +49,8 @@
       "filename": "iPhone14,3_15.1_19B74_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
@@ -49,8 +62,8 @@
       "filename": "iPhone14,2_15.1_19B74_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
@@ -62,8 +75,21 @@
       "filename": "iPhone13,4_15.1_19B74_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
+      }
+    },
+    {
+      "name": "iPhone 12 mini",
+      "devices": [
+        "iPhone13,1"
+      ],
+      "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/071-64030/0384B236-09C8-4F6C-9CAC-3EFEF861B1F5/iPhone13,1_15.1_19B74_Restore.ipsw",
+      "filename": "iPhone13,1_15.1_19B74_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
@@ -76,8 +102,8 @@
       "filename": "iPhone13,2,iPhone13,3_15.1_19B74_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
@@ -89,8 +115,8 @@
       "filename": "iPhone12,8_15.1_19B74_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
@@ -102,8 +128,8 @@
       "filename": "iPodtouch_7_15.1_19B74_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
@@ -116,8 +142,8 @@
       "filename": "iPhone11,8,iPhone12,1_15.1_19B74_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
@@ -133,47 +159,54 @@
       "filename": "iPhone11,2,iPhone11,4,iPhone11,6,iPhone12,3,iPhone12,5_15.1_19B74_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
       "name": "iPhone X (Global)",
       "devices": [
-        "iPhone10,3"
+        "iPhone10,3",
+        "iPhone10,6"
       ],
       "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/071-63899/6CAB53E5-5411-4140-BA83-0E37B1397558/iPhone10,3,iPhone10,6_15.1_19B74_Restore.ipsw",
       "filename": "iPhone10,3,iPhone10,6_15.1_19B74_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
-      "name": "iPhone 8 Plus (Global)",
+      "name": "iPhone 7 Plus (Global)",
       "devices": [
-        "iPhone10,2"
+        "iPhone10,2",
+        "iPhone10,5",
+        "iPhone9,2",
+        "iPhone9,4"
       ],
       "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/071-63829/40740A87-9FDF-4D81-AB74-535ABCB46EC8/iPhone_5.5_P3_15.1_19B74_Restore.ipsw",
       "filename": "iPhone_5.5_P3_15.1_19B74_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
-      "name": "iPhone 7 (GSM)",
+      "name": "iPhone 7 (Global)",
       "devices": [
+        "iPhone10,1",
+        "iPhone10,4",
+        "iPhone9,1",
         "iPhone9,3"
       ],
       "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/071-64002/C820E7E5-0168-462E-923A-5C86E217D5B5/iPhone_4.7_P3_15.1_19B74_Restore.ipsw",
       "filename": "iPhone_4.7_P3_15.1_19B74_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
@@ -185,8 +218,8 @@
       "filename": "iPhone_4.0_64bit_15.1_19B74_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
@@ -198,8 +231,8 @@
       "filename": "iPhone_5.5_15.1_19B74_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
@@ -211,37 +244,11 @@
       "filename": "iPhone_4.7_15.1_19B74_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
-      "name": "iPhone 13 mini",
-      "devices": [
-        "iPhone14,4"
-      ],
-      "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/071-63941/2462C74F-BBFF-485D-8DB1-B50C8053B1B5/iPhone14,4_15.1_19B74_Restore.ipsw",
-      "filename": "iPhone14,4_15.1_19B74_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
-      }
-    },
-    {
-      "name": "iPhone 12 mini",
-      "devices": [
-        "iPhone13,1"
-      ],
-      "url": "https://updates.cdn-apple.com/2021FallFCS/fullrestores/071-64030/0384B236-09C8-4F6C-9CAC-3EFEF861B1F5/iPhone13,1_15.1_19B74_Restore.ipsw",
-      "filename": "iPhone13,1_15.1_19B74_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-09T19:50:36Z"
+  "last_seen_at": "2026-12-09T20:20:36Z"
 }

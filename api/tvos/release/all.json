@@ -4,7 +4,7 @@
   "os_key": "tvos",
   "channel": "release",
   "definition": "all currently signed release IPSWs",
-  "generated_at": "2026-12-09T19:50:36Z",
+  "generated_at": "2026-12-09T20:20:36Z",
   "release_count": 145,
   "firmware_count": 190,
   "releases": [
@@ -13,7 +13,7 @@
       "version": "26.6.1",
       "version_label": "26.6.1",
       "build": "23L781",
-      "released_at": null,
+      "released_at": "2026-10-26T18:33:14Z",
       "signed_firmware_count": 1,
       "total_firmware_count": 1,
       "data": "26.6.1/23L781.json",
@@ -3263,7 +3263,7 @@
       "version_label": "6.1.4",
       "build": "10B809",
       "released_at": null,
-      "signed_firmware_count": 0,
+      "signed_firmware_count": 2,
       "total_firmware_count": 3,
       "data": "6.1.4/10B809.json",
       "firmwares": [
@@ -3287,7 +3287,7 @@
           "filename": "AppleTV3,1_5.3_10B809_Restore.ipsw",
           "url": "https://secure-appldnld.apple.com/AppleTV/091-5257.20130618.Eu5uy/AppleTV3,1_5.3_10B809_Restore.ipsw",
           "sha1": null,
-          "signed": false
+          "signed": true
         },
         {
           "id": "tvos-release-6.1.4-10B809-AppleTV2,1",
@@ -3298,7 +3298,7 @@
           "filename": "AppleTV2,1_5.3_10B809_Restore.ipsw",
           "url": "https://secure-appldnld.apple.com/AppleTV/091-5256.20130618.MagBg/AppleTV2,1_5.3_10B809_Restore.ipsw",
           "sha1": null,
-          "signed": false
+          "signed": true
         }
       ]
     },
@@ -3839,5 +3839,5 @@
       ]
     }
   ],
-  "generated_at_tokyo": "2026-12-10T04:50:36+09:00"
+  "generated_at_tokyo": "2026-12-10T05:20:36+09:00"
 }

@@ -4,9 +4,9 @@
   "os_key": "ios",
   "channel": "release",
   "definition": "all currently signed release IPSWs",
-  "generated_at": "2026-12-09T19:50:36Z",
-  "release_count": 6,
-  "firmware_count": 46,
+  "generated_at": "2026-12-09T20:20:36Z",
+  "release_count": 9,
+  "firmware_count": 51,
   "releases": [
     {
       "id": "ios-release-27.2.1-24B91034",
@@ -360,7 +360,7 @@
         },
         {
           "id": "ios-release-27.2.1-24B156-iPhone19,2",
-          "name": "iPhone19,2",
+          "name": "iPhone 18 Pro",
           "devices": [
             "iPhone19,2",
             "iPhone19,3",
@@ -417,7 +417,7 @@
       "firmwares": [
         {
           "id": "ios-release-16.7.16-20H392-iPhone10,1",
-          "name": "iPhone10,1",
+          "name": "iPhone 8 (Global)",
           "devices": [
             "iPhone10,1",
             "iPhone10,4"
@@ -496,7 +496,7 @@
         },
         {
           "id": "ios-release-15.8.8-19H422-iPhone9,1",
-          "name": "iPhone9,1",
+          "name": "iPhone 7 (Global)",
           "devices": [
             "iPhone9,1",
             "iPhone9,3"
@@ -508,7 +508,7 @@
         },
         {
           "id": "ios-release-15.8.8-19H422-iPhone9,2",
-          "name": "iPhone9,2",
+          "name": "iPhone 7 Plus (Global)",
           "devices": [
             "iPhone9,2",
             "iPhone9,4"
@@ -536,12 +536,12 @@
       "version": "12.5.8",
       "version_label": "12.5.8",
       "build": "16H88",
-      "released_at": null,
+      "released_at": "2026-01-26T18:21:54Z",
       "data": "12.5.8/16H88.json",
       "firmwares": [
         {
           "id": "ios-release-12.5.8-16H88-iPhone6,1",
-          "name": "iPhone6,1",
+          "name": "iPhone 5s (GSM)",
           "devices": [
             "iPhone6,1",
             "iPhone6,2"
@@ -585,7 +585,92 @@
           "signed": true
         }
       ]
+    },
+    {
+      "id": "ios-release-6.1.6-10B500",
+      "version": "6.1.6",
+      "version_label": "6.1.6",
+      "build": "10B500",
+      "released_at": "2014-02-21T17:51:30Z",
+      "data": "6.1.6/10B500.json",
+      "firmwares": [
+        {
+          "id": "ios-release-6.1.6-10B500-iPhone2,1",
+          "name": "iPhone 3GS",
+          "devices": [
+            "iPhone2,1"
+          ],
+          "filename": "iPhone2,1_6.1.6_10B500_Restore.ipsw",
+          "url": "https://secure-appldnld.apple.com/iOS6.1/091-3457.20140221.Btt3e/iPhone2,1_6.1.6_10B500_Restore.ipsw",
+          "sha1": null,
+          "signed": true
+        },
+        {
+          "id": "ios-release-6.1.6-10B500-iPod4,1",
+          "name": "iPod touch 4",
+          "devices": [
+            "iPod4,1"
+          ],
+          "filename": "iPod4,1_6.1.6_10B500_Restore.ipsw",
+          "url": "https://secure-appldnld.apple.com/iOS6.1/031-3211.20140221.Placef/iPod4,1_6.1.6_10B500_Restore.ipsw",
+          "sha1": null,
+          "signed": true
+        }
+      ]
+    },
+    {
+      "id": "ios-release-5.1.1-9B206",
+      "version": "5.1.1",
+      "version_label": "5.1.1",
+      "build": "9B206",
+      "released_at": null,
+      "data": "5.1.1/9B206.json",
+      "firmwares": [
+        {
+          "id": "ios-release-5.1.1-9B206-iPod3,1",
+          "name": "iPod touch 3",
+          "devices": [
+            "iPod3,1"
+          ],
+          "filename": "iPod3,1_5.1.1_9B206_Restore.ipsw",
+          "url": "https://secure-appldnld.apple.com/iOS5.1.1/041-4300.20120427.WvgGq/iPod3,1_5.1.1_9B206_Restore.ipsw",
+          "sha1": null,
+          "signed": true
+        }
+      ]
+    },
+    {
+      "id": "ios-release-4.2.1-8C148",
+      "version": "4.2.1",
+      "version_label": "4.2.1",
+      "build": "8C148",
+      "released_at": null,
+      "data": "4.2.1/8C148.json",
+      "firmwares": [
+        {
+          "id": "ios-release-4.2.1-8C148-iPhone1,2",
+          "name": "iPhone 3G",
+          "devices": [
+            "iPhone1,2"
+          ],
+          "filename": "iPhone1,2_4.2.1_8C148_Restore.ipsw",
+          "url": "https://secure-appldnld.apple.com/iPhone4/061-9853.20101122.Vfgt5/iPhone1,2_4.2.1_8C148_Restore.ipsw",
+          "sha1": null,
+          "signed": true
+        },
+        {
+          "id": "ios-release-4.2.1-8C148-iPod2,1",
+          "name": "iPod touch 2G",
+          "devices": [
+            "iPod2,1"
+          ],
+          "filename": "iPod2,1_4.2.1_8C148_Restore.ipsw",
+          "url": "https://secure-appldnld.apple.com/iPhone4/061-9855.20101122.Lrft6/iPod2,1_4.2.1_8C148_Restore.ipsw",
+          "sha1": null,
+          "signed": true
+        }
+      ]
     }
   ],
-  "generated_at_tokyo": "2026-12-10T04:50:36+09:00"
+  "generated_at_tokyo": "2026-12-10T05:20:36+09:00"
 }

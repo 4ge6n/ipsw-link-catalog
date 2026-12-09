@@ -4,29 +4,16 @@
   "version": "12.5.6",
   "version_label": "12.5.6",
   "build": "16H71",
-  "released_at": "2022-08-31T17:27:46Z",
+  "released_at": "2022-08-31T17:27:45Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:50:36Z"
+      "checked_at": "2026-12-09T20:20:36Z"
     }
   ],
   "firmwares": [
-    {
-      "name": "iPhone 5s (Global)",
-      "devices": [
-        "iPhone6,2"
-      ],
-      "url": "https://updates.cdn-apple.com/2021WinterFCS/fullrestores/012-51809/58C0CEBC-D5EB-4422-9100-CDBEA5F532A8/iPhone_4.0_64bit_12.5.6_16H71_Restore.ipsw",
-      "filename": "iPhone_4.0_64bit_12.5.6_16H71_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
-      }
-    },
     {
       "name": "iPod touch (6th generation)",
       "devices": [
@@ -36,8 +23,8 @@
       "filename": "iPodtouch_12.5.6_16H71_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
@@ -49,8 +36,8 @@
       "filename": "iPhone_4.7_12.5.6_16H71_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
@@ -62,11 +49,25 @@
       "filename": "iPhone_5.5_12.5.6_16H71_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-08T23:10:41Z",
-        "unsigned_since": "2026-12-08T23:10:41Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
+      }
+    },
+    {
+      "name": "iPhone 5s (Global)",
+      "devices": [
+        "iPhone6,1",
+        "iPhone6,2"
+      ],
+      "url": "https://updates.cdn-apple.com/2021WinterFCS/fullrestores/012-51809/58C0CEBC-D5EB-4422-9100-CDBEA5F532A8/iPhone_4.0_64bit_12.5.6_16H71_Restore.ipsw",
+      "filename": "iPhone_4.0_64bit_12.5.6_16H71_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-09T19:50:36Z"
+  "last_seen_at": "2026-12-09T20:20:36Z"
 }

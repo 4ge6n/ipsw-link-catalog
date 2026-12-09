@@ -4,40 +4,42 @@
   "version": "16.7.1",
   "version_label": "16.7.1",
   "build": "20H30",
-  "released_at": "2023-10-10T18:41:24Z",
+  "released_at": "2023-10-10T18:41:23Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:50:36Z"
+      "checked_at": "2026-12-09T20:20:36Z"
     }
   ],
   "firmwares": [
     {
-      "name": "iPad 5 (Cellular)",
+      "name": "iPad 5 (WiFi)",
       "devices": [
+        "iPad6,11",
         "iPad6,12"
       ],
       "url": "https://updates.cdn-apple.com/2023FallFCS/fullrestores/042-79366/BC1713FB-16DB-4774-A56F-5D0C32528EF6/iPad_64bit_TouchID_ASTC_16.7.1_20H30_Restore.ipsw",
       "filename": "iPad_64bit_TouchID_ASTC_16.7.1_20H30_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
-      "name": "iPad Pro 9.7-inch (WiFi)",
+      "name": "iPad Pro 9.7-inch (Cellular)",
       "devices": [
-        "iPad6,3"
+        "iPad6,3",
+        "iPad6,4"
       ],
       "url": "https://updates.cdn-apple.com/2023FallFCS/fullrestores/042-78899/6D4F97F8-A0A6-4C85-AC30-04D2FFC16EF1/iPadPro_9.7_16.7.1_20H30_Restore.ipsw",
       "filename": "iPadPro_9.7_16.7.1_20H30_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
@@ -50,11 +52,11 @@
       "filename": "iPadPro_12.9_16.7.1_20H30_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-09T19:50:36Z"
+  "last_seen_at": "2026-12-09T20:20:36Z"
 }

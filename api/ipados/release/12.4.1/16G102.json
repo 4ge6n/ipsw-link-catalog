@@ -4,27 +4,30 @@
   "version": "12.4.1",
   "version_label": "12.4.1",
   "build": "16G102",
-  "released_at": "2019-08-26T18:19:57Z",
+  "released_at": "2019-08-26T19:48:30Z",
   "prerelease": false,
   "release_candidate": false,
   "sources": [
     {
       "name": "ipsw.me",
-      "checked_at": "2026-12-09T19:50:36Z"
+      "checked_at": "2026-12-09T20:20:36Z"
     }
   ],
   "firmwares": [
     {
-      "name": "iPad mini 5 (Cellular)",
+      "name": "iPad mini 5 (WiFi)",
       "devices": [
-        "iPad11,2"
+        "iPad11,1",
+        "iPad11,2",
+        "iPad11,3",
+        "iPad11,4"
       ],
       "url": "https://updates.cdn-apple.com/2019SummerFCS/fullrestores/061-04876/A457B26E-C4E7-11E9-8A1F-07610AD8B7A1/iPad_Spring_2019_12.4.1_16G102_Restore.ipsw",
       "filename": "iPad_Spring_2019_12.4.1_16G102_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
@@ -32,16 +35,19 @@
       "devices": [
         "iPad8,1",
         "iPad8,2",
+        "iPad8,3",
         "iPad8,4",
+        "iPad8,5",
         "iPad8,6",
+        "iPad8,7",
         "iPad8,8"
       ],
       "url": "https://updates.cdn-apple.com/2019SummerFCS/fullrestores/061-05307/A44A191A-C4E7-11E9-8DD5-0A610AD8B7A1/iPad_Fall_2018_12.4.1_16G102_Restore.ipsw",
       "filename": "iPad_Fall_2018_12.4.1_16G102_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
@@ -56,38 +62,71 @@
       "filename": "iPad_Pro_HFR_12.4.1_16G102_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
-      "name": "iPad 5 (Cellular)",
+      "name": "iPad 5 (WiFi)",
       "devices": [
+        "iPad6,11",
         "iPad6,12",
+        "iPad7,5",
         "iPad7,6"
       ],
       "url": "https://updates.cdn-apple.com/2019SummerFCS/fullrestores/061-05416/A45A2DF0-C4E7-11E9-AECA-0F610AD8B7A1/iPad_64bit_TouchID_ASTC_12.4.1_16G102_Restore.ipsw",
       "filename": "iPad_64bit_TouchID_ASTC_12.4.1_16G102_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
+      }
+    },
+    {
+      "name": "iPad Pro 9.7-inch (Cellular)",
+      "devices": [
+        "iPad6,3",
+        "iPad6,4"
+      ],
+      "url": "https://updates.cdn-apple.com/2019SummerFCS/fullrestores/061-04934/A427FFD8-C4E7-11E9-A86B-08610AD8B7A1/iPadPro_9.7_12.4.1_16G102_Restore.ipsw",
+      "filename": "iPadPro_9.7_12.4.1_16G102_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
+      }
+    },
+    {
+      "name": "iPad Pro 12.9-inch (WiFi)",
+      "devices": [
+        "iPad6,7",
+        "iPad6,8"
+      ],
+      "url": "https://updates.cdn-apple.com/2019SummerFCS/fullrestores/061-04944/A4503C5A-C4E7-11E9-AFE6-12610AD8B7A1/iPadPro_12.9_12.4.1_16G102_Restore.ipsw",
+      "filename": "iPadPro_12.9_12.4.1_16G102_Restore.ipsw",
+      "signing": {
+        "status": "unsigned",
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
       "name": "iPad mini 3 (WiFi)",
       "devices": [
         "iPad4,7",
+        "iPad4,8",
         "iPad4,9",
         "iPad5,1",
+        "iPad5,2",
+        "iPad5,3",
         "iPad5,4"
       ],
       "url": "https://updates.cdn-apple.com/2019SummerFCS/fullrestores/061-05476/A469FDC0-C4E7-11E9-94D6-11610AD8B7A1/iPad_64bit_TouchID_12.4.1_16G102_Restore.ipsw",
       "filename": "iPad_64bit_TouchID_12.4.1_16G102_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     },
     {
@@ -104,38 +143,11 @@
       "filename": "iPad_64bit_12.4.1_16G102_Restore.ipsw",
       "signing": {
         "status": "unsigned",
-        "checked_at": "2026-12-09T19:50:36Z",
-        "unsigned_since": "2026-12-09T19:50:36Z"
-      }
-    },
-    {
-      "name": "iPad Pro 9.7-inch (WiFi)",
-      "devices": [
-        "iPad6,3"
-      ],
-      "url": "https://updates.cdn-apple.com/2019SummerFCS/fullrestores/061-04934/A427FFD8-C4E7-11E9-A86B-08610AD8B7A1/iPadPro_9.7_12.4.1_16G102_Restore.ipsw",
-      "filename": "iPadPro_9.7_12.4.1_16G102_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
-      }
-    },
-    {
-      "name": "iPad Pro 12.9-inch (WiFi)",
-      "devices": [
-        "iPad6,7",
-        "iPad6,8"
-      ],
-      "url": "https://updates.cdn-apple.com/2019SummerFCS/fullrestores/061-04944/A4503C5A-C4E7-11E9-AFE6-12610AD8B7A1/iPadPro_12.9_12.4.1_16G102_Restore.ipsw",
-      "filename": "iPadPro_12.9_12.4.1_16G102_Restore.ipsw",
-      "signing": {
-        "status": "unsigned",
-        "checked_at": "2026-12-09T19:35:36Z",
-        "unsigned_since": "2026-12-09T19:35:36Z"
+        "checked_at": "2026-12-09T20:20:36Z",
+        "unsigned_since": "2026-12-09T20:20:36Z"
       }
     }
   ],
   "first_seen_at": "2026-09-11T19:15:16Z",
-  "last_seen_at": "2026-12-09T19:50:36Z"
+  "last_seen_at": "2026-12-09T20:20:36Z"
 }
