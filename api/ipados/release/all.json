@@ -4,7 +4,7 @@
   "os_key": "ipados",
   "channel": "release",
   "definition": "all currently signed release IPSWs",
-  "generated_at": "2026-12-10T21:25:38Z",
+  "generated_at": "2026-12-13T01:10:33Z",
   "release_count": 277,
   "firmware_count": 2236,
   "releases": [
@@ -1122,7 +1122,7 @@
       "version_label": "26.7",
       "build": "23H24",
       "released_at": "2026-09-09T17:00:00Z",
-      "signed_firmware_count": 0,
+      "signed_firmware_count": 1,
       "total_firmware_count": 3,
       "data": "26.7/23H24.json",
       "firmwares": [
@@ -1172,7 +1172,7 @@
           "filename": "iPad_Pro_A12X_A12Z_26.7_23H24_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/d149c4f0-483f-49e6-8f7a-ee360e195b46/iPad_Pro_A12X_A12Z_26.7_23H24_Restore.ipsw",
           "sha1": null,
-          "signed": false
+          "signed": true
         }
       ]
     },
@@ -32360,5 +32360,5 @@
       ]
     }
   ],
-  "generated_at_tokyo": "2026-12-11T06:25:38+09:00"
+  "generated_at_tokyo": "2026-12-13T10:10:33+09:00"
 }
