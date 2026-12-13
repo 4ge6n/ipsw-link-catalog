@@ -4,7 +4,7 @@
   "os_key": "ipados",
   "channel": "release",
   "definition": "all currently signed release IPSWs",
-  "generated_at": "2026-12-13T01:10:33Z",
+  "generated_at": "2026-12-13T01:20:31Z",
   "release_count": 277,
   "firmware_count": 2236,
   "releases": [
@@ -1122,7 +1122,7 @@
       "version_label": "26.7",
       "build": "23H24",
       "released_at": "2026-09-09T17:00:00Z",
-      "signed_firmware_count": 1,
+      "signed_firmware_count": 3,
       "total_firmware_count": 3,
       "data": "26.7/23H24.json",
       "firmwares": [
@@ -1136,7 +1136,7 @@
           "filename": "iPad_10.2_2020_26.7_23H24_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/a450ccb6-6fca-445c-bbeb-1fded28367dc/iPad_10.2_2020_26.7_23H24_Restore.ipsw",
           "sha1": null,
-          "signed": false
+          "signed": true
         },
         {
           "id": "ipados-release-26.7-23H24-iPad11,1",
@@ -1150,7 +1150,7 @@
           "filename": "iPad_Spring_2019_26.7_23H24_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/58acc704-97f4-491c-b590-a0006d4b65fe/iPad_Spring_2019_26.7_23H24_Restore.ipsw",
           "sha1": null,
-          "signed": false
+          "signed": true
         },
         {
           "id": "ipados-release-26.7-23H24-iPad8,1",
@@ -32360,5 +32360,5 @@
       ]
     }
   ],
-  "generated_at_tokyo": "2026-12-13T10:10:33+09:00"
+  "generated_at_tokyo": "2026-12-13T10:20:31+09:00"
 }
