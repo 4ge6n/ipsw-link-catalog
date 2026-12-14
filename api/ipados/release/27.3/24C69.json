@@ -1,0 +1,293 @@
+{
+  "os_key": "ipados",
+  "channel": "release",
+  "version": "27.3",
+  "version_label": "27.3",
+  "build": "24C69",
+  "released_at": "2026-12-14T18:00:00Z",
+  "prerelease": false,
+  "release_candidate": false,
+  "sources": [
+    {
+      "name": "apple",
+      "checked_at": "2026-12-14T18:25:36Z"
+    }
+  ],
+  "firmwares": [
+    {
+      "name": "iPad19,2",
+      "devices": [
+        "iPad19,1",
+        "iPad19,2"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/9b90d70b-e13b-4348-9ab3-1a33b08ed856/iPad19,1,iPad19,2_27.3_24C69_Restore.ipsw",
+      "filename": "iPad19,1,iPad19,2_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-14T18:25:36Z",
+        "unsigned_since": null
+      },
+      "sha1": "f4ffc76037d149d144665da202909d9c770a3adc"
+    },
+    {
+      "name": "iPad16,10",
+      "devices": [
+        "iPad16,10",
+        "iPad16,11",
+        "iPad16,8",
+        "iPad16,9"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/e2478619-33e0-4471-98d6-296ef9a1132b/iPad16,10,iPad16,11,iPad16,8,iPad16,9_27.3_24C69_Restore.ipsw",
+      "filename": "iPad16,10,iPad16,11,iPad16,8,iPad16,9_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-14T18:25:36Z",
+        "unsigned_since": null
+      },
+      "sha1": "b9b37d44df2a383334da4874b1dcdcaa32d34765"
+    },
+    {
+      "name": "iPad17,2",
+      "devices": [
+        "iPad17,1",
+        "iPad17,2",
+        "iPad17,3",
+        "iPad17,4"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/7013b3fc-0abe-4048-b4be-ff9fa0b29a6f/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.3_24C69_Restore.ipsw",
+      "filename": "iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-14T18:25:36Z",
+        "unsigned_since": null
+      },
+      "sha1": "be81a352b0ec63e7ac06dd4f4373ae0c51f16a4e"
+    },
+    {
+      "name": "iPad15,5",
+      "devices": [
+        "iPad15,3",
+        "iPad15,4",
+        "iPad15,5",
+        "iPad15,6"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/b31b0df4-c19f-425f-8d93-7c5539c2d870/iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.3_24C69_Restore.ipsw",
+      "filename": "iPad15,3,iPad15,4,iPad15,5,iPad15,6_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-14T18:25:36Z",
+        "unsigned_since": null
+      },
+      "sha1": "b39b6cc53d304ea6122ec043b77d95927bea185c"
+    },
+    {
+      "name": "iPad (A16) Wi-Fi + Cellular",
+      "devices": [
+        "iPad15,8"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/e36bb875-ab98-4d56-9816-da8b9c0a4963/iPad15,8_27.3_24C69_Restore.ipsw",
+      "filename": "iPad15,8_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-14T18:25:36Z",
+        "unsigned_since": null
+      },
+      "sha1": "66f893772cffd15c7a4418ca9ae76e8692f5090e"
+    },
+    {
+      "name": "iPad (A16) Wi-Fi",
+      "devices": [
+        "iPad15,7"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/c55ce6d3-1823-4fcb-8d51-0828c1fa6137/iPad15,7_27.3_24C69_Restore.ipsw",
+      "filename": "iPad15,7_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-14T18:25:36Z",
+        "unsigned_since": null
+      },
+      "sha1": "56e334f90400a7dc5601bf4dc95084705c4bb5dc"
+    },
+    {
+      "name": "iPad16,3",
+      "devices": [
+        "iPad16,3",
+        "iPad16,4",
+        "iPad16,5",
+        "iPad16,6"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/11ea00fa-52bc-499e-b5b0-48c484653b29/iPad_Pro_M4_27.3_24C69_Restore.ipsw",
+      "filename": "iPad_Pro_M4_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-14T18:25:36Z",
+        "unsigned_since": null
+      },
+      "sha1": "7789fcd48a72a3e4f2d1f39f01f64b0a1f1fdb73"
+    },
+    {
+      "name": "iPad16,1",
+      "devices": [
+        "iPad16,1",
+        "iPad16,2"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/2bd5ee37-05de-412b-b40e-1faaac6a844b/iPad16,1,iPad16,2_27.3_24C69_Restore.ipsw",
+      "filename": "iPad16,1,iPad16,2_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-14T18:25:36Z",
+        "unsigned_since": null
+      },
+      "sha1": "3af8543af95a2d1dd6bf266ac850029b53399035"
+    },
+    {
+      "name": "iPad14,8",
+      "devices": [
+        "iPad14,10",
+        "iPad14,11",
+        "iPad14,8",
+        "iPad14,9"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/c026e343-fc4e-4f29-afbe-753f237f8ec3/iPad_Air_M2_27.3_24C69_Restore.ipsw",
+      "filename": "iPad_Air_M2_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-14T18:25:36Z",
+        "unsigned_since": null
+      },
+      "sha1": "c854ee193f0dc332732f8fd8318f9fef8ca8a475"
+    },
+    {
+      "name": "iPad14,3",
+      "devices": [
+        "iPad14,3",
+        "iPad14,4",
+        "iPad14,5",
+        "iPad14,6"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/73a65ac8-e685-4e2c-9930-b01d40435cf4/iPad14,3,iPad14,4,iPad14,5,iPad14,6_27.3_24C69_Restore.ipsw",
+      "filename": "iPad14,3,iPad14,4,iPad14,5,iPad14,6_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-14T18:25:36Z",
+        "unsigned_since": null
+      },
+      "sha1": "cbc2d368cc92894455b1d58b0d0a244dbdf37d3e"
+    },
+    {
+      "name": "iPad14,1",
+      "devices": [
+        "iPad14,1",
+        "iPad14,2"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/106d35d9-9773-428e-b889-99cde7db115f/iPad_Fall_2021_27.3_24C69_Restore.ipsw",
+      "filename": "iPad_Fall_2021_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-14T18:25:36Z",
+        "unsigned_since": null
+      },
+      "sha1": "a617449ceb91cc4200ef9010cf1623902dff205a"
+    },
+    {
+      "name": "iPad13,18",
+      "devices": [
+        "iPad13,18",
+        "iPad13,19"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/de7460e6-5ebe-46f1-8132-8bf547465d3e/iPad_Fall_2022_27.3_24C69_Restore.ipsw",
+      "filename": "iPad_Fall_2022_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-14T18:25:36Z",
+        "unsigned_since": null
+      },
+      "sha1": "f111decc17ebe022aaa0adad4730543852adbf29"
+    },
+    {
+      "name": "iPad13,16",
+      "devices": [
+        "iPad13,16",
+        "iPad13,17"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/b41ec6f0-4170-4116-91ce-f4821d86183a/iPad_Spring_2022_27.3_24C69_Restore.ipsw",
+      "filename": "iPad_Spring_2022_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-14T18:25:36Z",
+        "unsigned_since": null
+      },
+      "sha1": "190e041bbda6b8696f52d2e2f8f876a9dd253b69"
+    },
+    {
+      "name": "iPad13,4",
+      "devices": [
+        "iPad13,10",
+        "iPad13,11",
+        "iPad13,4",
+        "iPad13,5",
+        "iPad13,6",
+        "iPad13,7",
+        "iPad13,8",
+        "iPad13,9"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/61299f5d-7128-492a-913a-921ccfc1378e/iPad_Pro_Spring_2021_27.3_24C69_Restore.ipsw",
+      "filename": "iPad_Pro_Spring_2021_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-14T18:25:36Z",
+        "unsigned_since": null
+      },
+      "sha1": "8d15ee0739ea7583944c91b12ed7b483b462aa54"
+    },
+    {
+      "name": "iPad13,1",
+      "devices": [
+        "iPad13,1",
+        "iPad13,2"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/52b4e24a-1405-4ba7-a623-8f86af406be9/iPad_Fall_2020_27.3_24C69_Restore.ipsw",
+      "filename": "iPad_Fall_2020_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-14T18:25:36Z",
+        "unsigned_since": null
+      },
+      "sha1": "d23ec99a4faad6979e23a33132a9200c1f40cd24"
+    },
+    {
+      "name": "iPad12,1",
+      "devices": [
+        "iPad12,1",
+        "iPad12,2"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/55eed530-1a64-424f-83d5-8531ab83d052/iPad_10.2_2021_27.3_24C69_Restore.ipsw",
+      "filename": "iPad_10.2_2021_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-14T18:25:36Z",
+        "unsigned_since": null
+      },
+      "sha1": "600103ffeeeda9e89b24fd67219fc4a3ee2d7675"
+    },
+    {
+      "name": "iPad8,9",
+      "devices": [
+        "iPad8,10",
+        "iPad8,11",
+        "iPad8,12",
+        "iPad8,9"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/5c9516f5-1001-45f0-9f3c-4a56ae5ebd33/iPad_Pro_A12X_A12Z_27.3_24C69_Restore.ipsw",
+      "filename": "iPad_Pro_A12X_A12Z_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-14T18:25:36Z",
+        "unsigned_since": null
+      },
+      "sha1": "6a4a26e627beb4f3a85201791294c47ca28d33b2"
+    }
+  ],
+  "first_seen_at": "2026-12-14T18:25:36Z",
+  "last_seen_at": "2026-12-14T18:25:36Z"
+}
