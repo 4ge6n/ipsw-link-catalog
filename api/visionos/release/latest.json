@@ -4,42 +4,42 @@
   "os_key": "visionos",
   "channel": "release",
   "definition": "all currently signed release IPSWs",
-  "generated_at": "2026-12-14T18:25:36Z",
+  "generated_at": "2026-12-14T18:30:36Z",
   "release_count": 1,
   "firmware_count": 2,
   "releases": [
     {
-      "id": "visionos-release-27.2.1-24N124",
-      "version": "27.2.1",
-      "version_label": "27.2.1",
-      "build": "24N124",
-      "released_at": "2026-11-09T18:00:00Z",
-      "data": "27.2.1/24N124.json",
+      "id": "visionos-release-27.3-24N311",
+      "version": "27.3",
+      "version_label": "27.3",
+      "build": "24N311",
+      "released_at": "2026-12-14T18:00:00Z",
+      "data": "27.3/24N311.json",
       "firmwares": [
         {
-          "id": "visionos-release-27.2.1-24N124-RealityDevice14,1",
+          "id": "visionos-release-27.3-24N311-RealityDevice14,1",
           "name": "Apple Vision Pro",
           "devices": [
             "RealityDevice14,1"
           ],
-          "filename": "Apple_Vision_Pro_27.2.1_24N124_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallFCS/6dde6100-c105-462d-81cc-99bdbd84de8b/Apple_Vision_Pro_27.2.1_24N124_Restore.ipsw",
-          "sha1": "cce56274580a764d88c4e214100d040160250f69",
+          "filename": "Apple_Vision_Pro_27.3_24N311_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallFCS/7896b2d9-5352-4ed1-b1a3-58b51bb2f714/Apple_Vision_Pro_27.3_24N311_Restore.ipsw",
+          "sha1": "38b8c85ba552609e9d6d2b8ff5474808c7cd885e",
           "signed": true
         },
         {
-          "id": "visionos-release-27.2.1-24N124-RealityDevice17,1",
+          "id": "visionos-release-27.3-24N311-RealityDevice17,1",
           "name": "Apple Vision Pro (M5)",
           "devices": [
             "RealityDevice17,1"
           ],
-          "filename": "Apple_Vision_Pro_M5_27.2.1_24N124_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallFCS/d47294e4-2899-4d64-b3c3-b84f4c364deb/Apple_Vision_Pro_M5_27.2.1_24N124_Restore.ipsw",
-          "sha1": "22280d31b7a2baa62dfbce5090e98cfddcfd959b",
+          "filename": "Apple_Vision_Pro_M5_27.3_24N311_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallFCS/bcaaf26b-9a33-46df-8b88-34944f1b2d0f/Apple_Vision_Pro_M5_27.3_24N311_Restore.ipsw",
+          "sha1": "2978cbd0ae3af05f3ef529b5f330a2990e70d50a",
           "signed": true
         }
       ]
     }
   ],
-  "generated_at_tokyo": "2026-12-15T03:25:36+09:00"
+  "generated_at_tokyo": "2026-12-15T03:30:36+09:00"
 }
