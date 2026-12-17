@@ -4,7 +4,7 @@
   "os_key": "ios",
   "channel": "release",
   "definition": "all currently signed release IPSWs",
-  "generated_at": "2026-12-17T14:40:38Z",
+  "generated_at": "2026-12-17T19:25:00Z",
   "release_count": 325,
   "firmware_count": 3129,
   "releases": [
@@ -33382,7 +33382,7 @@
       "version_label": "9.3.6",
       "build": "13G37",
       "released_at": "2019-07-22T17:04:57Z",
-      "signed_firmware_count": 0,
+      "signed_firmware_count": 1,
       "total_firmware_count": 1,
       "data": "9.3.6/13G37.json",
       "firmwares": [
@@ -33395,7 +33395,7 @@
           "filename": "iPhone4,1_9.3.6_13G37_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2019/ios/041-80043-20190722-6C65AD27-69D8-499C-BC15-DE7AC74DE2BD/iPhone4,1_9.3.6_13G37_Restore.ipsw",
           "sha1": null,
-          "signed": false
+          "signed": true
         }
       ]
     },
@@ -39466,5 +39466,5 @@
       ]
     }
   ],
-  "generated_at_tokyo": "2026-12-17T23:40:38+09:00"
+  "generated_at_tokyo": "2026-12-18T04:25:00+09:00"
 }
