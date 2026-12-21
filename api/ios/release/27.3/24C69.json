@@ -9,12 +9,8 @@
   "release_candidate": false,
   "sources": [
     {
-      "name": "apple",
-      "checked_at": "2026-12-21T18:50:41Z"
-    },
-    {
       "name": "ipsw.me",
-      "checked_at": "2026-12-21T18:50:41Z"
+      "checked_at": "2026-12-21T18:55:42Z"
     }
   ],
   "firmwares": [
@@ -27,13 +23,12 @@
       "filename": "iPhone19,4_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "8600aebd7508fe2df32da65ed4ff1d708d79b4f2"
+      }
     },
     {
-      "name": "iPhone 18 Pro",
+      "name": "iPhone 18 Pro Max",
       "devices": [
         "iPhone19,2",
         "iPhone19,3",
@@ -43,10 +38,9 @@
       "filename": "iPhone19,2,iPhone19,3,iPhone19,7_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "0a9f48b1f077764e2a616a34adc211078cec3c83"
+      }
     },
     {
       "name": "iPhone 17e",
@@ -57,10 +51,9 @@
       "filename": "iPhone18,5_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "afea13e4a7837b041e89c7bee7d2c258f290651e"
+      }
     },
     {
       "name": "iPhone 17",
@@ -71,24 +64,9 @@
       "filename": "iPhone18,3_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "0bdb3d849a4d11b4a678cc80bc3b4485260f4909"
-    },
-    {
-      "name": "iPhone 17 Pro",
-      "devices": [
-        "iPhone18,1"
-      ],
-      "url": "https://updates.cdn-apple.com/2026FallFCS/fb00106d-b483-4b52-94be-7716af3d1830/iPhone18,1_27.3_24C69_Restore.ipsw",
-      "filename": "iPhone18,1_27.3_24C69_Restore.ipsw",
-      "signing": {
-        "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
-        "unsigned_since": null
-      },
-      "sha1": "10dfddee13903b500908e2fa8527f0fb186d5a7a"
+      }
     },
     {
       "name": "iPhone Air",
@@ -99,10 +77,9 @@
       "filename": "iPhone18,4_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "c8e0af43cdca85d13e0e71f2686bfbf938e09fe0"
+      }
     },
     {
       "name": "iPhone 17 Pro Max",
@@ -113,10 +90,22 @@
       "filename": "iPhone18,2_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "9034a6caf5b77602d59530f708c2e96ce8de63ac"
+      }
+    },
+    {
+      "name": "iPhone 17 Pro",
+      "devices": [
+        "iPhone18,1"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/fb00106d-b483-4b52-94be-7716af3d1830/iPhone18,1_27.3_24C69_Restore.ipsw",
+      "filename": "iPhone18,1_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-21T18:55:42Z",
+        "unsigned_since": null
+      }
     },
     {
       "name": "iPhone 16e",
@@ -127,52 +116,9 @@
       "filename": "iPhone17,5_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "7443eda07c4c4a176905f553ccc2f83102d29338"
-    },
-    {
-      "name": "iPhone 16 Plus",
-      "devices": [
-        "iPhone17,4"
-      ],
-      "url": "https://updates.cdn-apple.com/2026FallFCS/b5f3dd41-fdaa-4b78-874b-43cdf2675f6f/iPhone17,4_27.3_24C69_Restore.ipsw",
-      "filename": "iPhone17,4_27.3_24C69_Restore.ipsw",
-      "signing": {
-        "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
-        "unsigned_since": null
-      },
-      "sha1": "4ba63e2c95099084f5d935eff3cdbbc2b1370796"
-    },
-    {
-      "name": "iPhone 16",
-      "devices": [
-        "iPhone17,3"
-      ],
-      "url": "https://updates.cdn-apple.com/2026FallFCS/acc62a83-efe5-4042-ab8d-3a4d8bb051f3/iPhone17,3_27.3_24C69_Restore.ipsw",
-      "filename": "iPhone17,3_27.3_24C69_Restore.ipsw",
-      "signing": {
-        "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
-        "unsigned_since": null
-      },
-      "sha1": "59498eade1986c334338bb65b378918b0e266926"
-    },
-    {
-      "name": "iPhone 16 Pro Max",
-      "devices": [
-        "iPhone17,2"
-      ],
-      "url": "https://updates.cdn-apple.com/2026FallFCS/30f10ee0-19a8-4952-a448-70cdcf06f1ca/iPhone17,2_27.3_24C69_Restore.ipsw",
-      "filename": "iPhone17,2_27.3_24C69_Restore.ipsw",
-      "signing": {
-        "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
-        "unsigned_since": null
-      },
-      "sha1": "335df445a90f8afb1b6c2c076eb665be1a8709d6"
+      }
     },
     {
       "name": "iPhone 16 Pro",
@@ -183,10 +129,48 @@
       "filename": "iPhone17,1_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "20c747f6e2018f0123f226aa68adf524fa95bacb"
+      }
+    },
+    {
+      "name": "iPhone 16",
+      "devices": [
+        "iPhone17,3"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/acc62a83-efe5-4042-ab8d-3a4d8bb051f3/iPhone17,3_27.3_24C69_Restore.ipsw",
+      "filename": "iPhone17,3_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-21T18:55:42Z",
+        "unsigned_since": null
+      }
+    },
+    {
+      "name": "iPhone 16 Pro Max",
+      "devices": [
+        "iPhone17,2"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/30f10ee0-19a8-4952-a448-70cdcf06f1ca/iPhone17,2_27.3_24C69_Restore.ipsw",
+      "filename": "iPhone17,2_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-21T18:55:42Z",
+        "unsigned_since": null
+      }
+    },
+    {
+      "name": "iPhone 16 Plus",
+      "devices": [
+        "iPhone17,4"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/b5f3dd41-fdaa-4b78-874b-43cdf2675f6f/iPhone17,4_27.3_24C69_Restore.ipsw",
+      "filename": "iPhone17,4_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-21T18:55:42Z",
+        "unsigned_since": null
+      }
     },
     {
       "name": "iPhone 15 Pro Max",
@@ -197,10 +181,9 @@
       "filename": "iPhone16,2_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "b4d5d5505eb8f6e34975de96244600ba40a8ed46"
+      }
     },
     {
       "name": "iPhone 15 Pro",
@@ -211,10 +194,9 @@
       "filename": "iPhone16,1_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "5bdc9fb03796e97b6bedd965047f0a16642e2f35"
+      }
     },
     {
       "name": "iPhone 15 Plus",
@@ -225,10 +207,9 @@
       "filename": "iPhone15,5_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "2ed5dd757d59383523ded0b2d2fc6f5ea569fb66"
+      }
     },
     {
       "name": "iPhone 15",
@@ -239,10 +220,9 @@
       "filename": "iPhone15,4_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "e06500635bc78d7c2c10ab2cebcd84e9ea925045"
+      }
     },
     {
       "name": "iPhone 14 Pro Max",
@@ -253,10 +233,9 @@
       "filename": "iPhone15,3_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "f40cf01a7a2db1d63894d1b32d8c2c4f8ff0ca27"
+      }
     },
     {
       "name": "iPhone 14 Pro",
@@ -267,10 +246,9 @@
       "filename": "iPhone15,2_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "77219d04dfd5488f595039c67b680118d671c9e5"
+      }
     },
     {
       "name": "iPhone 14 Plus",
@@ -281,10 +259,9 @@
       "filename": "iPhone14,8_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "84f5cbc53f456131c7e5128d24b0f85ff9974bc5"
+      }
     },
     {
       "name": "iPhone 14",
@@ -295,10 +272,9 @@
       "filename": "iPhone14,7_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "166d05053a92fe5c3ce29f747b76b429d518a4e0"
+      }
     },
     {
       "name": "iPhone SE (3rd generation)",
@@ -309,10 +285,9 @@
       "filename": "iPhone14,6_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "a91ec79502420c1496011713c1629bb25586cd8d"
+      }
     },
     {
       "name": "iPhone 13",
@@ -323,10 +298,9 @@
       "filename": "iPhone14,5_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "220742f978c588b4202f413f5bcd6f8f947813b3"
+      }
     },
     {
       "name": "iPhone 13 mini",
@@ -337,10 +311,9 @@
       "filename": "iPhone14,4_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "e6efb3363f7d412172f8d659f819e36da8bb6e62"
+      }
     },
     {
       "name": "iPhone 13 Pro Max",
@@ -351,10 +324,9 @@
       "filename": "iPhone14,3_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "8f4a269161b9a9e2caf18814807dd7289fcb1a7d"
+      }
     },
     {
       "name": "iPhone 13 Pro",
@@ -365,10 +337,9 @@
       "filename": "iPhone14,2_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "625d5d14ed4b5d823a7e42b0658f5aecde6bb15f"
+      }
     },
     {
       "name": "iPhone 12 Pro Max",
@@ -379,10 +350,22 @@
       "filename": "iPhone13,4_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "95f150281c8685a291e3156696d86790ef65e83e"
+      }
+    },
+    {
+      "name": "iPhone 12 mini",
+      "devices": [
+        "iPhone13,1"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/17889b1c-9768-4b54-b082-2c178831f5ef/iPhone13,1_27.3_24C69_Restore.ipsw",
+      "filename": "iPhone13,1_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-21T18:55:42Z",
+        "unsigned_since": null
+      }
     },
     {
       "name": "iPhone 12",
@@ -394,24 +377,9 @@
       "filename": "iPhone13,2,iPhone13,3_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "3b46a02e533935c90ac6f6602e817f2355152d60"
-    },
-    {
-      "name": "iPhone 12 mini",
-      "devices": [
-        "iPhone13,1"
-      ],
-      "url": "https://updates.cdn-apple.com/2026FallFCS/17889b1c-9768-4b54-b082-2c178831f5ef/iPhone13,1_27.3_24C69_Restore.ipsw",
-      "filename": "iPhone13,1_27.3_24C69_Restore.ipsw",
-      "signing": {
-        "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
-        "unsigned_since": null
-      },
-      "sha1": "807a1d9a9059ab52304c61fa807faa3ef9059bf4"
+      }
     },
     {
       "name": "iPhone SE (2nd generation)",
@@ -422,25 +390,9 @@
       "filename": "iPhone12,8_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "47611927b709b1fa996def05d84c81e73b79a3d9"
-    },
-    {
-      "name": "iPhone 11 Pro",
-      "devices": [
-        "iPhone12,3",
-        "iPhone12,5"
-      ],
-      "url": "https://updates.cdn-apple.com/2026FallFCS/aad49e79-53d1-48d4-a80d-c3d0584b9811/iPhone12,3,iPhone12,5_27.3_24C69_Restore.ipsw",
-      "filename": "iPhone12,3,iPhone12,5_27.3_24C69_Restore.ipsw",
-      "signing": {
-        "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
-        "unsigned_since": null
-      },
-      "sha1": "dc1d49e5e0c976d828e4b4124991e3cea9912e25"
+      }
     },
     {
       "name": "iPhone 11",
@@ -451,12 +403,25 @@
       "filename": "iPhone12,1_27.3_24C69_Restore.ipsw",
       "signing": {
         "status": "signed",
-        "checked_at": "2026-12-21T18:50:41Z",
+        "checked_at": "2026-12-21T18:55:42Z",
         "unsigned_since": null
-      },
-      "sha1": "afc933744a40943b3199ac53066c2319bdf4583c"
+      }
+    },
+    {
+      "name": "iPhone 11 Pro Max",
+      "devices": [
+        "iPhone12,3",
+        "iPhone12,5"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/aad49e79-53d1-48d4-a80d-c3d0584b9811/iPhone12,3,iPhone12,5_27.3_24C69_Restore.ipsw",
+      "filename": "iPhone12,3,iPhone12,5_27.3_24C69_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-21T18:55:42Z",
+        "unsigned_since": null
+      }
     }
   ],
   "first_seen_at": "2026-12-14T18:25:36Z",
-  "last_seen_at": "2026-12-21T18:50:41Z"
+  "last_seen_at": "2026-12-21T18:55:42Z"
 }

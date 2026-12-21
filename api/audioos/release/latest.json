@@ -4,42 +4,42 @@
   "os_key": "audioos",
   "channel": "release",
   "definition": "all currently signed release IPSWs",
-  "generated_at": "2026-12-21T18:50:41Z",
+  "generated_at": "2026-12-21T18:55:42Z",
   "release_count": 1,
   "firmware_count": 2,
   "releases": [
     {
-      "id": "audioos-release-27.3-24K312",
-      "version": "27.3",
-      "version_label": "27.3",
-      "build": "24K312",
-      "released_at": "2026-12-14T18:00:00Z",
-      "data": "27.3/24K312.json",
+      "id": "audioos-release-27.3.1-24K330",
+      "version": "27.3.1",
+      "version_label": "27.3.1",
+      "build": "24K330",
+      "released_at": null,
+      "data": "27.3.1/24K330.json",
       "firmwares": [
         {
-          "id": "audioos-release-27.3-24K312-AudioAccessory11,1",
+          "id": "audioos-release-27.3.1-24K330-AudioAccessory11,1",
           "name": "HomePod mini (2nd generation)",
           "devices": [
             "AudioAccessory11,1"
           ],
-          "filename": "AudioAccessory11,1_27.3_24K312_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallFCS/902dc475-d70b-41e4-bbd9-d8f6ef6f7bab/AudioAccessory11,1_27.3_24K312_Restore.ipsw",
-          "sha1": "3bc354f885ce18858f026b21d60b6d3a7c228071",
+          "filename": "AudioAccessory11,1_27.3.1_24K330_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallFCS/aec09f72-66f1-4656-9551-4ce717c32c1d/AudioAccessory11,1_27.3.1_24K330_Restore.ipsw",
+          "sha1": "c053368ecdb02cd274e3980214a9635ade37cbc6",
           "signed": true
         },
         {
-          "id": "audioos-release-27.3-24K312-AudioAccessory5,1",
+          "id": "audioos-release-27.3.1-24K330-AudioAccessory5,1",
           "name": "HomePod mini",
           "devices": [
             "AudioAccessory5,1"
           ],
-          "filename": "AudioAccessory5,1_27.3_24K312_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026FallFCS/69f3f151-17b6-422f-8dd1-fbe06d6e2fec/AudioAccessory5,1_27.3_24K312_Restore.ipsw",
-          "sha1": "e96b23c3cffc5a7ac44b06c6ef1c847f47b44b91",
+          "filename": "AudioAccessory5,1_27.3.1_24K330_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallFCS/eb50197b-56cd-4e43-a703-ca0a70c675f0/AudioAccessory5,1_27.3.1_24K330_Restore.ipsw",
+          "sha1": "884ba4519399f3878f193114634c0361c1b07f87",
           "signed": true
         }
       ]
     }
   ],
-  "generated_at_tokyo": "2026-12-22T03:50:41+09:00"
+  "generated_at_tokyo": "2026-12-22T03:55:42+09:00"
 }
