@@ -105,8 +105,29 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name == 'push' || steps.commit.outputs.changed == 'true'
         with: {path: site}
-      - uses: actions/deploy-pages@v4
+      # GitHub sometimes answers "Found 0 artifact(s)" in the second after the
+      # upload succeeded, which failed the runs of 2026-12-14 and 2026-12-17.
+      # The catalog is already committed by then, so the next run sees nothing
+      # new and would not publish it either: wait and try again here instead.
+      - name: Deploy pages
+        id: deploy
         if: github.event_name == 'push' || steps.commit.outputs.changed == 'true'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before deploying again
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - name: Deploy pages (second attempt)
+        id: deploy_again
+        if: steps.deploy.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before the last attempt
+        if: steps.deploy_again.outcome == 'failure'
+        run: sleep 90
+      - name: Deploy pages (last attempt)
+        if: steps.deploy_again.outcome == 'failure'
+        uses: actions/deploy-pages@v4
 
       # The relay is what makes a notification arrive in the minute Apple
       # publishes rather than whenever GitHub next feels like running the
