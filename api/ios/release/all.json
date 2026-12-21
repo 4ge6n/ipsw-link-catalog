@@ -4,7 +4,7 @@
   "os_key": "ios",
   "channel": "release",
   "definition": "all currently signed release IPSWs",
-  "generated_at": "2026-12-21T19:05:40Z",
+  "generated_at": "2026-12-21T19:10:40Z",
   "release_count": 327,
   "firmware_count": 3162,
   "releases": [
@@ -13,7 +13,7 @@
       "version": "27.3.1",
       "version_label": "27.3.1",
       "build": "24C101",
-      "released_at": null,
+      "released_at": "2026-12-21T18:00:00Z",
       "signed_firmware_count": 31,
       "total_firmware_count": 31,
       "data": "27.3.1/24C101.json",
@@ -308,7 +308,7 @@
         },
         {
           "id": "ios-release-27.3.1-24C101-iPhone13,2",
-          "name": "iPhone13,2",
+          "name": "iPhone 12",
           "devices": [
             "iPhone13,2",
             "iPhone13,3"
@@ -39858,5 +39858,5 @@
       ]
     }
   ],
-  "generated_at_tokyo": "2026-12-22T04:05:40+09:00"
+  "generated_at_tokyo": "2026-12-22T04:10:40+09:00"
 }
