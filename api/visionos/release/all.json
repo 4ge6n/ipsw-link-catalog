@@ -4,7 +4,7 @@
   "os_key": "visionos",
   "channel": "release",
   "definition": "all currently signed release IPSWs",
-  "generated_at": "2026-12-18T08:30:42Z",
+  "generated_at": "2026-12-21T18:50:41Z",
   "release_count": 35,
   "firmware_count": 48,
   "releases": [
@@ -48,7 +48,7 @@
       "version_label": "27.2.1",
       "build": "24N124",
       "released_at": "2026-11-09T18:00:00Z",
-      "signed_firmware_count": 2,
+      "signed_firmware_count": 0,
       "total_firmware_count": 2,
       "data": "27.2.1/24N124.json",
       "firmwares": [
@@ -61,7 +61,7 @@
           "filename": "Apple_Vision_Pro_M5_27.2.1_24N124_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/d47294e4-2899-4d64-b3c3-b84f4c364deb/Apple_Vision_Pro_M5_27.2.1_24N124_Restore.ipsw",
           "sha1": null,
-          "signed": true
+          "signed": false
         },
         {
           "id": "visionos-release-27.2.1-24N124-RealityDevice14,1",
@@ -72,7 +72,7 @@
           "filename": "Apple_Vision_Pro_27.2.1_24N124_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026FallFCS/6dde6100-c105-462d-81cc-99bdbd84de8b/Apple_Vision_Pro_27.2.1_24N124_Restore.ipsw",
           "sha1": null,
-          "signed": true
+          "signed": false
         }
       ]
     },
@@ -957,5 +957,5 @@
       ]
     }
   ],
-  "generated_at_tokyo": "2026-12-18T17:30:42+09:00"
+  "generated_at_tokyo": "2026-12-22T03:50:41+09:00"
 }
