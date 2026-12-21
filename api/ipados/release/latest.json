@@ -4,7 +4,7 @@
   "os_key": "ipados",
   "channel": "release",
   "definition": "all currently signed release IPSWs",
-  "generated_at": "2026-12-21T19:20:41Z",
+  "generated_at": "2026-12-21T19:30:56Z",
   "release_count": 11,
   "firmware_count": 41,
   "releases": [
@@ -18,7 +18,7 @@
       "firmwares": [
         {
           "id": "ipados-release-27.3.1-24C101-iPad12,1",
-          "name": "iPad12,1",
+          "name": "iPad (WiFi, 9th generation)",
           "devices": [
             "iPad12,1",
             "iPad12,2"
@@ -110,7 +110,7 @@
         },
         {
           "id": "ipados-release-27.3.1-24C101-iPad14,3",
-          "name": "iPad14,3",
+          "name": "iPad Pro (11-inch, WiFi) (4th generation)",
           "devices": [
             "iPad14,3",
             "iPad14,4",
@@ -226,7 +226,7 @@
         },
         {
           "id": "ipados-release-27.3.1-24C101-iPad8,10",
-          "name": "iPad8,9",
+          "name": "iPad Pro 4 (11-inch, WiFi)",
           "devices": [
             "iPad8,10",
             "iPad8,11",
@@ -635,5 +635,5 @@
       ]
     }
   ],
-  "generated_at_tokyo": "2026-12-22T04:20:41+09:00"
+  "generated_at_tokyo": "2026-12-22T04:30:56+09:00"
 }

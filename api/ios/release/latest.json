@@ -4,9 +4,9 @@
   "os_key": "ios",
   "channel": "release",
   "definition": "all currently signed release IPSWs",
-  "generated_at": "2026-12-21T19:20:41Z",
-  "release_count": 13,
-  "firmware_count": 58,
+  "generated_at": "2026-12-21T19:30:56Z",
+  "release_count": 12,
+  "firmware_count": 57,
   "releases": [
     {
       "id": "ios-release-27.3.1-24C101",
@@ -339,7 +339,7 @@
         },
         {
           "id": "ios-release-27.3.1-24C101-iPhone19,2",
-          "name": "iPhone19,2",
+          "name": "iPhone 18 Pro",
           "devices": [
             "iPhone19,2",
             "iPhone19,3",
@@ -376,6 +376,7 @@
           "name": "iPhone XS",
           "devices": [
             "iPhone11,2",
+            "iPhone11,4",
             "iPhone11,6"
           ],
           "filename": "iPhone11,2,iPhone11,4,iPhone11,6_18.7.13_22H401_Restore.ipsw",
@@ -392,27 +393,6 @@
           "filename": "iPhone11,8_18.7.13_22H401_Restore.ipsw",
           "url": "https://updates.cdn-apple.com/2026WinterFCS/51681690-e863-4114-baca-7e373222f6c2/iPhone11,8_18.7.13_22H401_Restore.ipsw",
           "sha1": "f8f44441e12f01e1051c8a0902b89e4212af47d3",
-          "signed": true
-        }
-      ]
-    },
-    {
-      "id": "ios-release-18.7.12-22H390",
-      "version": "18.7.12",
-      "version_label": "18.7.12",
-      "build": "22H390",
-      "released_at": "2026-11-09T18:00:00Z",
-      "data": "18.7.12/22H390.json",
-      "firmwares": [
-        {
-          "id": "ios-release-18.7.12-22H390-iPhone11,4",
-          "name": "iPhone XS Max",
-          "devices": [
-            "iPhone11,4"
-          ],
-          "filename": "iPhone11,2,iPhone11,4,iPhone11,6_18.7.12_22H390_Restore.ipsw",
-          "url": "https://updates.cdn-apple.com/2026WinterFCS/6cd704b1-a653-4be2-a909-507c6058dcbb/iPhone11,2,iPhone11,4,iPhone11,6_18.7.12_22H390_Restore.ipsw",
-          "sha1": null,
           "signed": true
         }
       ]
@@ -789,5 +769,5 @@
       ]
     }
   ],
-  "generated_at_tokyo": "2026-12-22T04:20:41+09:00"
+  "generated_at_tokyo": "2026-12-22T04:30:56+09:00"
 }
