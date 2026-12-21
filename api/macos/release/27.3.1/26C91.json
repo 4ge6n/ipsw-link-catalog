@@ -1,0 +1,40 @@
+{
+  "os_key": "macos",
+  "channel": "release",
+  "version": "27.3.1",
+  "version_label": "27.3.1",
+  "build": "26C91",
+  "released_at": "2026-12-21T19:05:20Z",
+  "prerelease": false,
+  "release_candidate": false,
+  "sources": [
+    {
+      "name": "ipsw.me",
+      "checked_at": "2026-12-21T19:05:40Z"
+    }
+  ],
+  "firmwares": [
+    {
+      "name": "MacBook Pro (M1 Max, 14-inch, 2021)",
+      "devices": [
+        "Mac13,1",
+        "Mac14,5",
+        "Mac15,10",
+        "Mac15,11",
+        "Mac17,13",
+        "Mac17,3",
+        "Mac17,9",
+        "MacBookPro18,4"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/b4fd2908-58c9-4027-b19b-0a631089ba22/UniversalMac_27.3.1_26C91_Restore.ipsw",
+      "filename": "UniversalMac_27.3.1_26C91_Restore.ipsw",
+      "signing": {
+        "status": "signed",
+        "checked_at": "2026-12-21T19:05:40Z",
+        "unsigned_since": null
+      }
+    }
+  ],
+  "first_seen_at": "2026-12-21T19:05:40Z",
+  "last_seen_at": "2026-12-21T19:05:40Z"
+}

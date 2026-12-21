@@ -4,10 +4,38 @@
   "os_key": "macos",
   "channel": "release",
   "definition": "all currently signed release IPSWs",
-  "generated_at": "2026-12-21T19:00:40Z",
-  "release_count": 1,
-  "firmware_count": 1,
+  "generated_at": "2026-12-21T19:05:40Z",
+  "release_count": 2,
+  "firmware_count": 2,
   "releases": [
+    {
+      "id": "macos-release-27.3.1-26C91",
+      "version": "27.3.1",
+      "version_label": "27.3.1",
+      "build": "26C91",
+      "released_at": "2026-12-21T19:05:20Z",
+      "data": "27.3.1/26C91.json",
+      "firmwares": [
+        {
+          "id": "macos-release-27.3.1-26C91-Mac13,1",
+          "name": "MacBook Pro (M1 Max, 14-inch, 2021)",
+          "devices": [
+            "Mac13,1",
+            "Mac14,5",
+            "Mac15,10",
+            "Mac15,11",
+            "Mac17,13",
+            "Mac17,3",
+            "Mac17,9",
+            "MacBookPro18,4"
+          ],
+          "filename": "UniversalMac_27.3.1_26C91_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026FallFCS/b4fd2908-58c9-4027-b19b-0a631089ba22/UniversalMac_27.3.1_26C91_Restore.ipsw",
+          "sha1": null,
+          "signed": true
+        }
+      ]
+    },
     {
       "id": "macos-release-27.3-26C62",
       "version": "27.3",
@@ -17,10 +45,9 @@
       "data": "27.3/26C62.json",
       "firmwares": [
         {
-          "id": "macos-release-27.3-26C62-Mac13,1",
+          "id": "macos-release-27.3-26C62-Mac13,2",
           "name": "Mac mini (M1, Late 2020)",
           "devices": [
-            "Mac13,1",
             "Mac13,2",
             "Mac14,10",
             "Mac14,12",
@@ -29,13 +56,10 @@
             "Mac14,15",
             "Mac14,2",
             "Mac14,3",
-            "Mac14,5",
             "Mac14,6",
             "Mac14,7",
             "Mac14,8",
             "Mac14,9",
-            "Mac15,10",
-            "Mac15,11",
             "Mac15,12",
             "Mac15,13",
             "Mac15,14",
@@ -61,18 +85,15 @@
             "Mac17,10",
             "Mac17,11",
             "Mac17,12",
-            "Mac17,13",
             "Mac17,14",
             "Mac17,15",
             "Mac17,16",
             "Mac17,2",
-            "Mac17,3",
             "Mac17,4",
             "Mac17,5",
             "Mac17,6",
             "Mac17,7",
             "Mac17,8",
-            "Mac17,9",
             "Mac18,1",
             "Mac18,2",
             "Mac18,5",
@@ -81,7 +102,6 @@
             "MacBookPro18,1",
             "MacBookPro18,2",
             "MacBookPro18,3",
-            "MacBookPro18,4",
             "Macmini9,1"
           ],
           "filename": "UniversalMac_27.3_26C62_Restore.ipsw",
@@ -92,5 +112,5 @@
       ]
     }
   ],
-  "generated_at_tokyo": "2026-12-22T04:00:40+09:00"
+  "generated_at_tokyo": "2026-12-22T04:05:40+09:00"
 }
