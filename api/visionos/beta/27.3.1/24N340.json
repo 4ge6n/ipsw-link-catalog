@@ -1,0 +1,46 @@
+{
+  "os_key": "visionos",
+  "channel": "beta",
+  "version": "27.3.1",
+  "version_label": "27.3.1",
+  "build": "24N340",
+  "released_at": "2026-12-21T18:00:00Z",
+  "prerelease": true,
+  "release_candidate": false,
+  "sources": [
+    {
+      "name": "ipswbeta.dev",
+      "checked_at": "2026-12-21T19:00:40Z"
+    }
+  ],
+  "firmwares": [
+    {
+      "name": "Apple Vision Pro (M5)",
+      "devices": [
+        "RealityDevice17,1"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/970ceaf9-95ea-45df-8d99-2796a5bf029a/Apple_Vision_Pro_M5_27.3.1_24N340_Restore.ipsw",
+      "filename": "Apple_Vision_Pro_M5_27.3.1_24N340_Restore.ipsw",
+      "signing": {
+        "status": "unknown",
+        "checked_at": "2026-12-21T19:00:40Z",
+        "unsigned_since": null
+      }
+    },
+    {
+      "name": "Apple Vision Pro",
+      "devices": [
+        "RealityDevice14,1"
+      ],
+      "url": "https://updates.cdn-apple.com/2026FallFCS/fe30979f-2cfd-4e84-be08-16a13cbae7a3/Apple_Vision_Pro_27.3.1_24N340_Restore.ipsw",
+      "filename": "Apple_Vision_Pro_27.3.1_24N340_Restore.ipsw",
+      "signing": {
+        "status": "unknown",
+        "checked_at": "2026-12-21T19:00:40Z",
+        "unsigned_since": null
+      }
+    }
+  ],
+  "first_seen_at": "2026-12-21T19:00:40Z",
+  "last_seen_at": "2026-12-21T19:00:40Z"
+}

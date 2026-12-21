@@ -5,8 +5,8 @@ Stable JSON indexes of Apple restore-image URLs. IPSW files are never stored in 
 <!-- AUTO-GENERATED:START -->
 ## Catalog status
 
-Last successful update (UTC): `2026-12-21T18:55:42Z`
-Last successful update (Asia/Tokyo): `2026-12-22T03:55:42+09:00`
+Last successful update (UTC): `2026-12-21T19:00:40Z`
+Last successful update (Asia/Tokyo): `2026-12-22T04:00:40+09:00`
 
 ### Endpoints
 
@@ -28,7 +28,7 @@ Last successful update (Asia/Tokyo): `2026-12-22T03:55:42+09:00`
 #### visionOS
 
 - `release`: [latest.json](https://raw.githubusercontent.com/4ge6n/ipsw-link-catalog/main/api/visionos/release/latest.json) · [all.json](https://raw.githubusercontent.com/4ge6n/ipsw-link-catalog/main/api/visionos/release/all.json) (2 IPSW records)
-- `beta`: [all.json](https://raw.githubusercontent.com/4ge6n/ipsw-link-catalog/main/api/visionos/beta/all.json) (194 IPSW records; no beta latest endpoint)
+- `beta`: [all.json](https://raw.githubusercontent.com/4ge6n/ipsw-link-catalog/main/api/visionos/beta/all.json) (196 IPSW records; no beta latest endpoint)
 
 #### audioOS
 
@@ -38,7 +38,7 @@ Last successful update (Asia/Tokyo): `2026-12-22T03:55:42+09:00`
 #### macOS
 
 - `release`: [latest.json](https://raw.githubusercontent.com/4ge6n/ipsw-link-catalog/main/api/macos/release/latest.json) · [all.json](https://raw.githubusercontent.com/4ge6n/ipsw-link-catalog/main/api/macos/release/all.json) (1 IPSW records)
-- `beta`: [all.json](https://raw.githubusercontent.com/4ge6n/ipsw-link-catalog/main/api/macos/beta/all.json) (291 IPSW records; no beta latest endpoint)
+- `beta`: [all.json](https://raw.githubusercontent.com/4ge6n/ipsw-link-catalog/main/api/macos/beta/all.json) (292 IPSW records; no beta latest endpoint)
 
 ### Refresh
 
