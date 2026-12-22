@@ -4,10 +4,44 @@
   "os_key": "visionos",
   "channel": "beta",
   "definition": "current latest beta or release candidate IPSWs",
-  "generated_at": "2026-12-21T20:25:57Z",
-  "release_count": 141,
-  "firmware_count": 196,
+  "generated_at": "2026-12-22T19:10:39Z",
+  "release_count": 142,
+  "firmware_count": 198,
   "releases": [
+    {
+      "id": "visionos-beta-27.4-beta-1-24N5531K",
+      "version": "27.4",
+      "version_label": "27.4-beta-1",
+      "build": "24N5531K",
+      "released_at": "2026-12-22T18:00:00Z",
+      "signed_firmware_count": 0,
+      "total_firmware_count": 2,
+      "data": "27.4-beta-1/24N5531K.json",
+      "firmwares": [
+        {
+          "id": "visionos-beta-27.4-beta-1-24N5531K-RealityDevice17,1",
+          "name": "Apple Vision Pro (M5)",
+          "devices": [
+            "RealityDevice17,1"
+          ],
+          "filename": "Apple_Vision_Pro_M5_27.4_24N5531k_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026WinterSeed/cb1f3ecc-d973-45b7-aad7-b43234cf644b/Apple_Vision_Pro_M5_27.4_24N5531k_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        },
+        {
+          "id": "visionos-beta-27.4-beta-1-24N5531K-RealityDevice14,1",
+          "name": "Apple Vision Pro",
+          "devices": [
+            "RealityDevice14,1"
+          ],
+          "filename": "Apple_Vision_Pro_27.4_24N5531k_Restore.ipsw",
+          "url": "https://updates.cdn-apple.com/2026WinterSeed/42ef19a7-2171-407b-b7ec-6a790efc75f1/Apple_Vision_Pro_27.4_24N5531k_Restore.ipsw",
+          "sha1": null,
+          "signed": null
+        }
+      ]
+    },
     {
       "id": "visionos-beta-27.4-beta-24N5531G",
       "version": "27.4",
@@ -3857,5 +3891,5 @@
       ]
     }
   ],
-  "generated_at_tokyo": "2026-12-22T05:25:57+09:00"
+  "generated_at_tokyo": "2026-12-23T04:10:39+09:00"
 }
